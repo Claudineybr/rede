@@ -7845,7 +7845,7 @@ Amazon | 11502
 Lucy Sullivan Is Getting Married | 42481
 Political Assassination | 213398
 Action | 2812
-Ancient Mysteries | 10275
+Mistérios Antigos | 10275
 Ceará Contra 007 | 283034
 Cleopatra 2525 | 5398
 Comédia Carioca | 291269
@@ -8979,7 +8979,7 @@ Archie e seus Mistérios | 3747
 Atrapada | 228347
 Carrossel das Américas | 71097
 Cenizas y diamantes | 312310
-O Chapolin Colorado | 13023
+Chapolin Colorado | 13023
 El cristal empañado | 312458
 Dos vidas | 117422
 Días sin luna | 60358
@@ -13081,7 +13081,7 @@ High School Reunion | 135417
 The Jensen Code | 58278
 Jensen Tonajt | 233138
 Judge Hatchett | 10995
-Judge Mathis | 5222
+Mathis Court with Judge Mathis | 5222
 Julbåten Juliana | 329841
 Labyrint | 64070
 Lill-Stina på reportage i Storskogen | 329838
@@ -16937,7 +16937,7 @@ Seher Vakti | 50401
 Sular Durulmuyor | 48632
 Çaylak | 49679
 Immortal Love | 31998
-The Presidents | 33261
+Os Presidentes | 33261
 Het bloed kruipt | 36178
 A Faxineira | 125282
 Ed's Nite In | 28411
@@ -17826,7 +17826,7 @@ The Curious House Guest | 9197
 Grasshopper Island | 73310
 Gylne tider | 34641
 The JR DIGS Show | 29552
-Jakten på kjærligheten | 111808
+Farmer Wants a Wife Norway | 111808
 Meet Mister Mom | 27645
 Mum's on Strike | 832
 The Studio | 247767
@@ -21327,7 +21327,7 @@ Affedilmeyen | 49790
 Class | 64073
 Semi-Homemade Cooking with Sandra Lee | 28116
 Seniorenclub | 117528
-Cities of the Underworld | 3675
+Cidades Ocultas | 3675
 Expedition ins Gehirn | 44015
 Mel-O-Toons | 34848
 Papi Ricky | 76594
@@ -21339,7 +21339,7 @@ Rocky + Drago | 338784
 100 Winners | 6027
 Craft in America | 21612
 Donau kulinarisch | 158922
-Mega Disasters | 6448
+Mega Desastres | 6448
 Quiznation | 1159
 Where Did It Come From? | 26150
 The Dame Edna Treatment | 4201
@@ -23066,7 +23066,7 @@ The Click List: Top 10 Videos | 16683
 Omer et le fils de l'étoile | 91961
 Setup | 24671
 Storyteller Café | 14856
-Battle 360 | 15549
+Batalha 360 | 15549
 Chloe's Closet | 34449
 The Florence Henderson Show | 23151
 Serendipity | 155323
@@ -32611,7 +32611,7 @@ Berg flyttar in | 55170
 Maron | 46653
 Kirstie | 58514
 The Returned | 62142
-America Unearthed | 46817
+Enigmas Revelados | 46817
 Zuidflank | 57929
 Les Z'invincibles | 214433
 The Wild Bunch | 249187
@@ -39161,7 +39161,7 @@ Asian Provocateur | 64065
 Incomunicados | 103735
 Conrad & Co | 108267
 Marley's Ghosts | 64077
-CO-ED | 306089
+Co-Ed | 306089
 Batwara | 297054
 Zulu Tuk Tuk | 137189
 Ex-onnelliset | 83588
@@ -46397,7 +46397,7 @@ I Did NOT See That One Coming! | 121140
 Benim Hala Umudum Var | 84213
 Jo Ishq Ki Marzi Woh Rab Ki Marzi | 17615
 Shakuntala | 17509
-The Tesla Files | 79291
+Nikola Tesla - Arquivos Perdidos | 79291
 Glitchy | 298528
 Wild Alaska Live | 72722
 Outpatients | 307437
@@ -54216,7 +54216,7 @@ Maravilhas da Linha Equatorial | 124712
 SAS Australia | 112867
 DW Documentary | 203004
 Voices of Fire: Novas Vozes do Gospel | 113450
-History's Greatest Escapes with Morgan Freeman | 131404
+Grandes Fugas com Morgan Freeman | 131404
 Gretel e o Hamster | 156606
 Snorkråkan | 122002
 Love Crisis | 105607
@@ -55192,7 +55192,7 @@ Eurovision France, c'est vous qui décidez | 204000
 Muj táta byl... | 120883
 My Fantastic Pag-ibig | 219362
 Revival | 254013
-The Proof is Out There | 116124
+Mistérios Revelados | 116124
 Gaav Gata Gajali | 300640
 Dom za vesanje | 102692
 Me Honar Superstar | 205144
@@ -55793,7 +55793,7 @@ Pindrop | 117898
 Free Enterprise | 128081
 Dani-se | 135196
 The Toys That Built America | 139096
-The Machines That Built America | 126943
+As Máquinas que Mudaram o Mundo | 126943
 Sleep Clinic | 25941
 Lorong Waktu | 50241
 Half as Interesting | 320458
@@ -63547,7 +63547,7 @@ NASA | 322115
 Rumms! Die News Show | 250099
 Clínica X | 284761
 All Town Aren't We | 247688
-The Mega-Brands That Built America | 231217
+As Mega-Marcas que Mudaram o Mundo | 231217
 Andes Extremo | 289246
 Bikau | 229800
 Videoland | 249277
@@ -65811,7 +65811,7 @@ Andrew Schrock | 283400
 The Never Ever Mets | 251851
 History's Greatest Warriors | 318181
 The Icons That Built America | 248931
-Mysteries Unearthed with Danny Trejo | 277573
+Mistérios Inexplorados com Danny Trejo | 277573
 The Family Business: New Orleans | 248311
 O Melhor Sabor da Cidade | 227123
 Real Vampires | 305074
@@ -72148,7 +72148,7 @@ Disney Animation's Songs in Sign Language | 322864
 Thema - Arte | 254310
 Vikraal Aur Gabraal | 39423
 K9 PD with Jim Belushi | 316918
-History's Greatest Machines with Dolph Lundgren | 319385
+Grandes Máquinas da História com Dolph Lundgren | 319385
 Celebrity MasterChef Vlaanderen | 229499
 Celebrity MasterChef Ireland | 294241
 Celebrity MasterChef Italia | 70780
@@ -72329,7 +72329,7 @@ Sujud Terakhir Encik Norman | 313672
 Keluarga Iskandar | 93023
 Late Call | 26678
 WrestleCentre Boot Camp | 336618
-Struwwelpeter | 332595
+Sonnental | 332595
 Orgulho | 315610
 Livet etter Paradise Hotel | 316449
 Islands | 76464
@@ -75892,7 +75892,7 @@ Escándalo, relato de una obsesión | 203505
 My Big Fat Gypsy Wedding | 37694
 Dinastia Del Monte | 34457
 Tales from Hungarian History | 112351
-History's Greatest Heists | 219382
+Grandes Roubos da História com Pierce Brosnan | 219382
 The Talent Show | 38860
 Puppy in My Pocket: Adventures in Pocketville | 41622
 Insensato Coração | 40811
@@ -76268,7 +76268,7 @@ Bastidores de uma Conspiração | 226772
 Melody | 221501
 20 Minutes | 48041
 Pat & Stan | 5954
-The Bermuda Triangle: Into Cursed | 214290
+Triângulo das Bermudas | 214290
 Mysteries at the Monument | 53570
 LOL: Last One Laughing Netherlands | 218529
 Revenge | 47669
@@ -78602,7 +78602,7 @@ Sabedoria na Prática | 343392
 Salmos in Concert | 343437
 Vencendo a mim mesma | 343398
 Godllywood Autoajuda Brasil | 343399
-Palestras Terapia do Amor | 343400
+Terapia do Amor | 343400
 Prosperidade com Deus | 343401
 Encontro com Deus | 343403
 Inteligência Espiritual | 343484
@@ -78667,7 +78667,7 @@ Podcast con Ellas | 343582
 A Graça Prática | 343426
 Minuto del Matrimonio | 343498
 Meditation on the word of God with Márcia Pires | 343501
-Palestras - A Noite da Alma | 343434
+A Noite da Alma | 343434
 Vigília do Espírito Santo | 343449
 O mistério da Arca da Aliança | 343450
 Meditación de la Palabra - Argentina | 343490
@@ -78758,22 +78758,11 @@ Club Seven | 25977
 Vasikantanssi | 343820
 Ever Increasing Faith | 41409
 Superstar | 66690
-#1 Single | 26645
 Antônia | 88373
-#VSéries | 88737
 Trapped | 325258
-#Freerayshawn | 98624
-#BlackAF | 101200
 Out of Office | 249926
 Big Bang | 228508
 Roommates | 17498
-#Fitgirls | 245190
-#millcore | 257217
-#Luimelia | 98842
-#Hashtag | 299830
-#PartiuBrasil | 125785
-#Datenight | 315248
-#Content | 133623
 Code van Coppens | 95995
 Hvem bor her? | 104322
 Profiles | 33815
@@ -78784,23 +78773,14 @@ Millionaire Hot Seat | 30751
 Guru | 154086
 Reflections | 65218
 Night Sweats | 343838
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
-#offline im Wald | 128177
-#STRANGELOVE | 272107
-#1 Chicken | 133791
 Mera Saaein | 343796
 Thakan | 343821
 Tarap | 103043
 Secret Dealers | 36244
-#Follow | 220802
-#beisenherz | 278602
 Filmoteca: Temas de Cine | 343781
 The 1% Club | 294440
-#TextMeWhenYouGetHome | 204948
-#OMG | 82792
 Klikkaa mua | 343725
 The Backrooms | 343831
-#Bhagar | 209329
 Clube do Livro | 343740
 Klassentreffen | 87440
 Offseason | 83513
@@ -78808,35 +78788,18 @@ Super | 231236
 Siyaah Series | 343811
 Lackadaisy: A Era do Jazz | 343780
 Shikaar | 343809
-#lovemilla | 317207
-#Cybersleuths: The Idaho Murders | 244442
 Comedy Express | 327331
-#LoveArmy - Où es-tu Jérôme ? | 249668
-#Dead2Me | 273157
 Tapped Out | 215805
-#Todas. Debanhi: una historia de redes | 285880
-#wallraffen | 290495
 Behroopia | 343789
 What You Need to Know | 343825
-#Bikerlive | 118267
-#WaddleOn | 299345
-#Hatetag | 257660
-#StArt | 225877
 Bolzen | 343783
 Symphonic Show | 343715
 Chama o VAR | 343857
-#News | 136497
-#qt1ma | 257776
-#TheAssignment | 82206
 Billy Bob Thornton Presents: The Mayflower | 343799
 Atlas Jams | 343808
 Fala que Eu Te Escuto | 343775
-#Sti | 247804
-#15SecondScare | 273908
-#BlackLove | 64624
 Reunião de Pastores | 343763
 Meditação e Reflexão | 343770
-#PartiuViajar | 343438
 Dienst voor de Discipelen | 343767
 France - Thérapie de l'Amour | 343739
 Mulheres da Bíblia | 343745
@@ -78866,26 +78829,141 @@ IntelliMen - Itália | 343765
 Eventos FJU - Argentina | 343743
 Segredos e Mistérios da Alma - Audiobook | 343761
 Peacock Palace | 343788
+DC Super Hero Girls | 64365
+Tanhaiyan | 116701
+Unreal Estate | 323841
+The Bible Project | 343778
+Naik Parveen | 343822
+Kommissar Dupin | 343839
+Main Bhi Ardhangini | 343867
+A Família Forsyte | 31153
+At the Movies | 3836
+Star Search | 6443
+Over the Rainbow | 343893
+Wild Animal Games | 5751
+Chiquititas | 58566
+The List | 6742
+DAG | 12910
+Wilhelmina | 42091
+The Sweet Life | 15500
+Countrytime | 35004
+The Winners | 25926
+Rubi | 18059
+Trato hecho | 3730
+The Outhouse | 438
+Experimental | 63491
+Faites comme chez vous | 92990
+Metropolis | 27146
+Sprint! | 37072
+#1 Single | 26645
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+Jalta | 222989
+Take Me Out | 118389
+#Fitgirls | 245190
+Shayad | 343878
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+The Journey | 275976
+#PartiuBrasil | 125785
+#Datenight | 315248
+#Content | 133623
+ESPN FC | 225648
+Maestro | 55598
+Evacuation | 229825
+Day 1's | 329926
+Aqua Kids | 20007
+Coronaville | 343910
+Guest House | 34244
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+Bahu Raniyaan | 72318
+How'd You Get So Rich? | 222358
+#1 Chicken | 133791
+Fun Time | 26467
+Mera Yaqeen | 343877
+Playground | 73804
+Match | 153493
+Benjamin Franklin | 49075
+Expedition Wild | 37251
+#Follow | 220802
+#beisenherz | 278602
+#TextMeWhenYouGetHome | 204948
+Angels Among Us | 43148
+#OMG | 82792
+The Legend of Sky Lord | 115787
+Os Cavaleiros do Zodíaco: The Lost Canvas | 343947
+#Bhagar | 209329
+Her Story | 120729
+Kennt Jeder! SWR Sketch-Comedy | 343928
+Kara | 250459
+Wild Wonders with Brooke | 259364
+Never Ever | 343902
+#lovemilla | 317207
+América Selvagem | 99511
+Inside Entertainment | 12102
+#Cybersleuths: The Idaho Murders | 244442
+Di Antara Dua Cinta | 236462
+#LoveArmy - Où es-tu Jérôme ? | 249668
+The 50 | 248516
+#Dead2Me | 273157
+MasterChef Germany | 343932
+Restart | 108460
+#Todas. Debanhi: una historia de redes | 285880
+#wallraffen | 290495
+#Bikerlive | 118267
+#WaddleOn | 299345
+Basement 51 | 343935
+Jodi No. 1 | 278903
+Métis Foodies | 343958
+#Hatetag | 257660
+#StArt | 225877
+Dumb Bunny & Jack Ass | 343901
+Thariq Ridzuwan: His Treasure | 298549
+Canadian Film Makers | 33702
+Tulisa: The Reckoning | 343879
+Undercover Lover | 28888
+Whisper Sisters | 343917
+#News | 282639
+#qt1ma | 257776
+#TheAssignment | 82206
+Clear Lakes 44 | 343891
+Pesadilla en la Cocina - México | 343945
+Game of Glory | 325816
+#Sti | 247804
+#15SecondScare | 273908
+#BlackLove | 64624
+#PartiuViajar | 343438
+Monsters: The Truth Behind the Myths | 339922
+Col·lapse | 270840
+Anthony's Balls | 343918
+I Want to Break Free | 343610
+Beyond the Rave | 343720
+Seven Doors | 279517
+Le maître du jeu Junior | 343900
+Taarten van Babel | 252345
+The Art of Deception | 335251
+The Cursed Zoo | 341960
+The Linares Files | 343835
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
 #atherapefti | 272006
-DC Super Hero Girls | 64365
 #Shelfie with Dan Hong | 70150
 #HoodDocumentary | 252647
-Tanhaiyan | 116701
-Unreal Estate | 323841
+Rudolf | 343880
 #ParangNormal Activity | 87966
 #ThatThingFromBefore | 293123
 #ThisIsACoup | 325396
-The Bible Project | 343778
+Meri Ladli | 343875
 #hetisingewikkeld | 122958
 #WarGames | 78811
 #CasaDoCais | 75803
-Naik Parveen | 343822
 #MeToo, Now What? | 76771
-Kommissar Dupin | 343839
 #LikeMe | 96246
 #Washed | 278896
+Indipedia | 343884
 #Metsähaaste | 276012
-Main Bhi Ardhangini | 343867
