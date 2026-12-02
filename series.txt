@@ -3612,7 +3612,7 @@ Os Piratas das Águas Sombrias | 3850
 Plaza Patrol | 28739
 Príncipe Valente | 529
 Princesses | 9804
-Os Prós e os Contras | 30865
+Pros and Cons | 30865
 Reasonable Doubts | 13444
 The Red Green Show | 2400
 The Ren & Stimpy Show | 504
@@ -19915,7 +19915,7 @@ Australia's Next Top Model | 3329
 Commander Castle | 235646
 Dollar Bahu | 16206
 Familjen Schedblad | 236376
-The Little Polar Bear | 253920
+Der kleine Eisbär | 253920
 Lauras Stern | 40625
 Süddeutsche Zeitung TV | 337827
 Bugged | 100549
@@ -39692,7 +39692,7 @@ Dream Home | 255397
 Designated Survivor | 67026
 Begusarai | 65683
 Bloqués | 63871
-Partiu | 270911
+Partiu?! | 270911
 Tout est vrai (ou presque) | 103649
 Vanderpump Rules After Show | 252655
 El encantador | 131183
@@ -54558,7 +54558,7 @@ RIP 2020 | 114104
 The Fall of Anne Boleyn | 113783
 Mid Wicket Tales with Naseeruddin Shah | 220475
 Mapa de Lugares Amaldiçoados | 114125
-Prêmio Multishow | 218867
+Prêmio Multishow de Música Brasileira | 218867
 Rettai Roja | 277530
 Tukhang | 89243
 Ikaw lang ang iibigin | 75703
@@ -61693,7 +61693,7 @@ Picture Locked | 274626
 Sign of the Times | 120284
 Formula E Unplugged | 139673
 Wear the Rose: An England Rugby Dream | 211579
-Alemanha Shore | 153246
+Germany Shore | 153246
 Al Jazeera Investigates | 47905
 The World Cook | 216992
 Magyar gyárak a millenium korában | 79940
@@ -64753,7 +64753,7 @@ Lions: Now or Never | 340805
 Le Fil d'Ariane | 239544
 Slum Golf | 239778
 Mindblow | 252489
-França Shore | 239334
+Frenchie Shore | 239334
 Our Paradise | 16714
 Berättelsen om Killinggänget | 242770
 Fully Ramblomatic | 327085
@@ -78992,69 +78992,32 @@ Lo imperdonable | 62552
 Nursery School Time | 24334
 Talk About | 9752
 Life on Mars | 3725
-#1 Single | 26645
 Inside the Box | 344003
-#VSéries | 88737
-#Freerayshawn | 98624
-#BlackAF | 101200
 Rapariga Samurai | 8823
 River of No Return | 203483
 The Phone | 18517
-#Fitgirls | 245190
-#millcore | 257217
 10 | 74094
-#Luimelia | 98842
-#Hashtag | 299830
 Generation Renovation | 27963
-#PartiuBrasil | 125785
-#Datenight | 315248
-#Content | 133623
 Twenty Questions | 5695
 Umineko When They Cry | 344096
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
 Wingman | 272704
-#offline im Wald | 128177
-#STRANGELOVE | 272107
 The Climb | 75004
 Supermax | 73927
-#1 Chicken | 133791
-#Follow | 220802
-#beisenherz | 278602
-#TextMeWhenYouGetHome | 204948
-#OMG | 82792
-#Bhagar | 209329
 Just for Fun | 29039
 First Dates | 84443
 Music to See | 33521
 Albert Åberg | 320793
 Horatio and the Plasticines | 125396
-#lovemilla | 70021
-#Cybersleuths: The Idaho Murders | 244442
-#LoveArmy - Où es-tu Jérôme ? | 249668
 Ctrl.Alt.Del | 61760
-#Dead2Me | 273157
-#Todas. Debanhi: una historia de redes | 285880
-#wallraffen | 290495
 Roda Viva | 344158
-#Bikerlive | 118267
 Log Kya Kahenge | 344135
-#WaddleOn | 299345
-#Hatetag | 257660
-#StArt | 225877
 Lone Star Homicide | 344171
 Holy Days | 344163
 Onkel Ruben und das Loch im Garten | 344118
 Kaisa Yeh Ishq | 337289
-#News | 136497
-#qt1ma | 257776
 Newsbeat | 35018
-#TheAssignment | 82206
 24 stjärnors julkalender | 344105
-#Sti | 247804
-#15SecondScare | 273908
-#BlackLove | 64624
 Palavra Amiga do Bispo Macedo | 343593
-#PartiuViajar | 343438
 The Brothers Who Love Me | 343687
 Spicy Sessions | 298362
 Victor og Rob ser Forræder | 225352
@@ -79062,20 +79025,158 @@ Curry med korre | 296663
 Den Store Julefortælling | 335841
 Les Vivalistes | 318935
 Vai, Brasil | 324444
+Jesus Chatline | 202165
+Break the Bank | 9803
+Musical Chairs | 15010
+Inspetor Bugiganga | 4035
+Vingadores do Espaço | 95242
+The Tick | 67487
+Beck | 43288
+Wild Animal Games | 5749
+Marsupilami | 35483
+Through the Keyhole | 85051
+VS. | 84619
+O Fiel E a Pedra | 344340
+Floradas na Serra | 344339
+Partidas Dobradas | 344341
+O Resto É Silêncio | 344342
+A Vingança | 19603
+Amándote | 216923
+Atribulações de um Psiquiatra | 23109
+Get Up, Stand Up | 55188
+Tabou | 281234
+Turn It Up! | 23952
+Haunted | 3830
+Encrucijada | 319198
+The Fat | 45678
+Mudança de Vida | 46433
+The Magic of Music | 58329
+Vice Versa | 100362
+Capital | 64505
+Who Gets the Dog? | 14302
+#1 Single | 26645
+Love to Love | 3960
+The Monastery | 7976
+Hello Goodbye | 65662
+Where in the World? | 235720
+Kundo Phuler Mala | 344421
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+Just for you | 344275
+Meta Runner | 344282
+Lalola | 5430
+#Fitgirls | 245190
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+Experimenten | 65453
+Ful Haus | 23320
+Nieprawdopodobne, a jednak... | 344370
+#PartiuBrasil | 125785
+#Datenight | 315248
+How to Build | 103702
+Kin | 236621
+Bandhan | 309028
+#Content | 133623
+Honey Trap | 344318
+Secret | 306561
+Lasse Åberg - En ängslig gosses memoarer | 344310
+Colors | 289031
+Tiger | 116455
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+Your Worst Animal Nightmares | 31503
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+#1 Chicken | 133791
+True Horror | 25501
+The Dark Web | 116690
+NewsWatch | 5140
+Moose | 344268
+Over to William | 344213
+UpRooted | 210032
+#Follow | 220802
+Basera | 30843
+#beisenherz | 278602
+#TextMeWhenYouGetHome | 204948
+#OMG | 82792
+#Bhagar | 209329
+O' | 58263
+Fallen: Luz e Sombra | 214945
+Hidden Secrets | 344241
+1821 | 113897
+Playing Fields | 274623
+Beneath the Surface | 289995
+#lovemilla | 317207
+#Cybersleuths: The Idaho Murders | 244442
+#LoveArmy - Où es-tu Jérôme ? | 249668
+What's in the Picture | 29739
+Desert Doc | 344215
+#Dead2Me | 273157
+Die Derbys - Die legendären Fußball-Duelle der Welt | 282118
+Power of Love | 284554
+#Todas. Debanhi: una historia de redes | 285880
+Inanimate Insanity | 344404
+#wallraffen | 290495
+#Bikerlive | 118267
+#WaddleOn | 299345
+Blood on the Clocktower | 308876
+The Advent Calendar | 344334
+Desnorte | 344202
+Error | 322384
+#Hatetag | 257660
+#StArt | 225877
+Desire: Submission | 344288
+Extraordinary Wild Animals | 344332
+Para(NOT!)Normal | 344409
+Una Piccola Formalità | 344389
+Operation Find Maya a Man | 344295
+My Man's Keeper | 344293
+#News | 136497
+#qt1ma | 257776
+#TheAssignment | 82206
+Jack Girls | 344291
+Strict | 344296
+The Jim Haggerty Show | 344387
+Visorna & William | 344362
+#Sti | 247804
+#15SecondScare | 273908
+#BlackLove | 64624
+#PartiuViajar | 343438
+Bløggerne | 344232
+Gül ve Diken | 53798
+Kincsvadászok | 244371
+Älskade vän | 272526
+Dom Chinea's Cornish Workshop | 316146
+Lorraine Kelly's Norwegian Odyssey | 310050
+Ingo Thiel | 139204
+Jowanne, la psy des stars | 130199
+Misi mókus kalandjai | 155463
+Tark-e-Tamanna | 337266
+Girl Failure | 314012
+VM-kalender | 344246
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
 #atherapefti | 272006
 #Shelfie with Dan Hong | 70150
 #HoodDocumentary | 252647
-Jesus Chatline | 202165
+Sprinter Galore | 344235
 #ParangNormal Activity | 87966
 #ThatThingFromBefore | 293123
+Joulukalenteri: Jäätävä seikkailu | 344399
 #ThisIsACoup | 325396
+Roadkill | 111573
 #hetisingewikkeld | 122958
+Hello! | 344216
 #WarGames | 78811
 #CasaDoCais | 75803
 #MeToo, Now What? | 76771
+Samme tid neste år | 344250
 #LikeMe | 96246
+De Dino show | 55308
 #Washed | 278896
+Baba Jani | 344242
+Bill Gunter U.S. Marshal | 344358
 #Metsähaaste | 276012
+The Perfect Match | 39503
