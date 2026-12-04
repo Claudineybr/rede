@@ -19560,7 +19560,7 @@ Handyman Superstar Challenge | 1361
 Hart of the Annex | 24568
 Heroes of History | 28960
 James the Cat | 13323
-Les jules: Chienne de vie... | 194943
+¡Que vida de cão! | 194943
 Kampung Boy | 33776
 Little Monsters | 34516
 Marco Polo | 60699
@@ -68233,7 +68233,7 @@ Stormester - vindernes vinder | 238252
 Stormester - en chance til | 249146
 Anonim | 273571
 Sto se bore misli moje | 278567
-Ligeramente diva | 271040
+Ligeiramente Diva | 271040
 Badshah Begum | 242026
 Bakhtawar | 236507
 Homebrew Tea | 314907
@@ -73308,7 +73308,7 @@ The Wakey Show | 307688
 Yuer Marn | 57937
 Torsk på Tuben | 338361
 Ud i Verden | 331703
-This Is A Game Show? | 330678
+This Is a Game Show? | 330678
 Kyunki Rishton Ke Bhi Roop Badalte Hain | 319143
 Bij Andy in de auto! | 302208
 The Restaurant War Thailand | 329875
@@ -79230,75 +79230,38 @@ Záchranári | 133701
 Los Capo | 344577
 Fiesta | 25217
 Saksi | 6123
-#1 Single | 26645
 Love to Love | 2684
 Terri McIntyre | 29850
-#VSéries | 88737
 She's Crafty | 26335
-#Freerayshawn | 98624
-#BlackAF | 101200
 Die Bachelorette | 205325
 Je t'aime | 117098
 Viral | 242537
-#Fitgirls | 245190
-#millcore | 257217
 Sternstunde Philosophie | 320253
-#Luimelia | 98842
-#Hashtag | 299830
 Up Close | 6574
-#PartiuBrasil | 125785
-#Datenight | 315248
 Turnabout | 11293
 Black Gold | 315435
 Hour of Mystery | 344560
-#Content | 133623
 My Life in Food | 60397
 Stuck | 52644
 Saga | 133963
 So That Happened | 76687
 Noob | 274505
 Take This House and Sell It | 24987
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
-#offline im Wald | 128177
-#STRANGELOVE | 272107
-#1 Chicken | 133791
 Playground | 135492
 aurA | 338272
-#Follow | 220802
-#beisenherz | 278602
-#TextMeWhenYouGetHome | 204948
 Born to Dance: Laurieann Gibson | 39696
-#OMG | 82792
 Kontra 24 | 344566
-#Bhagar | 209329
 J | 99256
-#lovemilla | 317207
-#Cybersleuths: The Idaho Murders | 244442
 One Pace | 344627
 Star King | 33528
-#LoveArmy - Où es-tu Jérôme ? | 249668
-#Dead2Me | 273157
 Buy My Boss | 275947
 Wifi | 243895
 Home Is Where the Heart Is | 318174
 The Trembling of Cicada | 344572
-#Todas. Debanhi: una historia de redes | 285880
-#wallraffen | 290495
-#Bikerlive | 118267
-#WaddleOn | 299345
-#Hatetag | 257660
-#StArt | 225877
 Gucci. End Games | 344615
-#News | 136497
-#qt1ma | 257776
 Heróis da Ecologia | 289806
-#TheAssignment | 82206
 Rooster Teeth: Entertainment System | 344624
-#Sti | 247804
-#15SecondScare | 273908
 Dragan | 344578
-#BlackLove | 64624
-#PartiuViajar | 343438
 Méxicanicos: Estado de México | 312686
 Alexandra - Syns vi inte finns vi inte | 320363
 Mohabbat Zindabad | 15962
@@ -79321,14 +79284,66 @@ Yared kommt rum | 256303
 9 Months | 126765
 Pakeeza Phuppo | 259456
 Don't Forget Me: The Disappearance of Amy Fitzpatrick | 344108
+Khushi | 235289
+Zona de Conflito | 259075
+#1 Single | 26645
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+#Fitgirls | 245190
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+#PartiuBrasil | 125785
+#Datenight | 315248
+#Content | 133623
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+#1 Chicken | 133791
+#Follow | 220802
+#beisenherz | 278602
+#TextMeWhenYouGetHome | 204948
+#OMG | 82792
+#Bhagar | 209329
+#lovemilla | 317207
+#Cybersleuths: The Idaho Murders | 244442
+#LoveArmy - Où es-tu Jérôme ? | 249668
+#Dead2Me | 273157
+#Todas. Debanhi: una historia de redes | 285880
+#wallraffen | 290495
+#Bikerlive | 118267
+#WaddleOn | 299345
+#Hatetag | 257660
+#StArt | 225877
+#News | 136497
+#qt1ma | 257776
+#TheAssignment | 82206
+#Sti | 247804
+#15SecondScare | 273908
+#BlackLove | 64624
+#PartiuViajar | 343438
+Sarah Tacke | 325775
+Caminhada da fé | 343777
+Programa the Love School - Laboratório | 343756
+The Love School - Brasil | 343747
+The Love School - Mundo | 343759
+Unexplored Waters | 329719
+Escola do Amor Responde | 343755
+Um dia na vida | 327281
+EBI - Escola Bíblica Infantil | 275526
+Numa missão | 343751
+Entrelinhas | 292091
+Celebração dos Casamentos | 343757
+Nossa História | 343773
+Rompiendo el silencio | 343774
+Aulinhas On-line | 343746
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
 #atherapefti | 272006
-Khushi | 235289
 #Shelfie with Dan Hong | 70150
 #HoodDocumentary | 252647
-Zona de Conflito | 259075
 #ParangNormal Activity | 87966
 #ThatThingFromBefore | 293123
 #ThisIsACoup | 325396
