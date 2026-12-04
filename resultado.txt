@@ -1,6 +1,6 @@
 ===================================================================
   CLAUFLIX - RELATORIO GERAL ACUMULADO
-  Processados: 762704 | Achados: 9975 | Descartados: 752729
+  Processados: 762761 | Achados: 9975 | Descartados: 752786
 ===================================================================
 
   Servidores onde apareceram:
