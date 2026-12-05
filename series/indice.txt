@@ -23923,7 +23923,7 @@ LISTA DAS SERIES PROCURADAS
 7967  The Rachel Maddow Show  ->  NAO ACHEI
 5928  Surviving Suburbia  ->  NAO ACHEI
 30064  Mobsters  ->  NAO ACHEI
-18520  Diva Sob Medida  ->  NAO ACHEI
+18520  Sob Medida  ->  NAO ACHEI
 23923  Engine Room  ->  NAO ACHEI
 37386  G2G: Got to Go!  ->  NAO ACHEI
 8670  Holidays in the Danger Zone  ->  NAO ACHEI
@@ -43225,7 +43225,7 @@ LISTA DAS SERIES PROCURADAS
 90961  Terror em Duas Frases  ->  NAO ACHEI
 118029  Giver det mening ifølge Torben Chris  ->  NAO ACHEI
 213617  Ar3na  ->  NAO ACHEI
-74739  Unigata  ->  NAO ACHEI
+74739  Unigata!  ->  NAO ACHEI
 128537  Lost & Found, NY  ->  NAO ACHEI
 71489  Inside the FBI: New York  ->  NAO ACHEI
 73684  Olivier  ->  NAO ACHEI
@@ -63988,7 +63988,7 @@ LISTA DAS SERIES PROCURADAS
 238855  Saubhagyavati Bhava: Niyam Aur Shartein Laagu  ->  NAO ACHEI
 283760  Love Under Construction  ->  NAO ACHEI
 251595  White Fever  ->  NAO ACHEI
-233732  Jo Bachay Hain Sang Samait Lo  ->  NAO ACHEI
+233732  All the Love Our Hearts Carry  ->  NAO ACHEI
 229923  De Raad van Soekie  ->  NAO ACHEI
 233583  The Missing Husband  ->  NAO ACHEI
 229023  Eu e o Ursinho Pooh  ->  NAO ACHEI
@@ -72190,7 +72190,7 @@ LISTA DAS SERIES PROCURADAS
 316638  ABC National Forum  ->  NAO ACHEI
 135752  Burning Rose  ->  NAO ACHEI
 320680  Baby Einstein: Closer Look  ->  NAO ACHEI
-310430  Doktor: Baska Hayatta  ->  NAO ACHEI
+310430  Doctor: In Another Life  ->  NAO ACHEI
 155841  Mandelmanns gård  ->  NAO ACHEI
 247196  San Marino Song Contest  ->  NAO ACHEI
 318742  Home for Good  ->  NAO ACHEI
@@ -79304,6 +79304,74 @@ LISTA DAS SERIES PROCURADAS
 343773  Nossa História  ->  NAO ACHEI
 343774  Rompiendo el silencio  ->  NAO ACHEI
 343746  Aulinhas On-line  ->  NAO ACHEI
+214200  Q.E.D.  ->  NAO ACHEI
+38190  The Jo Stafford Show  ->  NAO ACHEI
+28827  Son of the Bride  ->  NAO ACHEI
+246090  Shazam!  ->  NAO ACHEI
+117815  Sinhá Moça  ->  NAO ACHEI
+15703  Robin  ->  NAO ACHEI
+36636  Sede de Vingança  ->  NAO ACHEI
+201077  Guadalupe  ->  NAO ACHEI
+208378  La mujer de mi vida  ->  NAO ACHEI
+84098  Flashback  ->  NAO ACHEI
+28707  A Ilha da Tentação - EUA  ->  NAO ACHEI
+100789  Superintendent Winter  ->  NAO ACHEI
+225181  Skate  ->  NAO ACHEI
+33774  Prime Time  ->  NAO ACHEI
+327325  Die kranken Schwestern  ->  NAO ACHEI
+90935  Express Yourself  ->  NAO ACHEI
+47021  Wedding Day  ->  NAO ACHEI
+13083  Occupation double  ->  NAO ACHEI
+4686  Ben 10  ->  NAO ACHEI
+17915  Mil e Uma Noites  ->  NAO ACHEI
+127314  Welcome Home  ->  NAO ACHEI
+344661  Mein Leben  ->  NAO ACHEI
+29994  Trip of a Lifetime  ->  NAO ACHEI
+277533  Sembaruthi  ->  NAO ACHEI
+86173  Small Fortune (US)  ->  NAO ACHEI
+298529  Do Not Disturb  ->  NAO ACHEI
+43563  One-Night  ->  NAO ACHEI
+57447  The Bite  ->  NAO ACHEI
+130488  Baakiyalakshmi  ->  NAO ACHEI
+23577  Twenty Questions  ->  NAO ACHEI
+139480  Angry Birds Slingshot Stories  ->  NAO ACHEI
+47036  The Moment  ->  NAO ACHEI
+29485  Mouth to Mouth  ->  NAO ACHEI
+319067  Devoted  ->  NAO ACHEI
+321637  Prisoner of Love  ->  NAO ACHEI
+42354  The Unsellables  ->  NAO ACHEI
+33764  Scrappers  ->  NAO ACHEI
+344701  Marble Hornets  ->  NAO ACHEI
+344673  Me lo dijo un adivino  ->  NAO ACHEI
+76934  Impossible Builds  ->  NAO ACHEI
+313628  The Truth About My Murder  ->  NAO ACHEI
+271739  Feral  ->  NAO ACHEI
+31416  Beyond the Darklands  ->  NAO ACHEI
+48298  Summer Fever  ->  NAO ACHEI
+71233  Reféns do Poder  ->  NAO ACHEI
+59155  Property Envy  ->  NAO ACHEI
+209607  Sister  ->  NAO ACHEI
+322366  2027  ->  NAO ACHEI
+25604  Breaking the Ice  ->  NAO ACHEI
+344706  Internecion Cube  ->  NAO ACHEI
+344652  Magic Micro Mission  ->  NAO ACHEI
+18241  THE  ->  NAO ACHEI
+64920  Tricked  ->  NAO ACHEI
+255385  Fouk Selk  ->  NAO ACHEI
+297485  Conditions  ->  NAO ACHEI
+344695  Bunch of Friends  ->  NAO ACHEI
+344663  Kadebwe  ->  NAO ACHEI
+344653  Rent a Black  ->  NAO ACHEI
+24150  Woman's World  ->  NAO ACHEI
+341005  El Escondite  ->  NAO ACHEI
+310486  CNN Fim de Tarde  ->  NAO ACHEI
+310379  CNN Meia Noite  ->  NAO ACHEI
+332738  Gover zoekt Vrienden  ->  NAO ACHEI
+343758  Reportagens Especiais - A História de Abraão  ->  NAO ACHEI
+343562  Geef niet Op! - Nederland  ->  NAO ACHEI
+344725  Audience Music  ->  NAO ACHEI
+344672  Dariba Diaries  ->  NAO ACHEI
+82798  1983  ->  NAO ACHEI
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
 118267  ->  NAO ACHEI
