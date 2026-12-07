@@ -1,10 +1,10 @@
 SERIE: Marcados Pelo Passado
 NUMERO DA SERIE: 271548
 ===================================================================
-Episodios encontrados: 146
+Episodios encontrados: 166
 
 SERVIDOR: shd12
-  Temporada 1 (146 episodios): 1-146
+  Temporada 1 (166 episodios): 1-166
     http://shd12.oneplayer.site/token/SHD12/271548/1x1.mp4
     http://shd12.oneplayer.site/token/SHD12/271548/1x2.mp4
     http://shd12.oneplayer.site/token/SHD12/271548/1x3.mp4
@@ -151,5 +151,25 @@ SERVIDOR: shd12
     http://shd12.oneplayer.site/token/SHD12/271548/1x144.mp4
     http://shd12.oneplayer.site/token/SHD12/271548/1x145.mp4
     http://shd12.oneplayer.site/token/SHD12/271548/1x146.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x147.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x148.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x149.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x150.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x151.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x152.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x153.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x154.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x155.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x156.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x157.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x158.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x159.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x160.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x161.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x162.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x163.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x164.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x165.mp4
+    http://shd12.oneplayer.site/token/SHD12/271548/1x166.mp4
 
 206/200 = o arquivo do episodio existe. 404 = nao existe.

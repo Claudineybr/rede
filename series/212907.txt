@@ -1,10 +1,10 @@
 SERIE: La Promesa
 NUMERO DA SERIE: 212907
 ===================================================================
-Episodios encontrados: 515
+Episodios encontrados: 535
 
 SERVIDOR: shd11
-  Temporada 1 (515 episodios): 1-144, 148-312, 321-526
+  Temporada 1 (535 episodios): 1-144, 148-312, 321-546
     http://shd11.oneplayer.site/token/SHD11/212907/1x1.mp4
     http://shd11.oneplayer.site/token/SHD11/212907/1x2.mp4
     http://shd11.oneplayer.site/token/SHD11/212907/1x3.mp4
@@ -520,5 +520,25 @@ SERVIDOR: shd11
     http://shd11.oneplayer.site/token/SHD11/212907/1x524.mp4
     http://shd11.oneplayer.site/token/SHD11/212907/1x525.mp4
     http://shd11.oneplayer.site/token/SHD11/212907/1x526.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x527.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x528.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x529.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x530.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x531.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x532.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x533.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x534.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x535.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x536.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x537.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x538.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x539.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x540.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x541.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x542.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x543.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x544.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x545.mp4
+    http://shd11.oneplayer.site/token/SHD11/212907/1x546.mp4
 
 206/200 = o arquivo do episodio existe. 404 = nao existe.
