@@ -1,0 +1,11 @@
+SERIE: Secret Service
+NUMERO DA SERIE: 287450
+===================================================================
+Episodios encontrados: 2
+
+SERVIDOR: shd13
+  Temporada 1 (2 episodios): 1-2
+    http://shd13.oneplayer.site/SHD13/287450/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/287450/1x2.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.

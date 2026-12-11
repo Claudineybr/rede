@@ -1,0 +1,15 @@
+SERIE: A Hora do Pesadelo: O Terror de Freddy Krueger
+NUMERO DA SERIE: 4346
+===================================================================
+Episodios encontrados: 6
+
+SERVIDOR: shd13
+  Temporada 1 (6 episodios): 1-6
+    http://shd13.oneplayer.site/SHD13/4346/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/4346/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/4346/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/4346/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/4346/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/4346/1x6.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.

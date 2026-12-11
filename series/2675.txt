@@ -1,0 +1,42 @@
+SERIE: A Pequena Sereia
+NUMERO DA SERIE: 2675
+===================================================================
+Episodios encontrados: 31
+
+SERVIDOR: shd13
+  Temporada 1 (14 episodios): 1-14
+    http://shd13.oneplayer.site/SHD13/2675/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x6.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x7.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x8.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x9.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x10.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x11.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x12.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x13.mp4
+    http://shd13.oneplayer.site/SHD13/2675/1x14.mp4
+  Temporada 2 (9 episodios): 1-9
+    http://shd13.oneplayer.site/SHD13/2675/2x1.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x2.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x3.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x4.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x5.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x6.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x7.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x8.mp4
+    http://shd13.oneplayer.site/SHD13/2675/2x9.mp4
+  Temporada 3 (8 episodios): 1-8
+    http://shd13.oneplayer.site/SHD13/2675/3x1.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x2.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x3.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x4.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x5.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x6.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x7.mp4
+    http://shd13.oneplayer.site/SHD13/2675/3x8.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.

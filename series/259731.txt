@@ -1,0 +1,15 @@
+SERIE: His & Hers
+NUMERO DA SERIE: 259731
+===================================================================
+Episodios encontrados: 6
+
+SERVIDOR: shd13
+  Temporada 1 (6 episodios): 1-6
+    http://shd13.oneplayer.site/SHD13/259731/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/259731/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/259731/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/259731/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/259731/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/259731/1x6.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.

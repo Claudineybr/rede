@@ -1,0 +1,18 @@
+SERIE: Love Story
+NUMERO DA SERIE: 131142
+===================================================================
+Episodios encontrados: 9
+
+SERVIDOR: shd13
+  Temporada 1 (9 episodios): 1-9
+    http://shd13.oneplayer.site/SHD13/131142/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x6.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x7.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x8.mp4
+    http://shd13.oneplayer.site/SHD13/131142/1x9.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
