@@ -1,6 +1,8 @@
 name: Procurar series
 
 on:
+  schedule:
+    - cron: '0 6 * * 6'   # todo sabado as 06:00 UTC (03:00 no Brasil)
   workflow_dispatch:
     inputs:
       arquivo:
@@ -660,6 +662,7 @@ jobs:
           steps.preparar.outputs.VAZIO == '0' &&
           steps.preparar.outputs.FALTAM != '0' &&
           (
+            github.event_name == 'schedule' ||
             github.event_name == 'push' ||
             inputs.auto_run == true ||
             github.event.inputs.auto_run == 'true'
