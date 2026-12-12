@@ -3379,7 +3379,7 @@ LISTA DAS SERIES PROCURADAS
 14396  As Aventuras do Super Mario Bros. 3  ->  NAO ACHEI
 478  Capitão Planeta  ->  NAO ACHEI
 11617  Carol e Companhia  ->  NAO ACHEI
-289584  O Diário de Sherlock Holmes  ->  NAO ACHEI
+289584  The Casebook of Sherlock Holmes  ->  NAO ACHEI
 15189  Chancer  ->  NAO ACHEI
 15674  City  ->  NAO ACHEI
 113177  Claxon  ->  NAO ACHEI
@@ -79683,6 +79683,48 @@ LISTA DAS SERIES PROCURADAS
 57360  Good Vibrations  ->  NAO ACHEI
 345306  Calvin Klein: Inside Out  ->  NAO ACHEI
 345276  Neiti Etiketti  ->  NAO ACHEI
+13771  The Doctors  ->  NAO ACHEI
+130938  Love Connection  ->  NAO ACHEI
+25740  Web  ->  NAO ACHEI
+256773  The List  ->  NAO ACHEI
+194777  Show Me the Money  ->  NAO ACHEI
+25724  Country Roads  ->  NAO ACHEI
+308906  Showtime  ->  NAO ACHEI
+59204  Ibiza Uncovered  ->  NAO ACHEI
+289830  Focus  ->  NAO ACHEI
+233846  Kamikaze  ->  NAO ACHEI
+52334  The Entertainer  ->  NAO ACHEI
+4518  Encantadia  ->  NAO ACHEI
+329785  Kaya  ->  NAO ACHEI
+273390  Höök  ->  NAO ACHEI
+195583  Millennials  ->  NAO ACHEI
+89473  Faceless  ->  NAO ACHEI
+63859  Runaway  ->  NAO ACHEI
+31293  Knesset  ->  NAO ACHEI
+302576  Taxitramas  ->  NAO ACHEI
+129328  Paris 16ème  ->  NAO ACHEI
+207012  Marry Me, Marry My Family  ->  NAO ACHEI
+278180  Holding  ->  NAO ACHEI
+345403  Hivemind  ->  NAO ACHEI
+247293  Vida de Casal  ->  NAO ACHEI
+35762  Pure Pwnage  ->  NAO ACHEI
+79428  Interpol  ->  NAO ACHEI
+33575  Journal  ->  NAO ACHEI
+18744  Fazenda de Quatro Caminhos  ->  NAO ACHEI
+72908  Bigg Boss Tamil  ->  NAO ACHEI
+345368  El show de Perico  ->  NAO ACHEI
+345336  Malanowski  ->  NAO ACHEI
+317975  Error  ->  NAO ACHEI
+345395  Sin condena  ->  NAO ACHEI
+156366  3000  ->  NAO ACHEI
+345392  Toupee  ->  NAO ACHEI
+341122  Jig  ->  NAO ACHEI
+345338  Sam Juan to Love  ->  NAO ACHEI
+340882  Radici  ->  NAO ACHEI
+338392  Visibles  ->  NAO ACHEI
+339331  Snapped: Killer Moms  ->  NAO ACHEI
+30596  Radio with Pictures  ->  NAO ACHEI
+76186  Donna  ->  NAO ACHEI
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
 118267  ->  NAO ACHEI
