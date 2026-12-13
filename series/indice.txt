@@ -79665,7 +79665,7 @@ LISTA DAS SERIES PROCURADAS
 345247  Bi Dinle  ->  NAO ACHEI
 345332  Squid Game: The VIP Challenge  ->  NAO ACHEI
 317346  Getting Under Your Skin  ->  NAO ACHEI
-264310  20 allée de la danse  ->  NAO ACHEI
+264310  20 Dance Street  ->  NAO ACHEI
 345280  Top 6  ->  NAO ACHEI
 345240  The New Adventures of Hanuman  ->  NAO ACHEI
 345283  The Powerpuff Girls Show 2026  ->  NAO ACHEI
@@ -79725,6 +79725,58 @@ LISTA DAS SERIES PROCURADAS
 339331  Snapped: Killer Moms  ->  NAO ACHEI
 30596  Radio with Pictures  ->  NAO ACHEI
 76186  Donna  ->  NAO ACHEI
+121  Doctor Who  ->  NAO ACHEI
+9992  Dance Fever  ->  NAO ACHEI
+39027  Split Ends  ->  NAO ACHEI
+318274  Embassy  ->  NAO ACHEI
+11385  Dad  ->  NAO ACHEI
+235789  Blah Blah Blah  ->  NAO ACHEI
+128366  The Zoo  ->  NAO ACHEI
+24898  Anything for Money  ->  NAO ACHEI
+29957  Everybody's Talking  ->  NAO ACHEI
+345428  Mary Britten, M.D.  ->  NAO ACHEI
+58556  Talaash  ->  NAO ACHEI
+28029  Hatch's Mill  ->  NAO ACHEI
+26206  Heroes of Comedy  ->  NAO ACHEI
+101590  Katy  ->  NAO ACHEI
+80877  Insomnia  ->  NAO ACHEI
+28591  Girl in My Life  ->  NAO ACHEI
+32183  MTV News  ->  NAO ACHEI
+33673  What's New?  ->  NAO ACHEI
+345494  Åndernes magt  ->  NAO ACHEI
+345453  Puertas adentro  ->  NAO ACHEI
+29386  Serial Killers  ->  NAO ACHEI
+11072  MTV Live  ->  NAO ACHEI
+55172  I geitonia mas  ->  NAO ACHEI
+4851  The Verdict  ->  NAO ACHEI
+345518  Shubho Drishti  ->  NAO ACHEI
+345510  Pratham Pratishruti  ->  NAO ACHEI
+345484  Cooking Up a Fortune  ->  NAO ACHEI
+125489  Beauty Laid Bare  ->  NAO ACHEI
+297204  The Woods  ->  NAO ACHEI
+25179  Bucket List  ->  NAO ACHEI
+121113  La traque  ->  NAO ACHEI
+345456  Jhumur  ->  NAO ACHEI
+56787  Wild Case Files  ->  NAO ACHEI
+342255  Other Worlds: A Stranger Things Adventure  ->  NAO ACHEI
+25007  Rule the School  ->  NAO ACHEI
+345420  Boys  ->  NAO ACHEI
+345430  A House Called Bell Tower  ->  NAO ACHEI
+345435  Kanyasulkam  ->  NAO ACHEI
+345469  The Sharksons  ->  NAO ACHEI
+204888  Dilema  ->  NAO ACHEI
+56556  Obras do Nazismo  ->  NAO ACHEI
+14362  Mulher de Fibra  ->  NAO ACHEI
+345470  Navigating the World  ->  NAO ACHEI
+345450  We Begin at the End  ->  NAO ACHEI
+345480  Bunch of Friends  ->  NAO ACHEI
+61174  Bee e o Gatiorrinho  ->  NAO ACHEI
+345492  The Theresa Bruno Show  ->  NAO ACHEI
+344269  Billie Walker  ->  NAO ACHEI
+344413  Vanity Fair: Notorious  ->  NAO ACHEI
+336415  Duniya Takar Golam  ->  NAO ACHEI
+345408  Cyberpunk: Night City Stories  ->  NAO ACHEI
+320146  LA Story: Calabasas  ->  NAO ACHEI
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
 118267  ->  NAO ACHEI
