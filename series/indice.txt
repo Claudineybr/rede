@@ -40725,7 +40725,7 @@ LISTA DAS SERIES PROCURADAS
 40839  Buona la prima!  ->  NAO ACHEI
 293350  El Diario de Jason  ->  NAO ACHEI
 68617  Gatastrófico  ->  NAO ACHEI
-21134  Przygód kilka wróbla Cwirka  ->  NAO ACHEI
+21134  As Aventuras do Pardal Nico  ->  NAO ACHEI
 99550  Przygody kota Filemona  ->  NAO ACHEI
 220739  Juan Happy Love Story  ->  NAO ACHEI
 287257  F*ck Yes  ->  NAO ACHEI
@@ -69685,7 +69685,7 @@ LISTA DAS SERIES PROCURADAS
 292077  Like a Star  ->  NAO ACHEI
 313328  Hockey Fanatics  ->  NAO ACHEI
 291934  1000-lb Roomies  ->  NAO ACHEI
-319851  The Blame  ->  NAO ACHEI
+319851  A Culpa  ->  NAO ACHEI
 281321  Qui a poussé Mélodie?  ->  NAO ACHEI
 294034  Super Mega Cakes  ->  NAO ACHEI
 296205  Show Me Your Voice  ->  NAO ACHEI
@@ -73054,7 +73054,7 @@ LISTA DAS SERIES PROCURADAS
 325784  Pardhan  ->  NAO ACHEI
 338710  Journey to the West: The Lost Five Hundred Years  ->  NAO ACHEI
 317029  Genuss mit Beigeschmack  ->  NAO ACHEI
-336605  Gabby's Dollhouse: Makers and Bakers Holiday  ->  NAO ACHEI
+336605  A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal  ->  NAO ACHEI
 204375  Malika Encounter  ->  NAO ACHEI
 318327  Els 11 del Raval  ->  NAO ACHEI
 326194  Hot Ones: Pimenta Extra  ->  NAO ACHEI
@@ -79852,6 +79852,104 @@ LISTA DAS SERIES PROCURADAS
 93874  IV  ->  NAO ACHEI
 100918  Bibi & Tina  ->  NAO ACHEI
 345573  Animator vs. Animation  ->  NAO ACHEI
+82848  Revolution  ->  NAO ACHEI
+16720  Chase  ->  NAO ACHEI
+132350  Pinocchio  ->  NAO ACHEI
+29810  FM  ->  NAO ACHEI
+5462  Nightingales  ->  NAO ACHEI
+115750  Split Ends  ->  NAO ACHEI
+336786  Scoop  ->  NAO ACHEI
+2906  Cobra  ->  NAO ACHEI
+29640  Denton  ->  NAO ACHEI
+9315  Face to Face  ->  NAO ACHEI
+345749  Nattsudd  ->  NAO ACHEI
+337844  Zodiac  ->  NAO ACHEI
+286541  In the Wild  ->  NAO ACHEI
+73802  Tycoon  ->  NAO ACHEI
+12503  Runaround  ->  NAO ACHEI
+12583  Man O Man  ->  NAO ACHEI
+239971  Games World  ->  NAO ACHEI
+341503  Clarissa  ->  NAO ACHEI
+26011  55 North Maple  ->  NAO ACHEI
+345654  Six of the Best  ->  NAO ACHEI
+327326  Die kranken Schwestern  ->  NAO ACHEI
+44270  Hit  ->  NAO ACHEI
+345767  Castillo - Ein Drache mischt das Mittelalter auf  ->  NAO ACHEI
+308473  Zeg eens Euh!  ->  NAO ACHEI
+338953  Stripped  ->  NAO ACHEI
+17174  Ghosts  ->  NAO ACHEI
+80341  Sugar Rush  ->  NAO ACHEI
+341064  Ordinary People  ->  NAO ACHEI
+216956  Feride  ->  NAO ACHEI
+29309  Built for the Kill  ->  NAO ACHEI
+306182  Revealed  ->  NAO ACHEI
+326959  Déjà vu  ->  NAO ACHEI
+46784  Game Changers  ->  NAO ACHEI
+310622  Verticals  ->  NAO ACHEI
+345642  Drengekoret: 12 år og i verdensklasse  ->  NAO ACHEI
+345677  Secret Wars  ->  NAO ACHEI
+300760  Colors  ->  NAO ACHEI
+25342  Confession  ->  NAO ACHEI
+246835  Happy Town  ->  NAO ACHEI
+109290  Ex and the City  ->  NAO ACHEI
+86128  Résistance  ->  NAO ACHEI
+26626  The Hospital  ->  NAO ACHEI
+345672  Danger Zone  ->  NAO ACHEI
+84863  Interview Project  ->  NAO ACHEI
+345620  Broadmoor  ->  NAO ACHEI
+42809  Uma Questão de Peso  ->  NAO ACHEI
+34340  My Big Friggin Wedding  ->  NAO ACHEI
+345613  Bon dia, bonica  ->  NAO ACHEI
+62425  Matéria Escura  ->  NAO ACHEI
+33379  El gran show  ->  NAO ACHEI
+40350  Buried Treasure  ->  NAO ACHEI
+273056  O'  ->  NAO ACHEI
+54324  The Getaway  ->  NAO ACHEI
+322360  2027  ->  NAO ACHEI
+345673  China Next  ->  NAO ACHEI
+345645  A Vida do Sousa  ->  NAO ACHEI
+345764  Brausepulver  ->  NAO ACHEI
+238802  Halloween  ->  NAO ACHEI
+345735  Class Acts  ->  NAO ACHEI
+303735  Godaniya  ->  NAO ACHEI
+345795  I  ->  NAO ACHEI
+277294  Destination X  ->  NAO ACHEI
+345683  Cops Reloaded  ->  NAO ACHEI
+345472  Meet the Penguins  ->  NAO ACHEI
+274072  Dames in de dop  ->  NAO ACHEI
+96056  Vuelve Temprano  ->  NAO ACHEI
+283089  Thomas Jefferson  ->  NAO ACHEI
+345622  Myllyrinne Company  ->  NAO ACHEI
+36445  PM  ->  NAO ACHEI
+345794  The Pills  ->  NAO ACHEI
+323045  Olga  ->  NAO ACHEI
+345772  Nini Patalo  ->  NAO ACHEI
+329715  Dunkman  ->  NAO ACHEI
+345758  Hairy Legs  ->  NAO ACHEI
+345724  Side Effects  ->  NAO ACHEI
+345615  Migjorn  ->  NAO ACHEI
+345636  Rakkaani, kaupunki  ->  NAO ACHEI
+345746  Nazdeekiyan  ->  NAO ACHEI
+345643  Gnome Show  ->  NAO ACHEI
+345630  Berserk gjennom Nordvestpassasjen  ->  NAO ACHEI
+198013  Flutemaster  ->  NAO ACHEI
+345648  My Lady's Bodyguard  ->  NAO ACHEI
+121716  The Lady  ->  NAO ACHEI
+345607  Powrót na Ranczo  ->  NAO ACHEI
+345629  Juan se alquila  ->  NAO ACHEI
+116192  Brobot  ->  NAO ACHEI
+345778  The Animal Sanctuary  ->  NAO ACHEI
+345626  Model Colony  ->  NAO ACHEI
+345606  Jahaan Tu Le Chale  ->  NAO ACHEI
+345745  Salon De Monde  ->  NAO ACHEI
+305500  The Winner Takes It All  ->  NAO ACHEI
+344666  Global Brands - Die Macht der Marken  ->  NAO ACHEI
+342922  Summer Kamp Rivals  ->  NAO ACHEI
+27623  Storytime with Thomas  ->  NAO ACHEI
+345701  Babbel  ->  NAO ACHEI
+345657  World's Wildest City: Anchorage  ->  NAO ACHEI
+345800  The Decoder  ->  NAO ACHEI
+345667  Only in Australia  ->  NAO ACHEI
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
 118267  ->  NAO ACHEI
