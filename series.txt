@@ -40722,7 +40722,7 @@ Scripts | 278012
 Buona la prima! | 40839
 El Diario de Jason | 293350
 Gatastrófico | 68617
-Przygód kilka wróbla Cwirka | 21134
+As Aventuras do Pardal Nico | 21134
 Przygody kota Filemona | 99550
 Juan Happy Love Story | 220739
 F*ck Yes | 287257
@@ -69682,7 +69682,7 @@ The Power : Qui a le pouvoir ? | 250805
 Like a Star | 292077
 Hockey Fanatics | 313328
 1000-lb Roomies | 291934
-The Blame | 319851
+A Culpa | 319851
 Qui a poussé Mélodie? | 281321
 Super Mega Cakes | 294034
 Show Me Your Voice | 296205
@@ -73051,7 +73051,7 @@ IFS - invandrare för svenskar | 209223
 Pardhan | 325784
 Journey to the West: The Lost Five Hundred Years | 338710
 Genuss mit Beigeschmack | 317029
-Gabby's Dollhouse: Makers and Bakers Holiday | 336605
+A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal | 336605
 Malika Encounter | 204375
 Els 11 del Raval | 318327
 Hot Ones: Pimenta Extra | 326194
@@ -79787,44 +79787,24 @@ The Bananas | 27045
 The Big Date | 345574
 Horizons | 29864
 Gran | 12643
-#1 Single | 26645
 Prank Patrol | 4472
 Sports Tonight | 7196
 Serviço de Inteligência | 5232
 Katie & Peter | 6072
 ATM | 252331
-#VSéries | 88737
 Jak oni spiewaja | 8376
-#Freerayshawn | 98624
-#BlackAF | 101200
 Sketch | 298833
 5 Gold Rings | 207453
 Torpet | 82748
-#Fitgirls | 245190
-#millcore | 257217
-#Luimelia | 98842
-#Hashtag | 299830
 Te nemen of te laten | 16595
 Called to Communion with Dr. David Anders | 345581
-#PartiuBrasil | 125785
-#Datenight | 315248
 Toxic | 242063
-#Content | 133623
 Luna, the Witch | 345544
 Coming Out | 71935
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
-#offline im Wald | 128177
-#STRANGELOVE | 272107
-#1 Chicken | 133791
 Food Truck Face Off | 212092
 Equator | 87612
-#Follow | 220802
-#beisenherz | 278602
-#TextMeWhenYouGetHome | 204948
 Super Fails | 345559
-#OMG | 82792
 The Game of Life | 23356
-#Bhagar | 209329
 Reféns | 89865
 Tanisha Gets Married | 300511
 Foute Vrienden | 74152
@@ -79832,40 +79812,22 @@ Family Travel with Colleen Kelly | 345548
 Joni Table Talk | 44690
 Abandoned | 67989
 Over the Edge | 87933
-#lovemilla | 317207
 Drazillion | 345582
-#Cybersleuths: The Idaho Murders | 244442
-#LoveArmy - Où es-tu Jérôme ? | 249668
 Au micro | 251619
-#Dead2Me | 273157
 Tajemnice Ziem Odzyskanych | 345568
 Strikers | 285079
-#Todas. Debanhi: una historia de redes | 285880
 Inanimate Insanity | 345552
-#wallraffen | 290495
 Los Perlas | 291526
-#Bikerlive | 118267
-#WaddleOn | 299345
 Who We Are | 56789
 Gameoverso | 345525
-#Hatetag | 257660
-#StArt | 225877
 EWTN Live | 345584
 Better! With Jonathan Scott | 345596
 Stage | 345599
 Cómo perderlo todo | 345598
-#News | 282639
 The Assignment with Antonia Hylton | 328257
-#qt1ma | 257776
 A Mentira Perfeita | 345590
-#TheAssignment | 82206
 The Jim Bakker Show | 28528
 Nayi Manzil TV Series | 345528
-#Sti | 247804
-#15SecondScare | 273908
-#BlackLove | 64624
-#PartiuViajar | 343438
-#Caso | 271776
 Fauchées | 337332
 Oeil pour oeil | 341914
 CAMH | 345551
@@ -79880,26 +79842,162 @@ Historias cotidianas | 342147
 Document | 33518
 The Public Eye | 59329
 Bettany Hughes' Lost Worlds: Gods and Myths | 344434
+Aventures | 84426
+American Travelers | 291090
+Gêmeos | 94495
+Nyi Roro Kidul | 87316
+IV | 93874
+Bibi & Tina | 100918
+Animator vs. Animation | 345573
+Revolution | 82848
+Chase | 16720
+Pinocchio | 132350
+FM | 29810
+Nightingales | 5462
+Split Ends | 115750
+Scoop | 336786
+Cobra | 2906
+Denton | 29640
+Face to Face | 9315
+Nattsudd | 345749
+Zodiac | 337844
+In the Wild | 286541
+Tycoon | 73802
+Runaround | 12503
+Man O Man | 12583
+Games World | 239971
+Clarissa | 341503
+55 North Maple | 26011
+Six of the Best | 345654
+Die kranken Schwestern | 327326
+Hit | 44270
+Castillo - Ein Drache mischt das Mittelalter auf | 345767
+Zeg eens Euh! | 308473
+Stripped | 338953
+Ghosts | 17174
+Sugar Rush | 80341
+Ordinary People | 341064
+Feride | 216956
+#1 Single | 26645
+Built for the Kill | 29309
+Revealed | 306182
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+Déjà vu | 326959
+Game Changers | 46784
+Verticals | 310622
+#Fitgirls | 245190
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+Drengekoret: 12 år og i verdensklasse | 345642
+Secret Wars | 345677
+#PartiuBrasil | 125785
+#Datenight | 315248
+#Content | 133623
+Colors | 300760
+Confession | 25342
+Happy Town | 246835
+Ex and the City | 109290
+Résistance | 86128
+The Hospital | 26626
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+Danger Zone | 345672
+Interview Project | 84863
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+#1 Chicken | 133791
+Broadmoor | 345620
+Uma Questão de Peso | 42809
+#Follow | 220802
+My Big Friggin Wedding | 34340
+#beisenherz | 278602
+Bon dia, bonica | 345613
+Matéria Escura | 62425
+El gran show | 33379
+#TextMeWhenYouGetHome | 204948
+Buried Treasure | 40350
+#OMG | 82792
+#Bhagar | 209329
+O' | 273056
+The Getaway | 54324
+2027 | 322360
+China Next | 345673
+A Vida do Sousa | 345645
+Brausepulver | 345764
+#lovemilla | 317207
+Halloween | 238802
+Class Acts | 345735
+Godaniya | 303735
+#Cybersleuths: The Idaho Murders | 244442
+I | 345795
+#LoveArmy - Où es-tu Jérôme ? | 249668
+Destination X | 277294
+Cops Reloaded | 345683
+Meet the Penguins | 345472
+Dames in de dop | 274072
+#Dead2Me | 273157
+Vuelve Temprano | 96056
+Thomas Jefferson | 283089
+Myllyrinne Company | 345622
+PM | 36445
+#Todas. Debanhi: una historia de redes | 285880
+The Pills | 345794
+#wallraffen | 290495
+Olga | 323045
+#Bikerlive | 118267
+#WaddleOn | 299345
+Nini Patalo | 345772
+Dunkman | 329715
+Hairy Legs | 345758
+#Hatetag | 257660
+Side Effects | 345724
+#StArt | 225877
+Migjorn | 345615
+Rakkaani, kaupunki | 345636
+Nazdeekiyan | 345746
+Gnome Show | 345643
+Berserk gjennom Nordvestpassasjen | 345630
+Flutemaster | 198013
+My Lady's Bodyguard | 345648
+The Lady | 121716
+#News | 136497
+#qt1ma | 257776
+#TheAssignment | 82206
+Powrót na Ranczo | 345607
+Juan se alquila | 345629
+#Sti | 247804
+Brobot | 116192
+#15SecondScare | 273908
+#BlackLove | 64624
+#PartiuViajar | 343438
+The Animal Sanctuary | 345778
+Model Colony | 345626
+Jahaan Tu Le Chale | 345606
+#Caso | 271776
+Salon De Monde | 345745
+The Winner Takes It All | 305500
+Global Brands - Die Macht der Marken | 344666
+Summer Kamp Rivals | 342922
+Storytime with Thomas | 27623
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
 #atherapefti | 272006
-Aventures | 84426
-American Travelers | 291090
 #Shelfie with Dan Hong | 70150
 #HoodDocumentary | 252647
+Babbel | 345701
 #ParangNormal Activity | 87966
 #ThatThingFromBefore | 293123
-Gêmeos | 94495
 #ThisIsACoup | 325396
 #hetisingewikkeld | 122958
-Nyi Roro Kidul | 87316
 #WarGames | 78811
 #CasaDoCais | 75803
-IV | 93874
 #MeToo, Now What? | 76771
 #LikeMe | 96246
+World's Wildest City: Anchorage | 345657
 #Washed | 278896
-Bibi & Tina | 100918
+The Decoder | 345800
 #Metsähaaste | 276012
-Animator vs. Animation | 345573
+Only in Australia | 345667
