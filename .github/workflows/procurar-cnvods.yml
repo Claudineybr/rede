@@ -549,9 +549,12 @@ jobs:
             exit 0
           fi
 
+          # A proxima run sempre volta ao modo PROCURAR (retentar=false).
+          # Assim um RETENTAR manual nao prende a fila repetindo os mesmos
+          # filmes para sempre.
           sleep 30
           gh workflow run "procurar-cnvods.yml" --repo "$REPO" --ref "${{ github.ref_name }}" \
             -f auto_run=true -f min_votos="$MV_IN" -f ano_min="$AM_IN" \
             -f lote="$LOTE_IN" -f paralelo="$PAR_IN" \
-            -f tentar_original="$ORIG_IN" -f retentar="$RET_IN"
+            -f tentar_original="$ORIG_IN" -f retentar=false
           echo "Proxima run disparada."

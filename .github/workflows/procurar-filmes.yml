@@ -453,7 +453,10 @@ jobs:
             exit 0
           fi
 
+          # A proxima run sempre volta ao modo PROCURAR (retentar=false).
+          # Assim um RETENTAR manual nao prende a fila repetindo os mesmos
+          # nao-encontrados para sempre.
           sleep 30
           gh workflow run "procurar-filmes.yml" --repo "$REPO" --ref "${{ github.ref_name }}" \
             -f auto_run=true -f lote="$LOTE_IN" -f arquivo="$ARQ_IN" \
-            -f paralelo="$PAR_IN" -f retentar="$RET_IN"
+            -f paralelo="$PAR_IN" -f retentar=false

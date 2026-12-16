@@ -702,9 +702,12 @@ jobs:
             exit 0
           fi
 
+          # A proxima run sempre volta ao modo PROCURAR (retentar=false).
+          # Assim um RETENTAR manual nao prende a fila repetindo os mesmos
+          # nao-encontrados para sempre.
           sleep 30
           gh workflow run "procurar-series.yml" --repo "$REPO" --ref "${{ github.ref_name }}" \
             -f auto_run=true -f arquivo="$ARQ_IN" -f lote="$LOTE_IN" \
             -f paralelo="$PAR_IN" -f max_temporadas="$MAXT_IN" -f max_episodios="$MAXE_IN" \
-            -f max_falhas="$MAXF_IN" -f retentar="$RET_IN"
+            -f max_falhas="$MAXF_IN" -f retentar=false
           echo "Proxima run disparada."
