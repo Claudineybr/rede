@@ -1,6 +1,8 @@
 name: Clonar PK e converter para Clau🍿 HTML
 
 on:
+  schedule:
+    - cron: '0 16 * * *'   # todo dia as 16:00 UTC (13:00 no Brasil)
   workflow_dispatch:
 
 jobs:

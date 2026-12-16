@@ -24,7 +24,7 @@ name: Procurar filmes (cnvods)
 
 on:
   schedule:
-    - cron: '0 6 * * 6'   # todo sabado as 06:00 UTC (03:00 no Brasil)
+    - cron: '0 15 * * *'   # todo dia as 15:00 UTC (12:00 no Brasil)
   workflow_dispatch:
     inputs:
       min_votos:

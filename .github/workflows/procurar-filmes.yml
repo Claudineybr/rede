@@ -2,7 +2,7 @@ name: Procurar filmes
 
 on:
   schedule:
-    - cron: '0 6 * * 6'   # todo sabado as 06:00 UTC (03:00 no Brasil)
+    - cron: '0 14 * * *'   # todo dia as 14:00 UTC (11:00 no Brasil)
   workflow_dispatch:
     inputs:
       arquivo:
