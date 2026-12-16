@@ -217,7 +217,7 @@ jobs:
               base="$(printf '%s' "${base:-}" | tr -d '[:space:]')"
               [ -z "$nome" ] && continue
               url="${base}${id}.mp4"
-              code=$(curl -s -o /dev/null -m 15 --range 0-255 -A "Mozilla/5.0" \
+              code=$(curl -s -L -o /dev/null -m 15 --range 0-255 -A "Mozilla/5.0" \
                 -H "Referer: https://api-pobreflix-filmes.pages.dev/" \
                 -w '%{http_code}' "$url" 2>/dev/null) || true
               [ -z "$code" ] && code="000"

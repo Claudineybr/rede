@@ -290,7 +290,7 @@ jobs:
 
           pede() {
             local code
-            code=$(curl -s -o /dev/null -m 12 --range 0-255 -A "Mozilla/5.0" \
+            code=$(curl -s -L -o /dev/null -m 12 --range 0-255 -A "Mozilla/5.0" \
               -H "Referer: https://api-pobreflix-filmes.pages.dev/" -w '%{http_code}' "$1" 2>/dev/null) || true
             [ -z "$code" ] && code="000"
             printf '%s' "$code"
