@@ -1,7 +1,7 @@
 ===================================================================
   CLAUFLIX - FILMES NO CNVODS (descobertos pelo nome do arquivo)
-  Filmes testados: 77591   |   Arquivos achados: 24926
-  Filmes sem resultado: 52665
+  Filmes testados: 33878   |   Arquivos achados: 24932
+  Filmes sem resultado: 8946
 ===================================================================
 
   Como funciona: o servidor guarda os filmes como
@@ -16635,6 +16635,9 @@
 - Chris Brown: Welcome to My Life (2017)  [tt5588850]
     play-1.cnvods.com https://play-1.cnvods.com/m/Chris%20Brown%3A%20Welcome%20to%20My%20Life_2017_tt5588850.mp4
 
+- Chris Rock: Indignação Seletiva (2023)  [tt23571908]
+    play-1.cnvods.com https://play-1.cnvods.com/m/Chris%20Rock%3A%20Indigna%C3%A7%C3%A3o%20Seletiva_2023_tt23571908.mp4
+
 - Christine (2016)  [tt4666726]
     play-1.cnvods.com https://play-1.cnvods.com/m/Christine_2016_tt4666726.mp4
 
@@ -18935,6 +18938,9 @@
 
 - Creed III (2023)  [tt11145118]
     play-1.cnvods.com https://play-1.cnvods.com/m/Creed%20III_2023_tt11145118.mp4
+
+- Creed: Nascido para Lutar (2015)  [tt3076658]
+    play-1.cnvods.com https://play-1.cnvods.com/m/Creed%3A%20Nascido%20para%20Lutar_2015_tt3076658.mp4
 
 - Creep 2 (2017)  [tt3654796]
     play-1.cnvods.com https://play-1.cnvods.com/m/Creep%202_2017_tt3654796.mp4
@@ -29538,6 +29544,9 @@
 - Hannah e suas Irmãs (1986)  [tt0091167]
     play-1.cnvods.com https://play-1.cnvods.com/m/Hannah%20e%20suas%20Irm%C3%A3s_1986_tt0091167.mp4
 
+- Hannah Gadsby: Nanette (2018)  [tt8465676]
+    play-1.cnvods.com https://play-1.cnvods.com/m/Hannah%20Gadsby%3A%20Nanette_2018_tt8465676.mp4
+
 - Hannah Gadsby: Something Special (2023)  [tt27489745]
     play-1.cnvods.com https://play-1.cnvods.com/m/Hannah%20Gadsby%3A%20Something%20Special_2023_tt27489745.mp4
 
@@ -35012,6 +35021,9 @@
 
 - La infiltrada (2024)  [tt29270150]
     play-1.cnvods.com https://play-1.cnvods.com/m/La%20infiltrada_2024_tt29270150.mp4
+
+- La La Land: Cantando Estações (2016)  [tt3783958]
+    play-1.cnvods.com https://play-1.cnvods.com/m/La%20La%20Land%3A%20Cantando%20Esta%C3%A7%C3%B5es_2016_tt3783958.mp4
 
 - La Leyenda de la Llorona (2011)  [tt1828224]
     play-1.cnvods.com https://play-1.cnvods.com/m/La%20Leyenda%20de%20la%20Llorona_2011_tt1828224.mp4
@@ -40964,6 +40976,9 @@
 
 - Mr. Church (2016)  [tt4196848]
     play-1.cnvods.com https://play-1.cnvods.com/m/Mr.%20Church_2016_tt4196848.mp4
+
+- Mr. Crocket (2024)  [tt32916093]
+    play-1.cnvods.com https://play-1.cnvods.com/m/Mr.%20Crocket_2024_tt32916093.mp4
 
 - Mr. Dressup: The Magic of Make-Believe (2023)  [tt12277540]
     play-1.cnvods.com https://play-1.cnvods.com/m/Mr.%20Dressup%3A%20The%20Magic%20of%20Make-Believe_2023_tt12277540.mp4
@@ -67763,6 +67778,9 @@
 
 - Tiro de Misericórdia (1990)  [tt0100685]
     play-1.cnvods.com https://play-1.cnvods.com/m/Tiro%20de%20Miseric%C3%B3rdia_1990_tt0100685.mp4
+
+- Tiro e Queda (1998)  [tt0120609]
+    play-1.cnvods.com https://play-1.cnvods.com/m/Tiro%20e%20Queda_1998_tt0120609.mp4
 
 - Tiros Cruzados (2009)  [tt1206086]
     play-1.cnvods.com https://play-1.cnvods.com/m/Tiros%20Cruzados_2009_tt1206086.mp4

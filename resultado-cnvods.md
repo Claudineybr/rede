@@ -1,6 +1,6 @@
 # Filmes no cnvods (achados pelo nome)
 
-**77591 testados - 24926 achados - 52665 sem resultado**
+**33878 testados - 24932 achados - 8946 sem resultado**
 
 | Filme | Ano | ID | Link |
 |---|---|---|---|
@@ -5545,6 +5545,7 @@
 | Chosun Masoolsa | 2015 | tt4471636 | https://play-1.cnvods.com/m/Chosun%20Masoolsa_2015_tt4471636.mp4 |
 | Chove Sobre Nosso Amor | 1946 | tt0038468 | https://play-1.cnvods.com/m/Chove%20Sobre%20Nosso%20Amor_1946_tt0038468.mp4 |
 | Chris Brown: Welcome to My Life | 2017 | tt5588850 | https://play-1.cnvods.com/m/Chris%20Brown%3A%20Welcome%20to%20My%20Life_2017_tt5588850.mp4 |
+| Chris Rock: Indignação Seletiva | 2023 | tt23571908 | https://play-1.cnvods.com/m/Chris%20Rock%3A%20Indigna%C3%A7%C3%A3o%20Seletiva_2023_tt23571908.mp4 |
 | Christine | 2016 | tt4666726 | https://play-1.cnvods.com/m/Christine_2016_tt4666726.mp4 |
 | Christmas at Pee-wee's Playhouse | 1988 | tt0251640 | https://play-1.cnvods.com/m/Christmas%20at%20Pee-wee%27s%20Playhouse_1988_tt0251640.mp4 |
 | Christmas at Plumhill Manor | 2024 | tt32501660 | https://play-1.cnvods.com/m/Christmas%20at%20Plumhill%20Manor_2024_tt32501660.mp4 |
@@ -6312,6 +6313,7 @@
 | Credo | 2008 | tt0854670 | https://play-1.cnvods.com/m/Credo_2008_tt0854670.mp4 |
 | Creed II | 2018 | tt6343314 | https://play-1.cnvods.com/m/Creed%20II_2018_tt6343314.mp4 |
 | Creed III | 2023 | tt11145118 | https://play-1.cnvods.com/m/Creed%20III_2023_tt11145118.mp4 |
+| Creed: Nascido para Lutar | 2015 | tt3076658 | https://play-1.cnvods.com/m/Creed%3A%20Nascido%20para%20Lutar_2015_tt3076658.mp4 |
 | Creep 2 | 2017 | tt3654796 | https://play-1.cnvods.com/m/Creep%202_2017_tt3654796.mp4 |
 | Creepshow 2: Show de Horrores | 1987 | tt0092796 | https://play-1.cnvods.com/m/Creepshow%202%3A%20Show%20de%20Horrores_1987_tt0092796.mp4 |
 | Creepshow: Arrepio do Medo | 1982 | tt0083767 | https://play-1.cnvods.com/m/Creepshow%3A%20Arrepio%20do%20Medo_1982_tt0083767.mp4 |
@@ -9846,6 +9848,7 @@
 | Hank and Mike | 2008 | tt0814131 | https://play-1.cnvods.com/m/Hank%20and%20Mike_2008_tt0814131.mp4 |
 | Hanna | 2011 | tt0993842 | https://play-1.cnvods.com/m/Hanna_2011_tt0993842.mp4 |
 | Hannah e suas Irmãs | 1986 | tt0091167 | https://play-1.cnvods.com/m/Hannah%20e%20suas%20Irm%C3%A3s_1986_tt0091167.mp4 |
+| Hannah Gadsby: Nanette | 2018 | tt8465676 | https://play-1.cnvods.com/m/Hannah%20Gadsby%3A%20Nanette_2018_tt8465676.mp4 |
 | Hannah Gadsby: Something Special | 2023 | tt27489745 | https://play-1.cnvods.com/m/Hannah%20Gadsby%3A%20Something%20Special_2023_tt27489745.mp4 |
 | Hannah Montana: O Filme | 2009 | tt1114677 | https://play-1.cnvods.com/m/Hannah%20Montana%3A%20O%20Filme_2009_tt1114677.mp4 |
 | Hannah Sobe as Escadas | 2007 | tt0841108 | https://play-1.cnvods.com/m/Hannah%20Sobe%20as%20Escadas_2007_tt0841108.mp4 |
@@ -11671,6 +11674,7 @@
 | La herencia Valdemar | 2010 | tt1242744 | https://play-1.cnvods.com/m/La%20herencia%20Valdemar_2010_tt1242744.mp4 |
 | La huella del mal | 2025 | tt33098637 | https://play-1.cnvods.com/m/La%20huella%20del%20mal_2025_tt33098637.mp4 |
 | La infiltrada | 2024 | tt29270150 | https://play-1.cnvods.com/m/La%20infiltrada_2024_tt29270150.mp4 |
+| La La Land: Cantando Estações | 2016 | tt3783958 | https://play-1.cnvods.com/m/La%20La%20Land%3A%20Cantando%20Esta%C3%A7%C3%B5es_2016_tt3783958.mp4 |
 | La Leyenda de la Llorona | 2011 | tt1828224 | https://play-1.cnvods.com/m/La%20Leyenda%20de%20la%20Llorona_2011_tt1828224.mp4 |
 | La Leyenda de las Momias de Guanajuato | 2014 | tt3881410 | https://play-1.cnvods.com/m/La%20Leyenda%20de%20las%20Momias%20de%20Guanajuato_2014_tt3881410.mp4 |
 | La Leyenda del Chupacabras | 2016 | tt5591458 | https://play-1.cnvods.com/m/La%20Leyenda%20del%20Chupacabras_2016_tt5591458.mp4 |
@@ -13655,6 +13659,7 @@
 | Mr. Accident | 2000 | tt0156807 | https://play-1.cnvods.com/m/Mr.%20Accident_2000_tt0156807.mp4 |
 | Mr. Billion | 1977 | tt0076417 | https://play-1.cnvods.com/m/Mr.%20Billion_1977_tt0076417.mp4 |
 | Mr. Church | 2016 | tt4196848 | https://play-1.cnvods.com/m/Mr.%20Church_2016_tt4196848.mp4 |
+| Mr. Crocket | 2024 | tt32916093 | https://play-1.cnvods.com/m/Mr.%20Crocket_2024_tt32916093.mp4 |
 | Mr. Dressup: The Magic of Make-Believe | 2023 | tt12277540 | https://play-1.cnvods.com/m/Mr.%20Dressup%3A%20The%20Magic%20of%20Make-Believe_2023_tt12277540.mp4 |
 | Mr. K | 2024 | tt7972570 | https://play-1.cnvods.com/m/Mr.%20K_2024_tt7972570.mp4 |
 | Mr. Magoo | 1997 | tt0119718 | https://play-1.cnvods.com/m/Mr.%20Magoo_1997_tt0119718.mp4 |
@@ -22588,6 +22593,7 @@
 | Tiras em Apuros | 2010 | tt1385867 | https://play-1.cnvods.com/m/Tiras%20em%20Apuros_2010_tt1385867.mp4 |
 | Tiras, Só que Não | 2014 | tt1924435 | https://play-1.cnvods.com/m/Tiras%2C%20S%C3%B3%20que%20N%C3%A3o_2014_tt1924435.mp4 |
 | Tiro de Misericórdia | 1990 | tt0100685 | https://play-1.cnvods.com/m/Tiro%20de%20Miseric%C3%B3rdia_1990_tt0100685.mp4 |
+| Tiro e Queda | 1998 | tt0120609 | https://play-1.cnvods.com/m/Tiro%20e%20Queda_1998_tt0120609.mp4 |
 | Tiros Cruzados | 2009 | tt1206086 | https://play-1.cnvods.com/m/Tiros%20Cruzados_2009_tt1206086.mp4 |
 | Tiros em Columbine | 2002 | tt0310793 | https://play-1.cnvods.com/m/Tiros%20em%20Columbine_2002_tt0310793.mp4 |
 | Tirza | 2010 | tt1418760 | https://play-1.cnvods.com/m/Tirza_2010_tt1418760.mp4 |
