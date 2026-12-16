@@ -1576,7 +1576,7 @@ LISTA DAS SERIES PROCURADAS
 28824  My Good Woman  ->  NAO ACHEI
 19642  A Minha Mulher Mora Ao Lado  ->  NAO ACHEI
 10204  The New Bill Cosby Show  ->  NAO ACHEI
-1068  Os Novos Filmes de Scooby-Doo  ->  NAO ACHEI
+1068  Os Novos Filmes de Scooby-Doo  ->  24 episodios
 63636  Novellen aus dem wilden Westen  ->  NAO ACHEI
 3229  Number 96  ->  NAO ACHEI
 62294  Okay S.I.R.  ->  NAO ACHEI
@@ -1629,7 +1629,7 @@ LISTA DAS SERIES PROCURADAS
 3621  Dusty's Trail  ->  NAO ACHEI
 4322  The Evil Touch  ->  NAO ACHEI
 22166  Faraday and Company  ->  NAO ACHEI
-61511  Padre Brown  ->  NAO ACHEI
+61511  Padre Brown  ->  64 episodios
 286539  Fem myror är fler än fyra elefanter  ->  NAO ACHEI
 7987  The Fenn Street Gang  ->  NAO ACHEI
 11051  A Garota com Algo Mais  ->  NAO ACHEI
