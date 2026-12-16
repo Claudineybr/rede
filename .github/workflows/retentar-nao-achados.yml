@@ -1,7 +1,11 @@
 name: Retentar nao achados (semanal)
 
-# Remove de processados.txt os IDs que NAO estao em bruto.tsv (nao achados).
-# Assim a busca normal de sabado (procurar-filmes.yml) testa esses IDs de novo.
+# Remove dos arquivos de processados os IDs que NAO estao nos bruto (nao achados):
+#   filmes:  processados.txt        vs bruto.tsv
+#   series:  series_processadas.txt vs series_bruto.tsv
+#   cnvods:  cnvods_testados.tsv    vs cnvods_bruto.tsv
+# Assim as buscas de sabado (procurar-filmes, procurar-series, procurar-cnvods)
+# testam esses IDs de novo.
 on:
   schedule:
     - cron: '0 6 * * 5'   # toda sexta as 06:00 UTC (03:00 no Brasil), antes da busca de sabado
@@ -29,35 +33,46 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Remover nao achados de processados.txt
+      - name: Remover nao achados (filmes, series e cnvods)
         run: |
           set -euo pipefail
+
+          # ---------- FILMES: processados.txt x bruto.tsv ----------
           touch bruto.tsv processados.txt
-
           antes=$(awk 'END{print NR+0}' processados.txt)
-          cut -f1 bruto.tsv | sort -u > /tmp/encontrados.txt
-          awk 'NR==FNR { ok[$1]=1; next } ($0 in ok)' /tmp/encontrados.txt processados.txt > /tmp/processados_novo.txt
-          depois=$(awk 'END{print NR+0}' /tmp/processados_novo.txt)
+          cut -f1 bruto.tsv | sort -u > /tmp/filmes_ok.txt
+          awk 'NR==FNR { ok[$1]=1; next } ($0 in ok)' /tmp/filmes_ok.txt processados.txt > processados.tmp
+          depois=$(awk 'END{print NR+0}' processados.tmp)
+          echo "FILMES  | antes: $antes | achados(ok): $(awk 'END{print NR+0}' /tmp/filmes_ok.txt) | depois: $depois | removidos: $((antes - depois))"
+          [ "$depois" -lt "$antes" ] && mv processados.tmp processados.txt || rm -f processados.tmp
 
-          removidos=$((antes - depois))
-          echo "Processados antes: $antes | Encontrados (bruto.tsv): $(awk 'END{print NR+0}' /tmp/encontrados.txt) | Depois: $depois | Removidos (nao achados): $removidos"
+          # ---------- SERIES: series_processadas.txt x series_bruto.tsv ----------
+          touch series_bruto.tsv series_processadas.txt
+          antes=$(awk 'END{print NR+0}' series_processadas.txt)
+          cut -f1 series_bruto.tsv | sort -u > /tmp/series_ok.txt
+          awk 'NR==FNR { ok[$1]=1; next } ($0 in ok)' /tmp/series_ok.txt series_processadas.txt > series_processadas.tmp
+          depois=$(awk 'END{print NR+0}' series_processadas.tmp)
+          echo "SERIES  | antes: $antes | achadas(ok): $(awk 'END{print NR+0}' /tmp/series_ok.txt) | depois: $depois | removidas: $((antes - depois))"
+          [ "$depois" -lt "$antes" ] && mv series_processadas.tmp series_processadas.txt || rm -f series_processadas.tmp
 
-          if [ "$removidos" -le 0 ]; then
-            echo "Nada para remover."
-            exit 0
-          fi
-
-          mv /tmp/processados_novo.txt processados.txt
+          # ---------- CNVODS: cnvods_testados.tsv x cnvods_bruto.tsv ----------
+          touch cnvods_bruto.tsv cnvods_testados.tsv
+          antes=$(awk 'END{print NR+0}' cnvods_testados.tsv)
+          cut -f1 cnvods_bruto.tsv | sort -u > /tmp/cnvods_ok.txt
+          awk -F'\t' 'NR==FNR { ok[$1]=1; next } ($1 in ok)' /tmp/cnvods_ok.txt cnvods_testados.tsv > cnvods_testados.tmp
+          depois=$(awk 'END{print NR+0}' cnvods_testados.tmp)
+          echo "CNVODS  | antes: $antes | achados(ok): $(awk 'END{print NR+0}' /tmp/cnvods_ok.txt) | depois: $depois | removidos: $((antes - depois))"
+          [ "$depois" -lt "$antes" ] && mv cnvods_testados.tmp cnvods_testados.tsv || rm -f cnvods_testados.tmp
 
       - name: Commit e push
         run: |
           set -euo pipefail
-          if git diff --quiet -- processados.txt; then
+          if git diff --quiet -- processados.txt series_processadas.txt cnvods_testados.tsv; then
             echo "Sem mudancas para commitar."
             exit 0
           fi
-          git add processados.txt
-          git commit -m "chore: retira nao achados de processados.txt para retentar [skip ci]"
+          git add processados.txt series_processadas.txt cnvods_testados.tsv
+          git commit -m "chore: retira nao achados para retentar filmes, series e cnvods [skip ci]"
           for tentativa in 1 2 3; do
             git pull --rebase origin "${GITHUB_REF_NAME}" || true
             if git push; then
