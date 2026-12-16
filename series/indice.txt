@@ -11143,7 +11143,7 @@ LISTA DAS SERIES PROCURADAS
 19069  The Continental  ->  NAO ACHEI
 23285  Cool Head  ->  NAO ACHEI
 237988  Cooper  ->  NAO ACHEI
-23670  Cooper, Just Like That!  ->  NAO ACHEI
+23670  Cooper Just Like That!  ->  NAO ACHEI
 25999  Cooperama  ->  NAO ACHEI
 25626  Country Joy  ->  NAO ACHEI
 33574  Country Roads  ->  NAO ACHEI
@@ -31862,7 +31862,7 @@ LISTA DAS SERIES PROCURADAS
 45131  My Family Recipe Rocks!  ->  NAO ACHEI
 156900  InvaXon - Alieni nello spazio  ->  NAO ACHEI
 294596  Leave It to Niecy  ->  NAO ACHEI
-55630  Masterchef Italia  ->  NAO ACHEI
+55630  Masterchef Italy  ->  NAO ACHEI
 43956  Next Caller  ->  NAO ACHEI
 203167  É Tudo Improviso  ->  NAO ACHEI
 44832  Princess and I  ->  NAO ACHEI
@@ -68638,7 +68638,7 @@ LISTA DAS SERIES PROCURADAS
 300133  Frågan är fri  ->  NAO ACHEI
 284776  Pan Mama  ->  NAO ACHEI
 314094  Isla Oculta  ->  NAO ACHEI
-305186  Kaikki rakastavat hevosia  ->  NAO ACHEI
+305186  Everybody Loves Horses  ->  NAO ACHEI
 54366  Asrar Al-Madina  ->  NAO ACHEI
 295580  Metrecalia  ->  NAO ACHEI
 284209  De Wit en de Brit  ->  NAO ACHEI
@@ -79950,6 +79950,15 @@ LISTA DAS SERIES PROCURADAS
 345657  World's Wildest City: Anchorage  ->  NAO ACHEI
 345800  The Decoder  ->  NAO ACHEI
 345667  Only in Australia  ->  NAO ACHEI
+308935  Christmas Top 5  ->  NAO ACHEI
+345187  Gunesli Gunler  ->  NAO ACHEI
+344884  Daniel on Politics  ->  NAO ACHEI
+344757  Ígéret  ->  NAO ACHEI
+345049  Dagdroom  ->  NAO ACHEI
+100675  Green Light  ->  NAO ACHEI
+345744  Dormen  ->  NAO ACHEI
+228740  Find My Country House: Canada  ->  NAO ACHEI
+345747  Ringleader: Vince McMahon and the Dark World of Wrestling  ->  NAO ACHEI
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
 118267  ->  NAO ACHEI
