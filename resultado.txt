@@ -1,12 +1,12 @@
 ===================================================================
   CLAUFLIX - RELATORIO GERAL ACUMULADO
-  Processados: 764321 | Achados: 9975 | Descartados: 754346
+  Processados: 764321 | Achados: 9976 | Descartados: 754345
 ===================================================================
 
   Servidores onde apareceram:
     hd5       3871 filmes
     fhd1      2579 filmes
-    fhd4      2530 filmes
+    fhd4      2531 filmes
     fhd10     1098 filmes
 
 ===================================================================
@@ -30040,6 +30040,9 @@
 
 - -  [tt9916362]
     fhd4     http://fhd4.oneplayer.site/343rt342wtg34wetg34retg4rgh5kh4/FHD4/tt9916362.mp4
+
+- Crime 101  [tt32430579]
+    fhd4     http://fhd4.oneplayer.site/343rt342wtg34wetg34retg4rgh5kh4/FHD4/tt32430579.mp4
 
   (Filmes nao encontrados foram descartados -
    lista do lote atual no artifact nao_encontrados_lote.tsv)
