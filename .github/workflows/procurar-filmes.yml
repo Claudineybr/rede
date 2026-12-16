@@ -202,13 +202,14 @@ jobs:
 
           procurar() {
             local linha="$1" titulo id achou nome base url code usados n
-            titulo=""
-            if [[ "$linha" == *"|"* ]]; then
-              titulo="${linha%%|*}"; linha="${linha#*|}"
-            fi
-            titulo="$(printf '%s' "$titulo" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+            # O ID fica na linha inteira (tt1234567). Extrai antes de qualquer
+            # corte por "|", pois o titulo tambem pode conter "|".
             id="$(printf '%s' "$linha" | grep -o -E 'tt[0-9]{6,9}' | head -1 || true)"
             [ -z "$id" ] && return 0
+            # Titulo: resto da linha depois do ID, cortado no primeiro "|"
+            titulo="${linha#*"$id"}"
+            titulo="${titulo%%|*}"
+            titulo="$(printf '%s' "$titulo" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
 
             achou=""; usados=""
             while IFS='|' read -r nome base; do
