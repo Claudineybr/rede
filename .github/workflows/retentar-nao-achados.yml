@@ -1,0 +1,70 @@
+name: Retentar nao achados (semanal)
+
+# Remove de processados.txt os IDs que NAO estao em bruto.tsv (nao achados).
+# Assim a busca normal de sabado (procurar-filmes.yml) testa esses IDs de novo.
+on:
+  schedule:
+    - cron: '0 6 * * 5'   # toda sexta as 06:00 UTC (03:00 no Brasil), antes da busca de sabado
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retentar-nao-achados
+  cancel-in-progress: false
+
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Baixar o projeto
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_CHAIN || secrets.GITHUB_TOKEN }}
+
+      - name: Configurar git
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Remover nao achados de processados.txt
+        run: |
+          set -euo pipefail
+          touch bruto.tsv processados.txt
+
+          antes=$(awk 'END{print NR+0}' processados.txt)
+          cut -f1 bruto.tsv | sort -u > /tmp/encontrados.txt
+          awk 'NR==FNR { ok[$1]=1; next } ($0 in ok)' /tmp/encontrados.txt processados.txt > /tmp/processados_novo.txt
+          depois=$(awk 'END{print NR+0}' /tmp/processados_novo.txt)
+
+          removidos=$((antes - depois))
+          echo "Processados antes: $antes | Encontrados (bruto.tsv): $(awk 'END{print NR+0}' /tmp/encontrados.txt) | Depois: $depois | Removidos (nao achados): $removidos"
+
+          if [ "$removidos" -le 0 ]; then
+            echo "Nada para remover."
+            exit 0
+          fi
+
+          mv /tmp/processados_novo.txt processados.txt
+
+      - name: Commit e push
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- processados.txt; then
+            echo "Sem mudancas para commitar."
+            exit 0
+          fi
+          git add processados.txt
+          git commit -m "chore: retira nao achados de processados.txt para retentar [skip ci]"
+          for tentativa in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            if git push; then
+              echo "Push feito na tentativa $tentativa."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Falha ao dar push apos 3 tentativas."
+          exit 1
