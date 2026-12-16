@@ -1,6 +1,8 @@
 name: Gerar HTML Filmes CNVods
 
 on:
+  schedule:
+    - cron: '30 12 * * *'   # todo dia as 12:30 UTC (09:30 no Brasil)
   workflow_dispatch:
     inputs:
       arquivo_lista:

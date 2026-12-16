@@ -1,6 +1,8 @@
 name: Gerar HTML Series Oneplayer
 
 on:
+  schedule:
+    - cron: '0 13 * * *'   # todo dia as 13:00 UTC (10:00 no Brasil)
   workflow_dispatch:
     inputs:
       pasta_series:
