@@ -30846,7 +30846,7 @@ LISTA DAS SERIES PROCURADAS
 71588  The Last Explorers  ->  NAO ACHEI
 131152  To Boldly Go  ->  NAO ACHEI
 58731  Home Cooked! With Julie Goodwin  ->  NAO ACHEI
-212907  La Promesa  ->  535 episodios
+212907  La Promesa  ->  545 episodios
 79048  La Prepago  ->  NAO ACHEI
 287173  Britain AD: King Arthur's Britain  ->  NAO ACHEI
 99553  Britain BC  ->  NAO ACHEI
@@ -79651,7 +79651,7 @@ LISTA DAS SERIES PROCURADAS
 345252  The Widow of Bath  ->  NAO ACHEI
 61295  The Origin  ->  NAO ACHEI
 345195  Sundari  ->  NAO ACHEI
-338215  Bunt  ->  NAO ACHEI
+338215  Bunt  ->  6 episodios
 16556  The Harvest Show  ->  NAO ACHEI
 345242  The Backrooms  ->  NAO ACHEI
 345284  Warhammer 40,000 Pariah Nexus  ->  NAO ACHEI
@@ -79847,7 +79847,7 @@ LISTA DAS SERIES PROCURADAS
 344434  Bettany Hughes' Lost Worlds: Gods and Myths  ->  NAO ACHEI
 84426  Aventures  ->  NAO ACHEI
 291090  American Travelers  ->  NAO ACHEI
-94495  Gêmeos  ->  NAO ACHEI
+94495  Gêmeos  ->  8 episodios
 87316  Nyi Roro Kidul  ->  NAO ACHEI
 93874  IV  ->  NAO ACHEI
 100918  Bibi & Tina  ->  NAO ACHEI
@@ -79983,6 +79983,7 @@ LISTA DAS SERIES PROCURADAS
 257660  ->  NAO ACHEI
 257776  ->  NAO ACHEI
 26645  ->  NAO ACHEI
+271776  ->  NAO ACHEI
 272006  ->  NAO ACHEI
 272107  ->  NAO ACHEI
 273157  ->  NAO ACHEI
