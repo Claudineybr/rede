@@ -1243,7 +1243,7 @@ LISTA DAS SERIES PROCURADAS
 10099  Doris Em Apuros  ->  NAO ACHEI
 11834  Viagem Fantástica  ->  NAO ACHEI
 9864  Father, Dear Father  ->  NAO ACHEI
-99070  The First Lady  ->  NAO ACHEI
+99070  The First Lady  ->  10 episodios
 5619  Freewheelers  ->  NAO ACHEI
 24672  Frost on Sunday  ->  NAO ACHEI
 12883  Nós e o Fantasma  ->  NAO ACHEI
@@ -1306,7 +1306,7 @@ LISTA DAS SERIES PROCURADAS
 13284  Chigley  ->  NAO ACHEI
 10814  Counterstrike  ->  NAO ACHEI
 6137  Papai Precisa Casar  ->  NAO ACHEI
-10097  Dick Vigarista & Muttley: Máquinas Voadoras  ->  NAO ACHEI
+10097  Dick Vigarista & Muttley: Máquinas Voadoras  ->  32 episodios
 54874  The David Frost Show  ->  NAO ACHEI
 11680  Debbie Reynolds  ->  NAO ACHEI
 983  Departamento S  ->  NAO ACHEI
