@@ -2372,7 +2372,7 @@ LISTA DAS SERIES PROCURADAS
 31457  Laverne & Shirley in the Army  ->  NAO ACHEI
 17990  Lewis & Clark  ->  NAO ACHEI
 10516  Love, Sidney  ->  NAO ACHEI
-127162  Maggie  ->  NAO ACHEI
+127162  Maggie  ->  13 episodios
 12247  A Lei de McClain  ->  NAO ACHEI
 31295  Misfits  ->  NAO ACHEI
 12845  Merlin, O Mago  ->  NAO ACHEI
@@ -2401,7 +2401,7 @@ LISTA DAS SERIES PROCURADAS
 3653  Sorry!  ->  NAO ACHEI
 280907  Stjärnhuset  ->  NAO ACHEI
 12542  Força de Intervenção  ->  NAO ACHEI
-44931  SuperBook  ->  NAO ACHEI
+44931  SuperBook  ->  26 episodios
 2775  Tenko  ->  NAO ACHEI
 2772  Three of a Kind  ->  NAO ACHEI
 8744  Timm Thaler  ->  NAO ACHEI
