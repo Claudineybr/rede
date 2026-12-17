@@ -2831,7 +2831,7 @@ LISTA DAS SERIES PROCURADAS
 14720  Shadow Chasers  ->  NAO ACHEI
 66513  Sketch-up  ->  NAO ACHEI
 32259  Slinger's Day  ->  NAO ACHEI
-2898  Super Vicky  ->  NAO ACHEI
+2898  Super Vicky  ->  42 episodios
 996  Na Mira do Crime  ->  NAO ACHEI
 238  Star Cops  ->  NAO ACHEI
 4759  The New Leave It to Beaver  ->  NAO ACHEI
@@ -2843,7 +2843,7 @@ LISTA DAS SERIES PROCURADAS
 223247  Television  ->  NAO ACHEI
 2780  Telly Addicts  ->  NAO ACHEI
 22081  There Comes a Time  ->  NAO ACHEI
-1069  Os 13 Fantasmas de Scooby-Doo  ->  NAO ACHEI
+1069  Os 13 Fantasmas de Scooby-Doo  ->  13 episodios
 1988  Thundercats  ->  130 episodios
 25713  Troubles and Strife  ->  NAO ACHEI
 24096  The Department Store  ->  NAO ACHEI
