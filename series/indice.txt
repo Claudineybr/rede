@@ -4246,7 +4246,7 @@ LISTA DAS SERIES PROCURADAS
 3814  All That  ->  NAO ACHEI
 39963  Alle meine Töchter  ->  NAO ACHEI
 10235  Caso de Polícia  ->  NAO ACHEI
-119925  Amazing Grace  ->  NAO ACHEI
+119925  Amazing Grace  ->  8 episodios
 318  American Gothic  ->  NAO ACHEI
 62867  Auf eigene Gefahr  ->  NAO ACHEI
 138775  Auf immer und ewig  ->  NAO ACHEI
@@ -4306,7 +4306,7 @@ LISTA DAS SERIES PROCURADAS
 81618  Frankenberg  ->  NAO ACHEI
 58611  Frankie  ->  NAO ACHEI
 43451  Eine Frau wird gejagt  ->  NAO ACHEI
-4334  Freakazóide!  ->  NAO ACHEI
+4334  Freakazóide!  ->  24 episodios
 11098  As Aventuras de Fudge  ->  NAO ACHEI
 15051  Funky Squad  ->  NAO ACHEI
 41009  Für alle Fälle Stefanie  ->  NAO ACHEI
