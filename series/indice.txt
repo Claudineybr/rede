@@ -3463,7 +3463,7 @@ LISTA DAS SERIES PROCURADAS
 4548  One Foot in the Grave  ->  NAO ACHEI
 66630  Oppassen!!!  ->  NAO ACHEI
 9960  Over My Dead Body  ->  NAO ACHEI
-21762  Parenthood  ->  NAO ACHEI
+21762  Parenthood  ->  103 episodios
 3089  Parker Lewis  ->  NAO ACHEI
 45173  As Páginas Negras de Patricia Highsmith  ->  NAO ACHEI
 26299  Perfect Scoundrels  ->  NAO ACHEI
@@ -3487,7 +3487,7 @@ LISTA DAS SERIES PROCURADAS
 13989  O Monstro do Pântano  ->  NAO ACHEI
 17227  Sydney  ->  NAO ACHEI
 37855  TECX  ->  NAO ACHEI
-2720  Esquadrilha Parafuso  ->  NAO ACHEI
+2720  Esquadrilha Parafuso  ->  63 episodios
 63680  Tassilo - Ein Fall für sich  ->  NAO ACHEI
 6581  Teen Win, Lose or Draw  ->  NAO ACHEI
 13243  Gêmeos do Outro Mundo  ->  NAO ACHEI
