@@ -3850,7 +3850,7 @@ LISTA DAS SERIES PROCURADAS
 1463  As Aventuras de Brisco County Jr.  ->  NAO ACHEI
 2824  The Adventures of Pete & Pete  ->  NAO ACHEI
 17345  Against the Grain  ->  NAO ACHEI
-2745  Aladdin: A Série Animada  ->  NAO ACHEI
+2745  Aladdin: A Série Animada  ->  86 episodios
 63320  Alles Glück dieser Erde  ->  NAO ACHEI
 215804  Almost Home  ->  NAO ACHEI
 24904  Angel Falls  ->  NAO ACHEI
@@ -3859,7 +3859,7 @@ LISTA DAS SERIES PROCURADAS
 88  As Time Goes By  ->  NAO ACHEI
 87552  Au nom du père et du fils  ->  NAO ACHEI
 9746  Baby Races  ->  NAO ACHEI
-3137  Babylon 5  ->  NAO ACHEI
+3137  Babylon 5  ->  106 episodios
 10006  A Esquadra de Bakersfield  ->  NAO ACHEI
 36483  Bay City  ->  NAO ACHEI
 40506  Ein Bayer auf Rügen  ->  NAO ACHEI
@@ -3877,7 +3877,7 @@ LISTA DAS SERIES PROCURADAS
 2904  Cafe Americain  ->  NAO ACHEI
 10068  The Chevy Chase Show  ->  NAO ACHEI
 12302  Classe de 96  ->  NAO ACHEI
-96567  Cobra  ->  NAO ACHEI
+96567  Cobra  ->  6 episodios
 28537  Conjugal Rites  ->  NAO ACHEI
 26333  Coverstory  ->  NAO ACHEI
 35  Cracker  ->  NAO ACHEI
