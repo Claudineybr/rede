@@ -3301,7 +3301,7 @@ LISTA DAS SERIES PROCURADAS
 3263  May to December  ->  NAO ACHEI
 46742  Men  ->  NAO ACHEI
 60977  Mit Leib und Seele  ->  NAO ACHEI
-4327  Mr. Bean  ->  NAO ACHEI
+4327  Mr. Bean  ->  14 episodios
 42456  Navarro  ->  NAO ACHEI
 23467  Nearly Departed  ->  NAO ACHEI
 12390  Lassie  ->  NAO ACHEI
@@ -3338,7 +3338,7 @@ LISTA DAS SERIES PROCURADAS
 14329  Studio 5-B  ->  NAO ACHEI
 14613  Super Mario Bros. Super Show  ->  NAO ACHEI
 2391  Contos da Cripta  ->  NAO ACHEI
-12926  Teresa  ->  NAO ACHEI
+12926  Teresa  ->  152 episodios
 11655  Top of the Hill  ->  NAO ACHEI
 40559  Total Normal  ->  NAO ACHEI
 10040  Totally Hidden Video  ->  NAO ACHEI
@@ -3349,7 +3349,7 @@ LISTA DAS SERIES PROCURADAS
 255332  Vera und Babs  ->  NAO ACHEI
 28222  Wax on Wheels  ->  NAO ACHEI
 23433  We zijn weer thuis  ->  NAO ACHEI
-222117  Wolf  ->  NAO ACHEI
+222117  Wolf  ->  6 episodios
 1676  Os Jovens Cavaleiros  ->  NAO ACHEI
 41124  Zwei Münchner in Hamburg  ->  NAO ACHEI
 133241  A Confissão Mortal  ->  NAO ACHEI
@@ -3377,7 +3377,7 @@ LISTA DAS SERIES PROCURADAS
 11080  Capital City  ->  NAO ACHEI
 1758  Capital News  ->  NAO ACHEI
 14396  As Aventuras do Super Mario Bros. 3  ->  NAO ACHEI
-478  Capitão Planeta  ->  NAO ACHEI
+478  Capitão Planeta  ->  65 episodios
 11617  Carol e Companhia  ->  NAO ACHEI
 289584  The Casebook of Sherlock Holmes  ->  NAO ACHEI
 15189  Chancer  ->  NAO ACHEI
