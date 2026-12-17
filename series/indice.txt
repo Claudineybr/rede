@@ -2062,10 +2062,10 @@ LISTA DAS SERIES PROCURADAS
 11756  Bracken  ->  NAO ACHEI
 11186  City Lights  ->  NAO ACHEI
 40  Dallas  ->  161 episodios
-2410  Arnold  ->  NAO ACHEI
+2410  Arnold  ->  156 episodios
 13753  A Duquesa de Duke Street  ->  NAO ACHEI
 28683  The Eddie Capra Mysteries  ->  NAO ACHEI
-39775  Ilha da Fantasia  ->  NAO ACHEI
+39775  Ilha da Fantasia  ->  13 episodios
 24777  Flying High  ->  NAO ACHEI
 10858  Free Country  ->  NAO ACHEI
 1821  Going Straight  ->  NAO ACHEI
@@ -2079,7 +2079,7 @@ LISTA DAS SERIES PROCURADAS
 2562  A Conquista do Oeste  ->  NAO ACHEI
 25222  Husbands, Wives & Lovers  ->  NAO ACHEI
 17842  In the Beginning  ->  NAO ACHEI
-648  O Incrível Hulk  ->  NAO ACHEI
+648  O Incrível Hulk  ->  82 episodios
 126209  Julkalendern  ->  NAO ACHEI
 3277  Kaz  ->  NAO ACHEI
 26265  The Kenny Everett Video Show  ->  NAO ACHEI
@@ -2148,7 +2148,7 @@ LISTA DAS SERIES PROCURADAS
 22368  Big Shamus, Little Shamus  ->  NAO ACHEI
 3145  Billy  ->  NAO ACHEI
 3139  Bloomers  ->  NAO ACHEI
-341  Brothers and Sisters  ->  NAO ACHEI
+341  Brothers and Sisters  ->  84 episodios
 2443  Buck Rogers  ->  NAO ACHEI
 12395  Arquivo Cãofidencial  ->  NAO ACHEI
 11026  Carson's Law  ->  NAO ACHEI
