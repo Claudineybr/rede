@@ -4528,7 +4528,7 @@ LISTA DAS SERIES PROCURADAS
 229785  Die Drei  ->  NAO ACHEI
 10272  EZ Streets  ->  NAO ACHEI
 15839  Esquadrão Pássaro  ->  NAO ACHEI
-1716  Edição de Amanhã  ->  NAO ACHEI
+1716  Edição de Amanhã  ->  90 episodios
 2140  Raymond e Companhia  ->  209 episodios
 19089  The Faculty  ->  NAO ACHEI
 34856  Familiesagaen De syv søstre  ->  NAO ACHEI
@@ -4597,12 +4597,12 @@ LISTA DAS SERIES PROCURADAS
 11207  Medivac  ->  NAO ACHEI
 41202  Mensch, Pia!  ->  NAO ACHEI
 118148  Menudo es mi padre  ->  NAO ACHEI
-4330  Millennium  ->  NAO ACHEI
+4330  Millennium  ->  67 episodios
 49801  Mirasyediler  ->  NAO ACHEI
 40927  Mit einem Bein im Grab  ->  NAO ACHEI
 3497  Moesha  ->  NAO ACHEI
 11627  Moloney  ->  NAO ACHEI
-118642  Mr. & Mrs. Smith  ->  NAO ACHEI
+118642  Mr. & Mrs. Smith  ->  8 episodios
 11629  Mr. Rhodes  ->  NAO ACHEI
 6575  O Regresso dos Marretas  ->  NAO ACHEI
 22591  My Guys  ->  NAO ACHEI
