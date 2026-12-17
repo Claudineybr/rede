@@ -3237,7 +3237,7 @@ LISTA DAS SERIES PROCURADAS
 1824  Capitão N  ->  NAO ACHEI
 1021  Casualty  ->  NAO ACHEI
 12880  Chicken Soup  ->  NAO ACHEI
-1615  Tico e Teco: Defensores da Lei  ->  NAO ACHEI
+1615  Tico e Teco: Defensores da Lei  ->  65 episodios
 22587  Christine Cromwell  ->  NAO ACHEI
 4662  Close to Home  ->  NAO ACHEI
 2455  O Treinador  ->  NAO ACHEI
@@ -3270,7 +3270,7 @@ LISTA DAS SERIES PROCURADAS
 15723  Um Homem de Outro Planeta  ->  NAO ACHEI
 13115  Força Bruta  ->  NAO ACHEI
 22844  Have Faith  ->  NAO ACHEI
-14929  Heartland  ->  NAO ACHEI
+14929  Heartland  ->  270 episodios
 2020  Hey Dude  ->  NAO ACHEI
 38795  En himla många program  ->  NAO ACHEI
 58711  Homeroom  ->  NAO ACHEI
