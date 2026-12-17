@@ -4773,7 +4773,7 @@ LISTA DAS SERIES PROCURADAS
 73816  Jenny  ->  40 episodios
 201099  Jiskefet  ->  NAO ACHEI
 11216  Ladrão Que Rouba Ladrão  ->  NAO ACHEI
-2405  Johnny Bravo  ->  NAO ACHEI
+2405  Johnny Bravo  ->  65 episodios
 1895  Jonathan Creek  ->  NAO ACHEI
 4576  Ai, Que Vida!  ->  NAO ACHEI
 105674  Jô Soares Onze e Meia  ->  NAO ACHEI
@@ -4781,7 +4781,7 @@ LISTA DAS SERIES PROCURADAS
 27073  Keeping Mum  ->  NAO ACHEI
 37445  Kees & Co  ->  NAO ACHEI
 21694  Kelly Kelly  ->  NAO ACHEI
-2122  O Rei do Pedaço  ->  NAO ACHEI
+2122  O Rei do Pedaço  ->  194 episodios
 62965  Kommissar Schimpanski  ->  NAO ACHEI
 167  La Femme Nikita  ->  NAO ACHEI
 34975  Lawless  ->  NAO ACHEI
@@ -4814,7 +4814,7 @@ LISTA DAS SERIES PROCURADAS
 118015  Persons parfymeri  ->  NAO ACHEI
 322  Perversions of Science  ->  NAO ACHEI
 337081  The Boss  ->  NAO ACHEI
-132178  Polícias e Ladrões  ->  NAO ACHEI
+132178  Polícias e Ladrões  ->  10 episodios
 255774  Pokój 107  ->  NAO ACHEI
 158  Port Charles  ->  NAO ACHEI
 14507  A Prince Among Men  ->  NAO ACHEI
@@ -4825,7 +4825,7 @@ LISTA DAS SERIES PROCURADAS
 20207  Return to Jupiter  ->  NAO ACHEI
 214625  Mundo Giro  ->  NAO ACHEI
 15594  A River Somewhere  ->  NAO ACHEI
-136741  Amor e Liberdade  ->  NAO ACHEI
+136741  Amor e Liberdade  ->  8 episodios
 25821  The Ruby Wax Show  ->  NAO ACHEI
 23236  Ruby  ->  NAO ACHEI
 25088  See You Friday  ->  NAO ACHEI
