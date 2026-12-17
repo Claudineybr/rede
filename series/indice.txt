@@ -4661,7 +4661,7 @@ LISTA DAS SERIES PROCURADAS
 11735  Springhill  ->  NAO ACHEI
 4107  The Steve Harvey Show  ->  NAO ACHEI
 1076  Suddenly Susan  ->  NAO ACHEI
-4303  Superman: A Série Animada  ->  NAO ACHEI
+4303  Superman: A Série Animada  ->  54 episodios
 13939  Sweat  ->  NAO ACHEI
 17724  Swift Justice  ->  NAO ACHEI
 65373  T.V. Kaiser  ->  NAO ACHEI
@@ -4694,7 +4694,7 @@ LISTA DAS SERIES PROCURADAS
 3203  Black Harbour  ->  NAO ACHEI
 4375  C-Bear and Jamal  ->  NAO ACHEI
 274303  Einfach genial  ->  NAO ACHEI
-60726  Forever  ->  NAO ACHEI
+60726  Forever  ->  22 episodios
 47670  A History of British Art  ->  NAO ACHEI
 22793  Life After Birth  ->  NAO ACHEI
 20010  Over Here  ->  NAO ACHEI
@@ -4732,7 +4732,7 @@ LISTA DAS SERIES PROCURADAS
 6767  O Show de Rock do Chris  ->  NAO ACHEI
 327751  Clube dos Campeões  ->  NAO ACHEI
 327809  Contra Culinária  ->  NAO ACHEI
-3611  A Vaca e o Frango  ->  NAO ACHEI
+3611  A Vaca e o Frango  ->  52 episodios
 2482  Crime Traveller  ->  NAO ACHEI
 25281  Crisis Center  ->  NAO ACHEI
 327811  Cuidado com o Fantasma  ->  NAO ACHEI
