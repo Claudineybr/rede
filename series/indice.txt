@@ -3117,7 +3117,7 @@ LISTA DAS SERIES PROCURADAS
 19824  Campion  ->  NAO ACHEI
 9281  Chelmsford 123  ->  NAO ACHEI
 2294  China Beach  ->  NAO ACHEI
-50035  Clarence  ->  NAO ACHEI
+50035  Clarence  ->  45 episodios
 10001  Colin's Sandwich  ->  NAO ACHEI
 10087  The Comedy Company  ->  NAO ACHEI
 15276  Coming of Age  ->  NAO ACHEI
@@ -3176,7 +3176,7 @@ LISTA DAS SERIES PROCURADAS
 40778  Oh Gott, Herr Pfarrer  ->  NAO ACHEI
 40565  Peter Strohm  ->  NAO ACHEI
 3304  Um Cientista Genial  ->  NAO ACHEI
-418  O Pequeno Scooby-Doo  ->  NAO ACHEI
+418  O Pequeno Scooby-Doo  ->  30 episodios
 11622  Raising Miranda  ->  NAO ACHEI
 12665  Ramona  ->  NAO ACHEI
 326  Red Dwarf  ->  NAO ACHEI
