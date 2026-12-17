@@ -2689,7 +2689,7 @@ LISTA DAS SERIES PROCURADAS
 23905  Mama Malone  ->  NAO ACHEI
 17324  O Mestre  ->  NAO ACHEI
 40613  Mensch Bachmann  ->  NAO ACHEI
-1908  Miami Vice  ->  NAO ACHEI
+1908  Miami Vice  ->  66 episodios
 108529  Motel  ->  NAO ACHEI
 77410  Muppet Babies  ->  NAO ACHEI
 484  Assassinato por Escrito  ->  NAO ACHEI
