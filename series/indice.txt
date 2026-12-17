@@ -5158,7 +5158,7 @@ LISTA DAS SERIES PROCURADAS
 12799  The Rez  ->  NAO ACHEI
 41230  Tanja  ->  NAO ACHEI
 10964  TKR - Time do Futuro  ->  NAO ACHEI
-233459  Television Playhouse  ->  NAO ACHEI
+233459  ITV Television Playhouse  ->  NAO ACHEI
 21066  Television Screen Magazine  ->  NAO ACHEI
 5172  A Lenda de BraveStarr  ->  NAO ACHEI
 18131  Os Fantasmas  ->  NAO ACHEI
@@ -51384,7 +51384,7 @@ LISTA DAS SERIES PROCURADAS
 96542  Inspetor Willoughby  ->  NAO ACHEI
 239871  Xerife Hoot Kloot  ->  NAO ACHEI
 96523  Careta e Mutreta  ->  NAO ACHEI
-131755  Minibarna  ->  NAO ACHEI
+131755  The Mini Kids  ->  NAO ACHEI
 95929  Santa's Baking Blizzard  ->  NAO ACHEI
 98149  Murdered by Morning  ->  NAO ACHEI
 60607  The After  ->  NAO ACHEI
@@ -72005,7 +72005,7 @@ LISTA DAS SERIES PROCURADAS
 233525  Pecie celé Slovensko  ->  NAO ACHEI
 322809  Bürgeranwalt  ->  NAO ACHEI
 303044  Campus Drivers  ->  NAO ACHEI
-319260  20 og eitthvað  ->  NAO ACHEI
+319260  Twenty-Something  ->  NAO ACHEI
 39145  The Runaway  ->  NAO ACHEI
 139649  Scorched Earth  ->  NAO ACHEI
 12051  Victory by Design  ->  NAO ACHEI
@@ -72643,7 +72643,7 @@ LISTA DAS SERIES PROCURADAS
 325082  Tierra de amor y coraje  ->  NAO ACHEI
 324668  Vice Squad: Los Angeles  ->  NAO ACHEI
 219391  Vice Squad: New Orleans  ->  NAO ACHEI
-305870  Het Diner  ->  NAO ACHEI
+305870  Het diner  ->  NAO ACHEI
 246465  Take me to the Opera  ->  NAO ACHEI
 312139  Khotachi Wadi: Ek Shapit Vaastu  ->  NAO ACHEI
 337164  The Last Detectives  ->  NAO ACHEI
@@ -79951,7 +79951,7 @@ LISTA DAS SERIES PROCURADAS
 345800  The Decoder  ->  NAO ACHEI
 345667  Only in Australia  ->  NAO ACHEI
 308935  Christmas Top 5  ->  NAO ACHEI
-345187  Gunesli Gunler  ->  NAO ACHEI
+345187  Günesli Günler  ->  NAO ACHEI
 344884  Daniel on Politics  ->  NAO ACHEI
 344757  Ígéret  ->  NAO ACHEI
 345049  Dagdroom  ->  NAO ACHEI
@@ -79959,3 +79959,133 @@ LISTA DAS SERIES PROCURADAS
 345744  Dormen  ->  NAO ACHEI
 228740  Find My Country House: Canada  ->  NAO ACHEI
 345747  Ringleader: Vince McMahon and the Dark World of Wrestling  ->  NAO ACHEI
+8977  The Lovers  ->  NAO ACHEI
+195324  Lulu  ->  NAO ACHEI
+61225  Matador  ->  NAO ACHEI
+35974  Glory Days  ->  NAO ACHEI
+256820  Irmãs  ->  NAO ACHEI
+259800  Why?  ->  NAO ACHEI
+345828  The Sheriff of Cochise  ->  NAO ACHEI
+28561  Everybody's Talking  ->  NAO ACHEI
+13731  World of Sport  ->  NAO ACHEI
+221584  Bla, bla, bla  ->  NAO ACHEI
+54094  Miss  ->  NAO ACHEI
+22403  Charlie Had One But He Didn't Like It, So He Gave It to Us  ->  NAO ACHEI
+262988  The Secret  ->  NAO ACHEI
+325355  Honraras a los tuyos  ->  NAO ACHEI
+7916  Topmodel  ->  NAO ACHEI
+53738  The Magic Door  ->  NAO ACHEI
+29737  Heads Up!  ->  NAO ACHEI
+78890  Mambo  ->  NAO ACHEI
+87562  Cover-Girl  ->  NAO ACHEI
+12258  Cold Case Files  ->  NAO ACHEI
+66921  The Insider  ->  NAO ACHEI
+26476  Kick Start  ->  NAO ACHEI
+230188  Inconceivable  ->  NAO ACHEI
+282453  Insider  ->  NAO ACHEI
+194662  Familien-Duell  ->  NAO ACHEI
+345815  Alexander Graham Bell  ->  NAO ACHEI
+8294  Quem Quer Ser Milionário?  ->  NAO ACHEI
+83948  Wake Up!  ->  NAO ACHEI
+320229  Dead End  ->  NAO ACHEI
+22433  The Big Day  ->  NAO ACHEI
+82851  Roommates  ->  NAO ACHEI
+253503  Framed  ->  NAO ACHEI
+155570  Heartbeats  ->  NAO ACHEI
+340629  O Segredo na Floresta  ->  NAO ACHEI
+10088  Live at Five  ->  NAO ACHEI
+300116  The Ticket  ->  NAO ACHEI
+36797  My Story  ->  NAO ACHEI
+340103  Teppen!  ->  NAO ACHEI
+338402  Sabado à Noite  ->  NAO ACHEI
+8077  Dear Friend  ->  NAO ACHEI
+93011  11  ->  NAO ACHEI
+345898  How to Cook Well at Christmas with Rory O'Connell  ->  NAO ACHEI
+218994  Delete  ->  NAO ACHEI
+345857  Secrets de Villages  ->  NAO ACHEI
+292825  Islands: Nature's Wild Laboratories  ->  NAO ACHEI
+210471  J'ai frôlé la mort  ->  NAO ACHEI
+56987  What Is Love  ->  NAO ACHEI
+254961  Preachers of LA  ->  NAO ACHEI
+345919  Bharam  ->  NAO ACHEI
+345477  Segue o Baile  ->  NAO ACHEI
+345846  Del amor a la muerte  ->  NAO ACHEI
+345920  Now We Know! with Steve Guttenberg  ->  NAO ACHEI
+345871  Improv Live Show  ->  NAO ACHEI
+286578  Kokkedoor: Son & See  ->  NAO ACHEI
+345900  Chasing the Flames  ->  NAO ACHEI
+345853  Mulheres no Comando  ->  NAO ACHEI
+345822  Technobabble  ->  NAO ACHEI
+345848  Our Little Secret  ->  NAO ACHEI
+58444  Dial M  ->  NAO ACHEI
+345831  ¿ En que lio me meti ?  ->  NAO ACHEI
+343294  Caminho de Volta  ->  NAO ACHEI
+345821  Joakim/Kanutte  ->  NAO ACHEI
+314008  Gyuri  ->  NAO ACHEI
+7536  Veeranwali  ->  NAO ACHEI
+345917  OT-8 Mrityulok  ->  NAO ACHEI
+335209  Pietentijd  ->  NAO ACHEI
+338072  Noskhe Azmayeshi  ->  NAO ACHEI
+254484  Tot het Einde  ->  NAO ACHEI
+109479  Non è stato mio figlio  ->  NAO ACHEI
+158315  Ancient Civilizations  ->  NAO ACHEI
+8442  Earth Focus  ->  NAO ACHEI
+26982  High Finance  ->  NAO ACHEI
+79513  In Search of...  ->  NAO ACHEI
+345996  Blackadder II  ->  NAO ACHEI
+345993  Blackadder Goes Forth  ->  NAO ACHEI
+106049  Julie  ->  NAO ACHEI
+25319  Corwin  ->  NAO ACHEI
+18708  Television Playhouse  ->  NAO ACHEI
+198907  S. O. S.  ->  NAO ACHEI
+36029  Tempo de Viver  ->  NAO ACHEI
+4183  The Weakest Link  ->  NAO ACHEI
+16797  The Revenge  ->  NAO ACHEI
+11628  20/20 Wednesday  ->  NAO ACHEI
+345930  Sam and the River  ->  NAO ACHEI
+345970  Formula 1  ->  NAO ACHEI
+212514  Special  ->  NAO ACHEI
+239640  Northern Lights  ->  NAO ACHEI
+345990  Carl-Jans änglar  ->  NAO ACHEI
+346023  Hell Ride  ->  NAO ACHEI
+29985  Design U  ->  NAO ACHEI
+345945  Bokul Kotha  ->  NAO ACHEI
+278835  Trinayani  ->  NAO ACHEI
+27639  The Dream  ->  NAO ACHEI
+88177  Criminal Justice  ->  NAO ACHEI
+41719  Wide World of Sports  ->  NAO ACHEI
+16056  Offside  ->  NAO ACHEI
+274698  Fight  ->  NAO ACHEI
+20832  Código Azul  ->  NAO ACHEI
+49789  Her Sey Dahil  ->  NAO ACHEI
+346004  Tao Shu the warrior boy  ->  NAO ACHEI
+131262  18  ->  NAO ACHEI
+34960  Stuck  ->  NAO ACHEI
+116959  Game of Talents  ->  NAO ACHEI
+194763  Anamika  ->  NAO ACHEI
+56734  Agenda  ->  NAO ACHEI
+346001  Malos Pasos  ->  NAO ACHEI
+60181  Project X  ->  NAO ACHEI
+255087  Cilada  ->  NAO ACHEI
+305156  Lust  ->  NAO ACHEI
+32084  Hotter Than My Daughter  ->  NAO ACHEI
+59550  Monster Man  ->  NAO ACHEI
+345964  In the Bag  ->  NAO ACHEI
+298814  The Inheritance  ->  NAO ACHEI
+345944  Star Trek Continues  ->  NAO ACHEI
+91947  90  ->  NAO ACHEI
+280775  Finding yoU  ->  NAO ACHEI
+345922  Dwitiyo Basanta  ->  NAO ACHEI
+345386  La isla misteriosa  ->  NAO ACHEI
+75372  Udaan  ->  NAO ACHEI
+346032  Legends of Lucha Libre  ->  NAO ACHEI
+345932  Animated Pokédex  ->  NAO ACHEI
+345988  Tainted  ->  NAO ACHEI
+52006  Sikta mot stjärnorna  ->  NAO ACHEI
+306526  Løsladt  ->  NAO ACHEI
+342161  Dua Nyawa  ->  NAO ACHEI
+307625  Rudi Rabissimo  ->  NAO ACHEI
+79231  Snow Leopards of Leafy London  ->  NAO ACHEI
+283308  365  ->  NAO ACHEI
+345938  L'homme en question  ->  NAO ACHEI
+339439  6  ->  NAO ACHEI
