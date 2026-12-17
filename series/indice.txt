@@ -3935,7 +3935,7 @@ LISTA DAS SERIES PROCURADAS
 18313  Law of the Land  ->  NAO ACHEI
 32348  A League of Their Own  ->  NAO ACHEI
 4270  Living Single  ->  NAO ACHEI
-4515  Lois & Clark: As Novas Aventuras do Superman  ->  NAO ACHEI
+4515  Lois & Clark: As Novas Aventuras do Superman  ->  87 episodios
 9321  Luv  ->  NAO ACHEI
 40990  Ein Mann am Zug  ->  NAO ACHEI
 11393  Matrix  ->  NAO ACHEI
@@ -3949,8 +3949,8 @@ LISTA DAS SERIES PROCURADAS
 44269  Muka Muka Paradise  ->  NAO ACHEI
 16529  Mysteries of the Bible  ->  NAO ACHEI
 40999  Die Männer vom K3  ->  NAO ACHEI
-194  Nova York Contra o Crime  ->  NAO ACHEI
-2352  The Nanny  ->  NAO ACHEI
+194  Nova York Contra o Crime  ->  188 episodios
+2352  The Nanny  ->  145 episodios
 36200  Ned Blessing: The Story of My Life and Times  ->  NAO ACHEI
 322267  Newlyweds  ->  NAO ACHEI
 12067  Newman and Baddiel in Pieces  ->  NAO ACHEI
