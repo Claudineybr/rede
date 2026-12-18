@@ -615,19 +615,44 @@ jobs:
             git commit -m "chore: series ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) - $ARQS arquivo(s) [skip ci]"
           fi
 
-          # O servidor pode ter recebido outra rodada no meio do caminho.
-          # Guarda o que sobrou no disco, junta o que veio de la e tenta de novo.
+          # Outro workflow pode ter empurrado commits no meio do caminho.
+          # O conflito em series_processadas.txt/series_bruto.tsv e so porque os
+          # dois lados acrescentaram linhas no fim: junta os dois sem repetir.
+          # A pasta series/ local tem todos os txts gerados por esta rodada.
           for i in 1 2 3 4 5; do
             if git push origin "HEAD:$BRANCH"; then
               echo "Enviado para o GitHub (tentativa $i)."
               exit 0
             fi
             echo "Envio recusado (tentativa $i). Juntando com o que ja esta no GitHub..."
-            git stash push --include-untracked -m "auto-$i" >/dev/null 2>&1 || true
+            cp series_processadas.txt /tmp/p_local.txt
+            cp series_bruto.tsv /tmp/b_local.tsv
+            rm -rf /tmp/series_local
+            if [ -d series ]; then cp -a series /tmp/series_local; fi
+            rm -f /tmp/extra_local_*
+            for arq in resultado-series.txt resultado-series.md links-series.txt; do
+              if [ -f "$arq" ]; then cp "$arq" "/tmp/extra_local_$arq"; fi
+            done
             if git fetch origin "$BRANCH"; then
-              git rebase "origin/$BRANCH" || { git rebase --abort || true; }
+              git reset --hard "origin/$BRANCH"
+              awk '!seen[$0]++' /tmp/p_local.txt series_processadas.txt > /tmp/p_merge.txt && mv /tmp/p_merge.txt series_processadas.txt
+              awk '!seen[$0]++' /tmp/b_local.tsv series_bruto.tsv > /tmp/b_merge.txt && mv /tmp/b_merge.txt series_bruto.tsv
+              git add series_processadas.txt series_bruto.tsv
+              if [ -d /tmp/series_local ]; then
+                mkdir -p series
+                cp -a /tmp/series_local/. series/
+                git add -A series/
+              fi
+              for arq in resultado-series.txt resultado-series.md links-series.txt; do
+                if [ -f "/tmp/extra_local_$arq" ]; then cp "/tmp/extra_local_$arq" "$arq"; git add "$arq"; fi
+              done
+              if git diff --staged --quiet; then
+                echo "Nada novo: o lote ja esta no GitHub."
+                exit 0
+              fi
+              ARQS=$(git diff --staged --name-only | wc -l)
+              git commit -m "chore: series ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) - $ARQS arquivo(s) (juntado) [skip ci]"
             fi
-            git stash pop >/dev/null 2>&1 || true
             sleep 10
           done
           echo "::error::Falha ao dar push apos 5 tentativas."

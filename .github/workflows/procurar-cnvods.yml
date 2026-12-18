@@ -469,17 +469,36 @@ jobs:
             git commit -m "chore: filmes cnvods ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) - $ARQS arquivo(s) [skip ci]"
           fi
 
+          # Outro workflow pode ter empurrado commits no meio do caminho.
+          # O conflito em cnvods_testados.tsv/cnvods_bruto.tsv e so porque os
+          # dois lados acrescentaram linhas no fim: junta os dois sem repetir.
           for i in 1 2 3 4 5; do
             if git push origin "HEAD:$BRANCH"; then
               echo "Enviado para o GitHub (tentativa $i)."
               exit 0
             fi
             echo "Envio recusado (tentativa $i). Juntando com o que ja esta no GitHub..."
-            git stash push --include-untracked -m "auto-$i" >/dev/null 2>&1 || true
+            cp cnvods_testados.tsv /tmp/p_local.tsv
+            cp cnvods_bruto.tsv /tmp/b_local.tsv
+            rm -f /tmp/extra_local_*
+            for arq in resultado-cnvods.txt resultado-cnvods.md links-cnvods.txt; do
+              if [ -f "$arq" ]; then cp "$arq" "/tmp/extra_local_$arq"; fi
+            done
             if git fetch origin "$BRANCH"; then
-              git rebase "origin/$BRANCH" || { git rebase --abort || true; }
+              git reset --hard "origin/$BRANCH"
+              awk '!seen[$0]++' /tmp/p_local.tsv cnvods_testados.tsv > /tmp/p_merge.tsv && mv /tmp/p_merge.tsv cnvods_testados.tsv
+              awk '!seen[$0]++' /tmp/b_local.tsv cnvods_bruto.tsv > /tmp/b_merge.tsv && mv /tmp/b_merge.tsv cnvods_bruto.tsv
+              git add cnvods_testados.tsv cnvods_bruto.tsv
+              for arq in resultado-cnvods.txt resultado-cnvods.md links-cnvods.txt; do
+                if [ -f "/tmp/extra_local_$arq" ]; then cp "/tmp/extra_local_$arq" "$arq"; git add "$arq"; fi
+              done
+              if git diff --staged --quiet; then
+                echo "Nada novo: o lote ja esta no GitHub."
+                exit 0
+              fi
+              ARQS=$(git diff --staged --name-only | wc -l)
+              git commit -m "chore: filmes cnvods ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) (juntado) - $ARQS arquivo(s) [skip ci]"
             fi
-            git stash pop >/dev/null 2>&1 || true
             sleep 10
           done
           echo "::error::Falha ao dar push apos 5 tentativas."
