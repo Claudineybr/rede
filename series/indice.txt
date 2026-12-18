@@ -41964,7 +41964,7 @@ LISTA DAS SERIES PROCURADAS
 69546  Ebersberg  ->  NAO ACHEI
 111218  Jalen & Jacoby  ->  NAO ACHEI
 121744  Risky  ->  NAO ACHEI
-258899  Nova: Evolution  ->  NAO ACHEI
+258899  Evolution  ->  NAO ACHEI
 76021  The Skinner Boys: Guardians of the Lost Secrets  ->  NAO ACHEI
 230010  Stasera Casa Mika  ->  NAO ACHEI
 71782  Pops em Seul  ->  NAO ACHEI
@@ -47110,7 +47110,7 @@ LISTA DAS SERIES PROCURADAS
 68101  Trickster - O Agente do Caos  ->  NAO ACHEI
 72233  Eides språksjov  ->  NAO ACHEI
 34008  Ram Milaayi Jodi  ->  NAO ACHEI
-131719  Deg  ->  NAO ACHEI
+131719  Dough  ->  NAO ACHEI
 214230  Selina: Telenovela  ->  NAO ACHEI
 223522  Dikkat Bebek Var  ->  NAO ACHEI
 244774  Baardmannetjes  ->  NAO ACHEI
@@ -80089,3 +80089,55 @@ LISTA DAS SERIES PROCURADAS
 283308  365  ->  NAO ACHEI
 345938  L'homme en question  ->  NAO ACHEI
 339439  6  ->  NAO ACHEI
+5606  Stingray: O Super Submarino  ->  NAO ACHEI
+346102  O Show do Papa-Léguas  ->  NAO ACHEI
+3660  At the Movies  ->  NAO ACHEI
+10495  A Current Affair  ->  NAO ACHEI
+35240  Reality Check  ->  NAO ACHEI
+337384  Unfinished Business  ->  NAO ACHEI
+5576  Mulheres de Areia  ->  NAO ACHEI
+67361  Destino  ->  NAO ACHEI
+15838  ¿Por qué diablos?  ->  NAO ACHEI
+11731  Paramedics  ->  NAO ACHEI
+13469  Crunch  ->  NAO ACHEI
+19726  Rewind  ->  NAO ACHEI
+346110  Power Rangers: Dino Trovão  ->  NAO ACHEI
+330124  Stripped  ->  NAO ACHEI
+4301  Love to Love  ->  NAO ACHEI
+27101  Dinner Takes All  ->  NAO ACHEI
+29320  Fables of La Fontaine  ->  NAO ACHEI
+126476  48  ->  NAO ACHEI
+333861  Flirty Dancing  ->  NAO ACHEI
+232213  Save Me  ->  NAO ACHEI
+210139  Skolan  ->  NAO ACHEI
+81421  Whistleblower  ->  NAO ACHEI
+346094  History and Passion  ->  NAO ACHEI
+285240  Welkom aan Boord  ->  NAO ACHEI
+221746  Tequila  ->  NAO ACHEI
+346093  The Faulkner Focus  ->  NAO ACHEI
+217691  The Dancer  ->  NAO ACHEI
+327701  Gaslight  ->  NAO ACHEI
+102623  The Holiday  ->  NAO ACHEI
+346075  Expecting  ->  NAO ACHEI
+256763  Wild Germany  ->  NAO ACHEI
+205338  PLUS  ->  NAO ACHEI
+345100  90  ->  NAO ACHEI
+346037  Kunya Rajachi Ga Tu Rani  ->  NAO ACHEI
+55954  Kom Payabaht  ->  NAO ACHEI
+346140  Totally Funny Kids  ->  NAO ACHEI
+346133  A História de Uma Planta  ->  NAO ACHEI
+346136  David Rocco's Eating Dirty  ->  NAO ACHEI
+203377  Black Comedy  ->  NAO ACHEI
+346145  Chasing Shadows  ->  NAO ACHEI
+346104  Smoking Behind the Supermarket with You  ->  NAO ACHEI
+107691  33  ->  NAO ACHEI
+282646  Talent Unplugged  ->  NAO ACHEI
+112361  Pumpa  ->  NAO ACHEI
+332739  Anastasya op een Ander  ->  NAO ACHEI
+335278  De goldies  ->  NAO ACHEI
+342484  Mere end beliggenhed  ->  NAO ACHEI
+69077  Von Amsterdam nach Odessa  ->  NAO ACHEI
+344961  Dançando com o Perigo  ->  NAO ACHEI
+219133  A Peste  ->  NAO ACHEI
+39726  Kim Milyoner Olmak Ister?  ->  NAO ACHEI
+346092  The Will Cain Show  ->  NAO ACHEI
