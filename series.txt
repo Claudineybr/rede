@@ -41961,7 +41961,7 @@ Quadras | 73735
 Ebersberg | 69546
 Jalen & Jacoby | 111218
 Risky | 121744
-Nova: Evolution | 258899
+Evolution | 258899
 The Skinner Boys: Guardians of the Lost Secrets | 76021
 Stasera Casa Mika | 230010
 Pops em Seul | 71782
@@ -47107,7 +47107,7 @@ Haunted Hospitals | 84549
 Trickster - O Agente do Caos | 68101
 Eides språksjov | 72233
 Ram Milaayi Jodi | 34008
-Deg | 131719
+Dough | 131719
 Selina: Telenovela | 214230
 Dikkat Bebek Var | 223522
 Baardmannetjes | 244774
@@ -80043,26 +80043,15 @@ Sam and the River | 345930
 Formula 1 | 345970
 Special | 212514
 Northern Lights | 239640
-#1 Single | 26645
 Carl-Jans änglar | 345990
 Hell Ride | 346023
 Design U | 29985
 Bokul Kotha | 345945
-#VSéries | 88737
 Trinayani | 278835
-#Freerayshawn | 98624
-#BlackAF | 101200
-#Fitgirls | 245190
-#millcore | 257217
-#Luimelia | 98842
-#Hashtag | 299830
 The Dream | 27639
 Criminal Justice | 88177
 Wide World of Sports | 41719
-#PartiuBrasil | 125785
-#Datenight | 315248
 Offside | 16056
-#Content | 133623
 Fight | 274698
 Código Azul | 20832
 Her Sey Dahil | 49789
@@ -80073,69 +80062,132 @@ Game of Talents | 116959
 Anamika | 194763
 Agenda | 56734
 Malos Pasos | 346001
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
 Project X | 60181
-#offline im Wald | 128177
-#STRANGELOVE | 272107
 Cilada | 255087
-#1 Chicken | 133791
 Lust | 305156
 Hotter Than My Daughter | 32084
-#Follow | 220802
 Monster Man | 59550
-#beisenherz | 278602
-#TextMeWhenYouGetHome | 204948
-#OMG | 82792
 In the Bag | 345964
-#Bhagar | 209329
 The Inheritance | 298814
 Star Trek Continues | 345944
 90 | 91947
-#lovemilla | 317207
-#Cybersleuths: The Idaho Murders | 244442
-#LoveArmy - Où es-tu Jérôme ? | 249668
 Finding yoU | 280775
-#Dead2Me | 273157
-#Todas. Debanhi: una historia de redes | 285880
-#wallraffen | 290495
-#Bikerlive | 118267
-#WaddleOn | 299345
 Dwitiyo Basanta | 345922
 La isla misteriosa | 345386
-#Hatetag | 257660
-#StArt | 225877
 Udaan | 75372
 Legends of Lucha Libre | 346032
 Animated Pokédex | 345932
+Tainted | 345988
+Sikta mot stjärnorna | 52006
+Løsladt | 306526
+Dua Nyawa | 342161
+Rudi Rabissimo | 307625
+Snow Leopards of Leafy London | 79231
+365 | 283308
+L'homme en question | 345938
+6 | 339439
+Stingray: O Super Submarino | 5606
+O Show do Papa-Léguas | 346102
+At the Movies | 3660
+A Current Affair | 10495
+Reality Check | 35240
+Unfinished Business | 337384
+Mulheres de Areia | 5576
+Destino | 67361
+¿Por qué diablos? | 15838
+Paramedics | 11731
+Crunch | 13469
+Rewind | 19726
+Power Rangers: Dino Trovão | 346110
+Stripped | 330124
+#1 Single | 26645
+Love to Love | 4301
+Dinner Takes All | 27101
+Fables of La Fontaine | 29320
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+48 | 126476
+Flirty Dancing | 333861
+Save Me | 232213
+Skolan | 210139
+#Fitgirls | 245190
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+#PartiuBrasil | 125785
+#Datenight | 315248
+Whistleblower | 81421
+#Content | 133623
+History and Passion | 346094
+Welkom aan Boord | 285240
+Tequila | 221746
+The Faulkner Focus | 346093
+The Dancer | 217691
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+Gaslight | 327701
+The Holiday | 102623
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+#1 Chicken | 133791
+Expecting | 346075
+Wild Germany | 256763
+#Follow | 220802
+#beisenherz | 278602
+PLUS | 205338
+#TextMeWhenYouGetHome | 204948
+#OMG | 82792
+#Bhagar | 209329
+90 | 345100
+Kunya Rajachi Ga Tu Rani | 346037
+#lovemilla | 317207
+Kom Payabaht | 55954
+#Cybersleuths: The Idaho Murders | 244442
+Totally Funny Kids | 346140
+#LoveArmy - Où es-tu Jérôme ? | 249668
+#Dead2Me | 273157
+A História de Uma Planta | 346133
+David Rocco's Eating Dirty | 346136
+#Todas. Debanhi: una historia de redes | 285880
+#wallraffen | 290495
+Black Comedy | 203377
+Chasing Shadows | 346145
+Smoking Behind the Supermarket with You | 346104
+#Bikerlive | 118267
+#WaddleOn | 299345
+#Hatetag | 257660
+#StArt | 225877
+33 | 107691
 #News | 136497
 #qt1ma | 257776
-Tainted | 345988
 #TheAssignment | 82206
 #Sti | 247804
 #15SecondScare | 273908
 #BlackLove | 64624
 #PartiuViajar | 343438
 #Caso | 271776
-Sikta mot stjärnorna | 52006
-Løsladt | 306526
-Dua Nyawa | 342161
-Rudi Rabissimo | 307625
+Talent Unplugged | 282646
+Pumpa | 112361
+Anastasya op een Ander | 332739
+De goldies | 335278
+Mere end beliggenhed | 342484
+Von Amsterdam nach Odessa | 69077
+Dançando com o Perigo | 344961
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
 #atherapefti | 272006
 #Shelfie with Dan Hong | 70150
-Snow Leopards of Leafy London | 79231
 #HoodDocumentary | 252647
-365 | 283308
-L'homme en question | 345938
-6 | 339439
+A Peste | 219133
 #ParangNormal Activity | 87966
 #ThatThingFromBefore | 293123
 #ThisIsACoup | 325396
 #hetisingewikkeld | 122958
+Kim Milyoner Olmak Ister? | 39726
 #WarGames | 78811
 #CasaDoCais | 75803
+The Will Cain Show | 346092
 #MeToo, Now What? | 76771
 #LikeMe | 96246
 #Washed | 278896
