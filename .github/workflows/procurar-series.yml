@@ -12,7 +12,7 @@ on:
       lote:
         description: "Quantas series processar nesta run (0 = todas de uma vez)"
         required: true
-        default: "100"
+        default: "1000"
       paralelo:
         description: "Quantas series testar ao mesmo tempo (1 a 15)"
         required: true
@@ -82,7 +82,7 @@ jobs:
         id: preparar
         env:
           ARQUIVO:  ${{ github.event.inputs.arquivo || 'series.txt' }}
-          LOTE:     ${{ github.event.inputs.lote || '100' }}
+          LOTE:     ${{ github.event.inputs.lote || '1000' }}
           RETENTAR: ${{ github.event.inputs.retentar || 'false' }}
           REPROC:   ${{ github.event.inputs.reprocessar_truncadas || 'false' }}
           TETO_ANT: ${{ github.event.inputs.teto_antigo || '45' }}
@@ -671,7 +671,7 @@ jobs:
           GH_TOKEN: ${{ secrets.PAT_CHAIN }}
           REPO: ${{ github.repository }}
           ARQ_IN:  ${{ github.event.inputs.arquivo || 'series.txt' }}
-          LOTE_IN: ${{ github.event.inputs.lote || '100' }}
+          LOTE_IN: ${{ github.event.inputs.lote || '1000' }}
           PAR_IN:  ${{ github.event.inputs.paralelo || '6' }}
           MAXT_IN: ${{ github.event.inputs.max_temporadas || '25' }}
           MAXE_IN: ${{ github.event.inputs.max_episodios || '1000' }}
