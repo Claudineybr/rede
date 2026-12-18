@@ -384,12 +384,33 @@ jobs:
 
           git commit -m "chore: ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) [skip ci]"
 
-          for i in 1 2 3; do
-            if git push; then exit 0; fi
-            git pull --rebase origin main || true
+          # Outro workflow pode ter empurrado commits no meio do caminho.
+          # O conflito em processados.txt/bruto.tsv e so porque os dois
+          # lados acrescentaram linhas no fim: junta os dois sem repetir.
+          for i in 1 2 3 4 5; do
+            if git push origin "HEAD:main"; then exit 0; fi
+            echo "Envio recusado (tentativa $i). Juntando com o que ja esta no GitHub..."
+            cp processados.txt /tmp/p_local.txt
+            cp bruto.tsv /tmp/b_local.tsv
+            rm -f /tmp/r_local.txt /tmp/m_local.md
+            if [ -f resultado.txt ]; then cp resultado.txt /tmp/r_local.txt; fi
+            if [ -f resultado.md ]; then cp resultado.md /tmp/m_local.md; fi
+            if git fetch origin main; then
+              git reset --hard origin/main
+              awk '!seen[$0]++' /tmp/p_local.txt processados.txt > /tmp/p_merge.txt && mv /tmp/p_merge.txt processados.txt
+              awk '!seen[$0]++' /tmp/b_local.tsv bruto.tsv > /tmp/b_merge.txt && mv /tmp/b_merge.txt bruto.tsv
+              git add processados.txt bruto.tsv
+              if [ -f /tmp/r_local.txt ]; then cp /tmp/r_local.txt resultado.txt; git add resultado.txt; fi
+              if [ -f /tmp/m_local.md ]; then cp /tmp/m_local.md resultado.md; git add resultado.md; fi
+              if git diff --staged --quiet; then
+                echo "Nada novo: o lote ja esta no GitHub."
+                exit 0
+              fi
+              git commit -m "chore: ${{ steps.preparar.outputs.MODO }} lote $(date -u +%Y%m%dT%H%MZ) (juntado) [skip ci]"
+            fi
             sleep 5
           done
-          echo "::error::Falha ao dar push apos 3 tentativas."
+          echo "::error::Falha ao dar push apos 5 tentativas."
           exit 1
 
       # -----------------------------------------------------------------
