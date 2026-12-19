@@ -5476,7 +5476,7 @@ LISTA DAS SERIES PROCURADAS
 12323  Beyond Belief: Fact or Fiction  ->  NAO ACHEI
 597  Casos de Arquivo  ->  NAO ACHEI
 156967  Godnatt, jord  ->  NAO ACHEI
-2567  Hércules  ->  NAO ACHEI
+2567  Hércules  ->  65 episodios
 221468  Hollywood Squares  ->  NAO ACHEI
 106088  Mahdottoman tavallinen Jorma Laine  ->  NAO ACHEI
 10532  Kidsongs  ->  NAO ACHEI
@@ -5547,7 +5547,7 @@ LISTA DAS SERIES PROCURADAS
 109245  Sassaricando  ->  NAO ACHEI
 11365  Skirts  ->  NAO ACHEI
 1682  Teletubbies  ->  NAO ACHEI
-35404  Éramos Seis  ->  NAO ACHEI
+35404  Éramos Seis  ->  185 episodios
 88381  Armação Ilimitada  ->  NAO ACHEI
 12034  Cannonball  ->  NAO ACHEI
 196  Captain Star  ->  NAO ACHEI
@@ -5637,7 +5637,7 @@ LISTA DAS SERIES PROCURADAS
 25655  Moment of Fear  ->  NAO ACHEI
 98147  Nick Carter  ->  NAO ACHEI
 18055  Out of Control  ->  NAO ACHEI
-8392  O Marinheiro Popeye  ->  NAO ACHEI
+8392  O Marinheiro Popeye  ->  19 episodios
 3457  Son of Fred  ->  NAO ACHEI
 247566  Supergulp, i fumetti in TV  ->  NAO ACHEI
 13352  Time for Beany  ->  NAO ACHEI
@@ -5846,7 +5846,7 @@ LISTA DAS SERIES PROCURADAS
 24716  R.F.D.S.  ->  NAO ACHEI
 26018  Stringer: O Correspondente  ->  NAO ACHEI
 1745  This Is the Law  ->  NAO ACHEI
-14698  A Turma do Zé Colmeia  ->  NAO ACHEI
+14698  A Turma do Zé Colmeia  ->  15 episodios
 3810  Da Vinci, Detetive Forense  ->  NAO ACHEI
 24919  African Patrol  ->  NAO ACHEI
 8638  Carry on Laughing  ->  NAO ACHEI
