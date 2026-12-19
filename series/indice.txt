@@ -43273,7 +43273,7 @@ LISTA DAS SERIES PROCURADAS
 79774  1968: The Year That Changed America  ->  NAO ACHEI
 77514  American Dynasties: The Kennedys  ->  NAO ACHEI
 69532  Caribbean Pirate Treasure  ->  NAO ACHEI
-78183  Nightflyers  ->  NAO ACHEI
+78183  Nightflyers  ->  10 episodios
 77018  Ben  ->  NAO ACHEI
 57718  Storage Wars: Northern Treasures  ->  NAO ACHEI
 72987  Terreur 404  ->  NAO ACHEI
@@ -43290,11 +43290,11 @@ LISTA DAS SERIES PROCURADAS
 128529  Piyaa Albela  ->  NAO ACHEI
 250040  Era Uma Vez Uma História  ->  NAO ACHEI
 255359  Comedy Next Gen  ->  NAO ACHEI
-75419  Esquadrão de Cavaleiros  ->  NAO ACHEI
+75419  Esquadrão de Cavaleiros  ->  29 episodios
 119227  Rendezvous mit Bruce Low  ->  NAO ACHEI
 126205  Ad Kan!  ->  NAO ACHEI
 68096  ViVid Strike!  ->  NAO ACHEI
-96263  Rotas do Ódio  ->  NAO ACHEI
+96263  Rotas do Ódio  ->  18 episodios
 71768  Hear No Evil  ->  NAO ACHEI
 71801  Live PD: Police Patrol  ->  NAO ACHEI
 71093  The Manns  ->  NAO ACHEI
@@ -43353,7 +43353,7 @@ LISTA DAS SERIES PROCURADAS
 73881  Die Vierde Kabinet  ->  NAO ACHEI
 78034  Tracey Breaks the News  ->  NAO ACHEI
 124484  Primo appuntamento  ->  NAO ACHEI
-205788  Que a Justiça Seja Feita  ->  NAO ACHEI
+205788  Que a Justiça Seja Feita  ->  6 episodios
 227497  Murderers and Their Mothers  ->  NAO ACHEI
 75797  The Oath  ->  18 episodios
 302282  NPC  ->  NAO ACHEI
@@ -43544,7 +43544,7 @@ LISTA DAS SERIES PROCURADAS
 69076  Little Big Show  ->  NAO ACHEI
 97636  Cuddlies  ->  NAO ACHEI
 202342  Hungry Henry  ->  NAO ACHEI
-99799  Alex Rider  ->  NAO ACHEI
+99799  Alex Rider  ->  16 episodios
 7049  American Muscle Car  ->  NAO ACHEI
 251592  Seven Songs  ->  NAO ACHEI
 72468  OK K.O.! Vamos ser Heróis  ->  NAO ACHEI
@@ -43787,7 +43787,7 @@ LISTA DAS SERIES PROCURADAS
 76438  Everything Sucks!  ->  10 episodios
 31068  Star Academy: Bulgaria  ->  NAO ACHEI
 74879  Dennis & Gnasher: Os Aventureiros  ->  NAO ACHEI
-116600  Everyone Is Doing Great  ->  NAO ACHEI
+116600  Everyone Is Doing Great  ->  16 episodios
 79357  Carter  ->  20 episodios
 89233  Away  ->  10 episodios
 251284  The Twelve Apostles: The First 12 Men Chosen by Jesus  ->  NAO ACHEI
@@ -43919,7 +43919,7 @@ LISTA DAS SERIES PROCURADAS
 72417  Dhhai Kilo Prem  ->  NAO ACHEI
 80721  ATL Homicide  ->  NAO ACHEI
 82791  O Clube das Coisas Mágicas  ->  40 episodios
-135350  La Entrega  ->  NAO ACHEI
+135350  La Entrega  ->  10 episodios
 72575  The Hollywood Puppet Show  ->  NAO ACHEI
 33049  Tere Liye  ->  NAO ACHEI
 76491  Last Stop Garage  ->  NAO ACHEI
@@ -43982,7 +43982,7 @@ LISTA DAS SERIES PROCURADAS
 70932  Cuando vivas conmigo  ->  NAO ACHEI
 80308  The Good Cop  ->  NAO ACHEI
 73012  Siesta Key: A Vida em Miami  ->  NAO ACHEI
-89453  Heidi, Bem-Vinda à Casa  ->  NAO ACHEI
+89453  Heidi, Bem-Vinda à Casa  ->  60 episodios
 231374  Dræbt i tjenesten  ->  NAO ACHEI
 291692  Syng og gæt  ->  NAO ACHEI
 74158  Voice Junior  ->  NAO ACHEI
@@ -44026,7 +44026,7 @@ LISTA DAS SERIES PROCURADAS
 76467  Strange Angel  ->  NAO ACHEI
 35440  Complex  ->  NAO ACHEI
 117969  The Pointe  ->  NAO ACHEI
-78375  A Canção Perdida  ->  NAO ACHEI
+78375  A Canção Perdida  ->  12 episodios
 86163  Gentleman Jack  ->  16 episodios
 73143  Date Night Live  ->  NAO ACHEI
 73610  Mike Judge Presents: Tales from the Tour Bus  ->  NAO ACHEI
@@ -44041,7 +44041,7 @@ LISTA DAS SERIES PROCURADAS
 33214  Pandamen  ->  NAO ACHEI
 233285  The Way  ->  NAO ACHEI
 85792  Prière de ne pas envoyer de fleurs  ->  NAO ACHEI
-94954  Hazbin Hotel  ->  NAO ACHEI
+94954  Hazbin Hotel  ->  16 episodios
 28452  The Other Side of Paradise  ->  NAO ACHEI
 339991  Emmy & GooRoo  ->  NAO ACHEI
 240733  Under Pressure  ->  NAO ACHEI
@@ -44113,7 +44113,7 @@ LISTA DAS SERIES PROCURADAS
 73660  Mysticons  ->  NAO ACHEI
 73319  90 Dias Para Casar: Antes dos 90 Dias  ->  NAO ACHEI
 93593  Pet  ->  NAO ACHEI
-81290  O Método Kominsky  ->  NAO ACHEI
+81290  O Método Kominsky  ->  22 episodios
 98825  Invisible Tokyo  ->  NAO ACHEI
 71760  THE IDOLM@STER.KR  ->  NAO ACHEI
 126729  Head Above Water  ->  NAO ACHEI
