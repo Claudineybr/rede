@@ -28746,7 +28746,7 @@ LISTA DAS SERIES PROCURADAS
 38674  Stalked: Someone's Watching  ->  NAO ACHEI
 38462  The Secret War on Terror  ->  NAO ACHEI
 300482  Cartoon Network Beatbox  ->  NAO ACHEI
-273240  Off Campus  ->  NAO ACHEI
+273240  Off Campus  ->  8 episodios
 336436  Querida Júlia  ->  NAO ACHEI
 25014  Summer of ...  ->  NAO ACHEI
 259060  Aféry  ->  NAO ACHEI
@@ -28777,7 +28777,7 @@ LISTA DAS SERIES PROCURADAS
 67573  The Wild  ->  NAO ACHEI
 256516  Zwischen Zwiebel und Zweifel  ->  NAO ACHEI
 82750  Ilusão com Keith Barry  ->  NAO ACHEI
-71915  Belas Maldições  ->  NAO ACHEI
+71915  Belas Maldições  ->  13 episodios
 195428  The Muppets Kitchen with Cat Cora  ->  NAO ACHEI
 38741  Dokter Deen  ->  NAO ACHEI
 44835  Foodies  ->  NAO ACHEI
@@ -28962,7 +28962,7 @@ LISTA DAS SERIES PROCURADAS
 45593  Keeping Score  ->  NAO ACHEI
 19103  Paris Hilton's My New BFF: Dubai  ->  NAO ACHEI
 45901  Tensai TV kun  ->  NAO ACHEI
-115915  O Bebê  ->  NAO ACHEI
+115915  O Bebê  ->  8 episodios
 15419  Coal House  ->  NAO ACHEI
 330879  Say Yes to the Dress: Big Bliss  ->  NAO ACHEI
 55734  Say Yes to the Dress: Randy Knows Best  ->  NAO ACHEI
@@ -29011,12 +29011,12 @@ LISTA DAS SERIES PROCURADAS
 101640  On Story  ->  NAO ACHEI
 40157  Poppy Cat  ->  NAO ACHEI
 15619  Raajkumar Aaryyan  ->  NAO ACHEI
-219788  Unstable  ->  NAO ACHEI
+219788  Unstable  ->  16 episodios
 38626  Big Brian the Fortune Seller  ->  NAO ACHEI
 55020  Showman  ->  NAO ACHEI
 38577  The British at Work  ->  NAO ACHEI
 58553  The Hunks  ->  NAO ACHEI
-158305  Amor e Revolução  ->  NAO ACHEI
+158305  Amor e Revolução  ->  332 episodios
 39441  Big Morning Buzz Live  ->  NAO ACHEI
 37792  Martin Bashir  ->  NAO ACHEI
 39610  The Ricki Lake Show  ->  NAO ACHEI
@@ -29067,7 +29067,7 @@ LISTA DAS SERIES PROCURADAS
 33000  Ja imam talenat  ->  NAO ACHEI
 238968  Köpfe in Bayern  ->  NAO ACHEI
 6393  Landline  ->  NAO ACHEI
-284725  Inapropriados para o trabalho  ->  NAO ACHEI
+284725  Inapropriados para o trabalho  ->  9 episodios
 208304  Sinbad It's Just Family  ->  NAO ACHEI
 121337  TV Intim  ->  NAO ACHEI
 118182  The Maria Bamford Show  ->  NAO ACHEI
@@ -29083,7 +29083,7 @@ LISTA DAS SERIES PROCURADAS
 42162  The Right Hand  ->  NAO ACHEI
 125531  Vipo & Friends: Surviving Time Island  ->  NAO ACHEI
 197624  Bloodwork  ->  NAO ACHEI
-232811  Encounters  ->  NAO ACHEI
+232811  Encounters  ->  4 episodios
 38090  Making Scotland's Landscape  ->  NAO ACHEI
 86293  Un Año Sin Televisión  ->  NAO ACHEI
 327835  Edebits  ->  NAO ACHEI
@@ -29209,7 +29209,7 @@ LISTA DAS SERIES PROCURADAS
 40232  Fanboy Confessional  ->  NAO ACHEI
 232728  Hin und weg - der Auslands-Check  ->  NAO ACHEI
 69641  Impossible?  ->  NAO ACHEI
-40330  Rosa Fogo  ->  NAO ACHEI
+40330  Rosa Fogo  ->  220 episodios
 30338  Pra pra pra ...  ->  NAO ACHEI
 39349  Remodeled  ->  NAO ACHEI
 55584  Brides of Beverly Hills  ->  NAO ACHEI
@@ -29222,7 +29222,7 @@ LISTA DAS SERIES PROCURADAS
 301314  Business Class  ->  NAO ACHEI
 231878  Felthospitalet  ->  NAO ACHEI
 39307  Gandang gabi Vice  ->  NAO ACHEI
-39034  How to Rock  ->  NAO ACHEI
+39034  How to Rock  ->  25 episodios
 206019  My Favorite Place  ->  NAO ACHEI
 196187  The Channel Islands at War  ->  NAO ACHEI
 39360  The Finder  ->  13 episodios
@@ -29255,7 +29255,7 @@ LISTA DAS SERIES PROCURADAS
 210257  Perdidos na Tribo  ->  NAO ACHEI
 292767  Vampiras  ->  NAO ACHEI
 57632  Viral Video Film School  ->  NAO ACHEI
-60839  Broad City  ->  NAO ACHEI
+60839  Broad City  ->  50 episodios
 39882  Em Busca do Pé-Grande  ->  NAO ACHEI
 21967  Scotland Yard  ->  NAO ACHEI
 51560  Séf na grilu  ->  NAO ACHEI
@@ -29313,12 +29313,12 @@ LISTA DAS SERIES PROCURADAS
 126822  Theatre Macabre  ->  NAO ACHEI
 106306  Treffpunkte  ->  NAO ACHEI
 14484  Arrange Me a Marriage  ->  NAO ACHEI
-73467  Godless  ->  NAO ACHEI
+73467  Godless  ->  7 episodios
 39504  In with the Flynns  ->  NAO ACHEI
 39818  It's Worth What?  ->  NAO ACHEI
 31336  Katok mga misis  ->  NAO ACHEI
 32863  Laff en Roll  ->  NAO ACHEI
-42368  Lilyhammer  ->  NAO ACHEI
+42368  Lilyhammer  ->  24 episodios
 306150  Manéz Bolka Polívky  ->  NAO ACHEI
 40849  Canadian Pickers  ->  NAO ACHEI
 128587  Os Compadres  ->  NAO ACHEI
@@ -29337,7 +29337,7 @@ LISTA DAS SERIES PROCURADAS
 78516  El Bulli - Historia de un sueño  ->  NAO ACHEI
 54497  American Icon: The Hot Rod  ->  NAO ACHEI
 40490  Behind Mansion Walls  ->  NAO ACHEI
-44977  Lynch  ->  NAO ACHEI
+44977  Lynch  ->  22 episodios
 37338  Funk Flex Full Throttle  ->  NAO ACHEI
 40076  Kung Fu Dino Posse  ->  NAO ACHEI
 114546  Radio Karen  ->  NAO ACHEI
@@ -29440,7 +29440,7 @@ LISTA DAS SERIES PROCURADAS
 32553  Diyos at bayan  ->  NAO ACHEI
 3025  GMA Flash Report  ->  NAO ACHEI
 18780  Ganti  ->  NAO ACHEI
-112211  Platonic  ->  NAO ACHEI
+112211  Platonic  ->  20 episodios
 470  Ratsada  ->  NAO ACHEI
 39603  Sinner or Saint  ->  NAO ACHEI
 45774  The Barbara DeAngelis Show  ->  NAO ACHEI
