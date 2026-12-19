@@ -22521,7 +22521,7 @@ LISTA DAS SERIES PROCURADAS
 105291  Tele-Akademie  ->  NAO ACHEI
 213760  Tengo una pregunta para usted  ->  NAO ACHEI
 17553  When Weather Changed History  ->  NAO ACHEI
-31356  Big Time Rush  ->  NAO ACHEI
+31356  Big Time Rush  ->  69 episodios
 19169  The Troop  ->  NAO ACHEI
 7714  True Jackson  ->  57 episodios
 129  Soccer Aid  ->  NAO ACHEI
@@ -22594,7 +22594,7 @@ LISTA DAS SERIES PROCURADAS
 238967  Die Königskinder  ->  NAO ACHEI
 4770  The Amazing Race: A Corrida Milionária  ->  NAO ACHEI
 22738  Babben & co  ->  NAO ACHEI
-9907  Chowder  ->  NAO ACHEI
+9907  Chowder  ->  25 episodios
 138373  Tatsachen und Legenden  ->  NAO ACHEI
 158689  Vermisst  ->  NAO ACHEI
 6893  Princess Sarah  ->  NAO ACHEI
@@ -22659,7 +22659,7 @@ LISTA DAS SERIES PROCURADAS
 6788  Ricky Sprocket  ->  NAO ACHEI
 38172  Take a Look  ->  NAO ACHEI
 73581  Wormwood  ->  NAO ACHEI
-7072  As Tontas Não Vão ao Céu  ->  NAO ACHEI
+7072  As Tontas Não Vão ao Céu  ->  140 episodios
 22654  Black Poker Stars Invitational  ->  NAO ACHEI
 8459  A Vida de Erica  ->  NAO ACHEI
 125653  Para-Comedy  ->  NAO ACHEI
@@ -22922,7 +22922,7 @@ LISTA DAS SERIES PROCURADAS
 18537  Music Fair  ->  NAO ACHEI
 26902  Die Niels Ruf Show  ->  NAO ACHEI
 117750  Oregon Art Beat  ->  NAO ACHEI
-6673  As Trapalhadas de Flapjack  ->  NAO ACHEI
+6673  As Trapalhadas de Flapjack  ->  40 episodios
 23618  Your Mama Don't Dance  ->  NAO ACHEI
 32385  4 Computer Buffs  ->  NAO ACHEI
 103549  Antarktis - Überwintern im ewigen Eis  ->  NAO ACHEI
@@ -22972,7 +22972,7 @@ LISTA DAS SERIES PROCURADAS
 325260  For Amusement Only  ->  NAO ACHEI
 7758  Katy Grande  ->  NAO ACHEI
 55135  Vradya epitheorisis  ->  NAO ACHEI
-15079  Zack e Cody: Gêmeos à Bordo  ->  NAO ACHEI
+15079  Zack e Cody: Gêmeos à Bordo  ->  71 episodios
 41665  Healthy Body, Healthy Mind  ->  NAO ACHEI
 28604  Shop Like a Star  ->  NAO ACHEI
 285303  Maajussille morsian  ->  NAO ACHEI
@@ -23031,7 +23031,7 @@ LISTA DAS SERIES PROCURADAS
 7180  On the Bench!  ->  NAO ACHEI
 31442  Film Xtra  ->  NAO ACHEI
 224001  Meades Eats  ->  NAO ACHEI
-18053  Enfermeira Jackie  ->  NAO ACHEI
+18053  Enfermeira Jackie  ->  80 episodios
 37335  10th Muse  ->  NAO ACHEI
 7563  Click and Clack's As the Wrench Turns  ->  NAO ACHEI
 16033  Strawberry Shortcake  ->  NAO ACHEI
@@ -23041,7 +23041,7 @@ LISTA DAS SERIES PROCURADAS
 14808  The Real Housewives of New York City  ->  NAO ACHEI
 32780  Vidas robadas  ->  NAO ACHEI
 12820  Mulligan Stew  ->  NAO ACHEI
-6040  Ben 10: Força Alienígena  ->  NAO ACHEI
+6040  Ben 10: Força Alienígena  ->  46 episodios
 137566  Jonathan Meades - Magnetic North  ->  NAO ACHEI
 30013  Sin with Bruce Morton  ->  NAO ACHEI
 199454  1-2-3 Moskau!  ->  NAO ACHEI
@@ -23220,7 +23220,7 @@ LISTA DAS SERIES PROCURADAS
 100241  Paskareissu  ->  NAO ACHEI
 14643  Pinoy Idol  ->  NAO ACHEI
 2851  America's Game: The Super Bowl Champions  ->  NAO ACHEI
-15804  Batman: Os Bravos e Destemidos  ->  NAO ACHEI
+15804  Batman: Os Bravos e Destemidos  ->  65 episodios
 3509  News to Me  ->  NAO ACHEI
 55411  The Adventures of an Arlequin  ->  NAO ACHEI
 30643  Work That Room  ->  NAO ACHEI
