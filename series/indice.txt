@@ -27660,7 +27660,7 @@ LISTA DAS SERIES PROCURADAS
 10784  The Grid  ->  NAO ACHEI
 72837  Secret Story - Casa dos Segredos  ->  NAO ACHEI
 40706  Nantatte 18 sai!  ->  NAO ACHEI
-62017  O Homem do Castelo Alto  ->  NAO ACHEI
+62017  O Homem do Castelo Alto  ->  40 episodios
 325503  The Small Giant  ->  NAO ACHEI
 237543  Kanzleramt Pforte D  ->  NAO ACHEI
 33847  The Talk  ->  NAO ACHEI
@@ -27758,7 +27758,7 @@ LISTA DAS SERIES PROCURADAS
 37038  Poh's Kitchen  ->  NAO ACHEI
 57948  Re-Vamped  ->  NAO ACHEI
 39895  Resonance  ->  NAO ACHEI
-90802  Sandman  ->  NAO ACHEI
+90802  Sandman  ->  23 episodios
 41172  Tatort Internet - Schützt endlich unsere Kinder  ->  NAO ACHEI
 37779  The Almighty Johnsons  ->  NAO ACHEI
 34508  The Benson Interruption  ->  NAO ACHEI
@@ -27794,7 +27794,7 @@ LISTA DAS SERIES PROCURADAS
 34271  Juanita Banana  ->  NAO ACHEI
 239802  Land & lecker  ->  NAO ACHEI
 46066  Suzuran  ->  NAO ACHEI
-37632  Switched at Birth  ->  NAO ACHEI
+37632  Switched at Birth  ->  29 episodios
 94508  Gay's Anatomy  ->  NAO ACHEI
 34484  Hollywood Treasure  ->  NAO ACHEI
 2947  Vice  ->  65 episodios
@@ -27829,7 +27829,7 @@ LISTA DAS SERIES PROCURADAS
 242067  Magic Cody und die magische Acht  ->  NAO ACHEI
 33841  A Hora do Arrepio  ->  66 episodios
 36981  Wait Till Your Teacher Gets Home!  ->  NAO ACHEI
-32716  Os Guerreiros Wasabi  ->  NAO ACHEI
+32716  Os Guerreiros Wasabi  ->  85 episodios
 34371  Winners & Losers  ->  NAO ACHEI
 327557  Dilemme  ->  NAO ACHEI
 33484  Aarti Party  ->  NAO ACHEI
@@ -28127,7 +28127,7 @@ LISTA DAS SERIES PROCURADAS
 139525  Nigel Slater's Simple Suppers  ->  NAO ACHEI
 36388  Relocation: Phil Down Under  ->  NAO ACHEI
 36908  The Stephen K. Amos Show  ->  NAO ACHEI
-215232  Contra las cuerdas  ->  NAO ACHEI
+215232  Contra las cuerdas  ->  10 episodios
 40633  Cosi fan tutte  ->  NAO ACHEI
 336265  El Proyector  ->  NAO ACHEI
 38623  Kidnap & Rescue  ->  NAO ACHEI
@@ -28299,7 +28299,7 @@ LISTA DAS SERIES PROCURADAS
 44604  Outback Kids  ->  NAO ACHEI
 248182  Plek van die Vleisvreters  ->  NAO ACHEI
 892  Randall e Hopkirk  ->  NAO ACHEI
-208397  School Spirits  ->  NAO ACHEI
+208397  School Spirits  ->  23 episodios
 34996  Jovens e Mães 2  ->  NAO ACHEI
 119211  Vaidehi  ->  NAO ACHEI
 62092  3 op Reis  ->  NAO ACHEI
@@ -28347,7 +28347,7 @@ LISTA DAS SERIES PROCURADAS
 60896  Out with Dad  ->  NAO ACHEI
 69575  SEX: An Unnatural History  ->  NAO ACHEI
 40113  We the People with Gloria Allred  ->  NAO ACHEI
-39259  Pan Am  ->  NAO ACHEI
+39259  Pan Am  ->  14 episodios
 39177  The Morning After  ->  NAO ACHEI
 1420  New Girl  ->  146 episodios
 40410  De Saia Justa  ->  NAO ACHEI
@@ -28401,7 +28401,7 @@ LISTA DAS SERIES PROCURADAS
 61658  The Field of Blood  ->  NAO ACHEI
 64432  The Magicians  ->  127 episodios
 49649  Tight  ->  NAO ACHEI
-93544  Top Boy  ->  NAO ACHEI
+93544  Top Boy  ->  24 episodios
 73084  Turisti per caso  ->  NAO ACHEI
 35279  Austin & Ally  ->  67 episodios
 39351  Grimm: Contos de Terror  ->  123 episodios
@@ -28462,7 +28462,7 @@ LISTA DAS SERIES PROCURADAS
 155947  Pick a Puppy  ->  NAO ACHEI
 51715  Türkan  ->  NAO ACHEI
 38968  Wild Animal Baby Explorers  ->  NAO ACHEI
-43901  Longmire: O Xerife  ->  NAO ACHEI
+43901  Longmire: O Xerife  ->  59 episodios
 37608  Confronto Directo  ->  NAO ACHEI
 43710  Customer Diss-Service  ->  NAO ACHEI
 8537  Dejemonos de vainas  ->  NAO ACHEI
@@ -28582,7 +28582,7 @@ LISTA DAS SERIES PROCURADAS
 119284  The One  ->  8 episodios
 342139  NWA Mountain State Wrestling  ->  NAO ACHEI
 300512  Pixelface  ->  NAO ACHEI
-125474  Naomi  ->  NAO ACHEI
+125474  Naomi  ->  13 episodios
 38159  Kismat  ->  NAO ACHEI
 40086  La La's Full Court Life  ->  NAO ACHEI
 35269  La Teacher de Inglés  ->  NAO ACHEI
