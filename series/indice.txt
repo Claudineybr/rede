@@ -44262,7 +44262,7 @@ LISTA DAS SERIES PROCURADAS
 15117  Life on Earth  ->  NAO ACHEI
 72040  GW:s mord  ->  NAO ACHEI
 289230  Operação Mesquita  ->  NAO ACHEI
-169582  Wreck  ->  NAO ACHEI
+169582  Wreck  ->  6 episodios
 72681  À Primeira Vista  ->  NAO ACHEI
 75817  The Great Canadian Baking Show  ->  NAO ACHEI
 94064  Lego Masters  ->  NAO ACHEI
@@ -44329,7 +44329,7 @@ LISTA DAS SERIES PROCURADAS
 339597  Bio.ar  ->  NAO ACHEI
 76034  Love & Hip Hop: Miami  ->  NAO ACHEI
 98329  Invitation au voyage  ->  NAO ACHEI
-280822  1983  ->  NAO ACHEI
+280822  1983  ->  14 episodios
 86733  Traitors  ->  NAO ACHEI
 77344  Kiss of Death  ->  NAO ACHEI
 80458  Dare  ->  NAO ACHEI
@@ -44340,7 +44340,7 @@ LISTA DAS SERIES PROCURADAS
 213171  Ako zajac prekabatil leniveho horara  ->  NAO ACHEI
 73850  Rex  ->  NAO ACHEI
 74104  Superstições  ->  12 episodios
-202099  A Verdade da Mentira: Uma Nova Missão  ->  NAO ACHEI
+202099  A Verdade da Mentira: Uma Nova Missão  ->  13 episodios
 225143  Space Explorers  ->  NAO ACHEI
 96093  La science des soucis  ->  NAO ACHEI
 220206  Super Ma'am  ->  NAO ACHEI
@@ -44384,7 +44384,7 @@ LISTA DAS SERIES PROCURADAS
 85085  W rytmie serca  ->  NAO ACHEI
 74443  The Rundown with Robin Thede  ->  NAO ACHEI
 298277  Jaiden Animations  ->  NAO ACHEI
-81559  Apocalipse V  ->  NAO ACHEI
+81559  Apocalipse V  ->  10 episodios
 81820  Miasto skarbów  ->  NAO ACHEI
 83181  Eli Roth's History of Horror  ->  NAO ACHEI
 80230  Black Monday  ->  10 episodios
@@ -44392,7 +44392,7 @@ LISTA DAS SERIES PROCURADAS
 278723  Le son des Français d'Amérique  ->  NAO ACHEI
 139630  Um dia de Chef  ->  NAO ACHEI
 103534  Em Nome dos Pais  ->  NAO ACHEI
-98272  Bagdá Central  ->  NAO ACHEI
+98272  Bagdá Central  ->  6 episodios
 229028  Galera  ->  NAO ACHEI
 81683  Hang Ups  ->  NAO ACHEI
 204224  70 e Tal  ->  NAO ACHEI
@@ -44464,7 +44464,7 @@ LISTA DAS SERIES PROCURADAS
 74586  Home Alone  ->  NAO ACHEI
 83516  Unser Land in den 70ern  ->  NAO ACHEI
 120829  Micro Films  ->  NAO ACHEI
-231003  Lazarus  ->  NAO ACHEI
+231003  Lazarus  ->  13 episodios
 87501  21 Sarfarosh - Saragarhi 1897  ->  NAO ACHEI
 91741  Killing for Love  ->  NAO ACHEI
 118763  Paul Hollywood City Bakes  ->  NAO ACHEI
@@ -44651,7 +44651,7 @@ LISTA DAS SERIES PROCURADAS
 233142  Nipskanalen  ->  NAO ACHEI
 74239  The Russell Howard Hour  ->  NAO ACHEI
 295451  Oh My Goig  ->  NAO ACHEI
-79085  O Clube das Divorciadas  ->  NAO ACHEI
+79085  O Clube das Divorciadas  ->  29 episodios
 85765  Hoe Zal Ik Het Zeggen?  ->  NAO ACHEI
 331788  Vece sa Ivanom Ivanovicem  ->  NAO ACHEI
 22037  Then Came Six  ->  NAO ACHEI
@@ -44671,7 +44671,7 @@ LISTA DAS SERIES PROCURADAS
 104712  Men in Kilts: A Roadtrip with Sam and Graham  ->  NAO ACHEI
 80291  Massive Monster Mayhem: A Liga Monstruosa  ->  NAO ACHEI
 325183  Italiani  ->  NAO ACHEI
-85385  L.A.'s Finest: Unidas Contra o Crime  ->  NAO ACHEI
+85385  L.A.'s Finest: Unidas Contra o Crime  ->  26 episodios
 78558  Anime e sangue  ->  NAO ACHEI
 272754  Brewster the Rooster  ->  NAO ACHEI
 74471  The Trixie & Katya Show  ->  NAO ACHEI
@@ -44723,7 +44723,7 @@ LISTA DAS SERIES PROCURADAS
 104861  What's Up France?  ->  NAO ACHEI
 31103  Nickelodeon All-Star Challenge  ->  NAO ACHEI
 328839  Money Drop  ->  NAO ACHEI
-119032  Belaventura  ->  NAO ACHEI
+119032  Belaventura  ->  134 episodios
 134974  Le Royaume  ->  NAO ACHEI
 85527  Dhimaner Dinkaal  ->  NAO ACHEI
 127332  Sunflower  ->  NAO ACHEI
@@ -44822,7 +44822,7 @@ LISTA DAS SERIES PROCURADAS
 327873  Idol Kids Puerto Rico  ->  NAO ACHEI
 302202  Vanoss Superhero School  ->  NAO ACHEI
 84773  O Senhor dos Anéis: Os Anéis de Poder  ->  22 episodios
-77341  Inimigo Íntimo  ->  NAO ACHEI
+77341  Inimigo Íntimo  ->  113 episodios
 75234  Rishta Likhenge Hum Naya  ->  NAO ACHEI
 113826  Signs of the Times  ->  NAO ACHEI
 70970  Inside the Tube: Going Underground  ->  NAO ACHEI
@@ -44883,13 +44883,13 @@ LISTA DAS SERIES PROCURADAS
 136605  Greenland  ->  NAO ACHEI
 82209  Black Earth Rising  ->  8 episodios
 76331  Succession  ->  34 episodios
-84584  Dollface  ->  NAO ACHEI
+84584  Dollface  ->  20 episodios
 23903  This Week Next Week  ->  NAO ACHEI
 90796  Best Shot  ->  NAO ACHEI
 80309  Tudo Sobre os Washingtons  ->  NAO ACHEI
 89630  The L Word: Geração Q  ->  NAO ACHEI
 85021  Gangs of London  ->  17 episodios
-89092  Barbie Dreamhouse Adventures  ->  NAO ACHEI
+89092  Barbie Dreamhouse Adventures  ->  24 episodios
 107570  Les amuse-gueules  ->  NAO ACHEI
 62930  The Gavin McInnes Show  ->  NAO ACHEI
 232091  Ghost BFF  ->  NAO ACHEI
@@ -44956,7 +44956,7 @@ LISTA DAS SERIES PROCURADAS
 77608  Falling for Angels  ->  NAO ACHEI
 262487  Null  ->  NAO ACHEI
 81747  Tell Me a Story  ->  20 episodios
-98494  Caçadores de Bugs  ->  NAO ACHEI
+98494  Caçadores de Bugs  ->  19 episodios
 329408  Begin Again  ->  NAO ACHEI
 78827  The Honeymoon Stand-up Special  ->  NAO ACHEI
 75414  Cuttlas Microfilms  ->  NAO ACHEI
@@ -44971,7 +44971,7 @@ LISTA DAS SERIES PROCURADAS
 138214  Love and Drugs on the Street: Girls Sleeping Rough  ->  NAO ACHEI
 85957  Philharmonia  ->  NAO ACHEI
 74322  Otto har fått nok  ->  NAO ACHEI
-197097  Ninis  ->  NAO ACHEI
+197097  Ninis  ->  10 episodios
 76343  Homo Digitalis  ->  NAO ACHEI
 88291  Pig: The Dam Keeper Poems  ->  NAO ACHEI
 79471  Wrong Man  ->  NAO ACHEI
@@ -44980,7 +44980,7 @@ LISTA DAS SERIES PROCURADAS
 88118  Blood & Treasure  ->  26 episodios
 55273  Nak & Æd  ->  NAO ACHEI
 54372  Remal  ->  NAO ACHEI
-79061  O Mundo de Greg  ->  NAO ACHEI
+79061  O Mundo de Greg  ->  150 episodios
 69895  My Year 12 Life  ->  NAO ACHEI
 86012  Mighty Trains  ->  NAO ACHEI
 73911  Mooom  ->  NAO ACHEI
@@ -45076,7 +45076,7 @@ LISTA DAS SERIES PROCURADAS
 325474  Meri Durga  ->  NAO ACHEI
 67210  Like Me!  ->  NAO ACHEI
 74566  Australian Crime Stories  ->  NAO ACHEI
-76153  Rotten  ->  NAO ACHEI
+76153  Rotten  ->  12 episodios
 96252  Vu par hasard  ->  NAO ACHEI
 96251  À tout hasard  ->  NAO ACHEI
 87081  Os Dois Cachorros  ->  NAO ACHEI
@@ -45100,7 +45100,7 @@ LISTA DAS SERIES PROCURADAS
 44173  British Masters  ->  NAO ACHEI
 132914  Pirates, Inc.  ->  NAO ACHEI
 326961  Wer lacht, gewinnt  ->  NAO ACHEI
-87917  For All Mankind  ->  NAO ACHEI
+87917  For All Mankind  ->  50 episodios
 96650  As Aventuras de Paddington  ->  NAO ACHEI
 82427  Warriors of Liberty City  ->  NAO ACHEI
 42414  Gods in the Sky  ->  NAO ACHEI
