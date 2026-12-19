@@ -21550,7 +21550,7 @@ LISTA DAS SERIES PROCURADAS
 19630  Issues and Answers  ->  NAO ACHEI
 29106  Man Land  ->  NAO ACHEI
 5984  Miit  ->  NAO ACHEI
-3500  RBD: La Familia  ->  NAO ACHEI
+3500  RBD: La Familia  ->  13 episodios
 257963  The Race  ->  NAO ACHEI
 21342  A Walk Through the 20th Century with Bill Moyers  ->  NAO ACHEI
 52652  Les années bonheur  ->  NAO ACHEI
@@ -21631,7 +21631,7 @@ LISTA DAS SERIES PROCURADAS
 27790  Planet Carnivore  ->  NAO ACHEI
 15898  It's All Geek to Me  ->  NAO ACHEI
 247384  Duvar  ->  NAO ACHEI
-96677  Lupin  ->  NAO ACHEI
+96677  Lupin  ->  25 episodios
 9703  Tommy & Oscar  ->  NAO ACHEI
 157364  Check, Please! Bay Area  ->  NAO ACHEI
 32131  Webnation  ->  NAO ACHEI
@@ -21900,7 +21900,7 @@ LISTA DAS SERIES PROCURADAS
 36037  Wild Girls Vegas  ->  NAO ACHEI
 48178  Okazja  ->  NAO ACHEI
 2622  O Universo  ->  NAO ACHEI
-64122  As Crônicas de Shannara  ->  NAO ACHEI
+64122  As Crônicas de Shannara  ->  19 episodios
 240963  Liebling, wir bringen die Kinder um!  ->  NAO ACHEI
 14600  Savage Planet  ->  NAO ACHEI
 41304  Zuhause im Glück - Unser Einzug in ein neues Leben  ->  NAO ACHEI
@@ -22071,7 +22071,7 @@ LISTA DAS SERIES PROCURADAS
 26346  Miss Popularity  ->  NAO ACHEI
 3095  Con lo que cuenta este país  ->  NAO ACHEI
 5073  Voicemail  ->  NAO ACHEI
-17287  Party Down  ->  NAO ACHEI
+17287  Party Down  ->  26 episodios
 50366  Hayal ve Gerçek  ->  NAO ACHEI
 302570  Korkusuzlar  ->  NAO ACHEI
 38022  What Perez Sez  ->  NAO ACHEI
@@ -22255,7 +22255,7 @@ LISTA DAS SERIES PROCURADAS
 28084  Battle of the Hollywood Hotties  ->  NAO ACHEI
 72772  The Pursuit of Excellence  ->  NAO ACHEI
 14817  Dance War: Bruno vs. Carrie Ann  ->  NAO ACHEI
-253941  The Paper  ->  NAO ACHEI
+253941  The Paper  ->  3 episodios
 14179  I Want to Look Like a High School Cheerleader Again  ->  NAO ACHEI
 5550  Pangarap na bituin  ->  NAO ACHEI
 6694  That's My Doc  ->  NAO ACHEI
@@ -22394,7 +22394,7 @@ LISTA DAS SERIES PROCURADAS
 41488  Il mammo  ->  NAO ACHEI
 6261  3-2-1 Penguins!  ->  NAO ACHEI
 14466  Celebrity Rehab with Dr. Drew  ->  NAO ACHEI
-7486  Aaron Stone  ->  NAO ACHEI
+7486  Aaron Stone  ->  18 episodios
 72831  Detective Maravilhas  ->  NAO ACHEI
 157723  Néctar en el cielo  ->  NAO ACHEI
 246983  Opernführer  ->  NAO ACHEI
@@ -22403,7 +22403,7 @@ LISTA DAS SERIES PROCURADAS
 9738  The Gamekillers  ->  NAO ACHEI
 96404  Big Bang  ->  NAO ACHEI
 272312  Schwarzer Peter  ->  NAO ACHEI
-136998  Express  ->  NAO ACHEI
+136998  Express  ->  16 episodios
 216603  Helmi  ->  NAO ACHEI
 90600  Willy Reichert in...  ->  NAO ACHEI
 9945  New York Hot Tracks  ->  NAO ACHEI
