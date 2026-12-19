@@ -61880,7 +61880,7 @@ LISTA DAS SERIES PROCURADAS
 218273  The Sodz Show  ->  NAO ACHEI
 222327  The Nomad  ->  NAO ACHEI
 326101  Lanterna Mágica  ->  NAO ACHEI
-214091  A Ovelha Carateca  ->  NAO ACHEI
+214091  A Ovelha Carateca  ->  13 episodios
 218677  Luv Is: Caught in His Arms  ->  NAO ACHEI
 214816  Masterchef Estonia  ->  NAO ACHEI
 297847  Sis Swap  ->  NAO ACHEI
@@ -61919,7 +61919,7 @@ LISTA DAS SERIES PROCURADAS
 231471  Campingplassen  ->  NAO ACHEI
 241939  Green Tourism  ->  NAO ACHEI
 220821  Nuvvu Evaru  ->  NAO ACHEI
-218530  Escândalos e Assassinatos na Família Murdaugh  ->  NAO ACHEI
+218530  Escândalos e Assassinatos na Família Murdaugh  ->  3 episodios
 118436  Indsatslederne  ->  NAO ACHEI
 3822  The People's Quiz  ->  NAO ACHEI
 218678  Dirty Old Cars  ->  NAO ACHEI
@@ -61936,7 +61936,7 @@ LISTA DAS SERIES PROCURADAS
 117529  Saltibum  ->  NAO ACHEI
 329576  Judy & David's Boombox  ->  NAO ACHEI
 218575  Irresistible  ->  NAO ACHEI
-227114  Butterfly  ->  NAO ACHEI
+227114  Butterfly  ->  6 episodios
 219147  Engga Hostel  ->  NAO ACHEI
 281822  Gnist  ->  NAO ACHEI
 331612  Bernd & Friends  ->  NAO ACHEI
@@ -62050,7 +62050,7 @@ LISTA DAS SERIES PROCURADAS
 210592  Huge Homes with Hugh Dennis  ->  NAO ACHEI
 241071  Jerrod Carmichael Reality Show  ->  NAO ACHEI
 327187  The Monument Mythos  ->  NAO ACHEI
-219760  A Lista Terminal: Lobo Negro  ->  NAO ACHEI
+219760  A Lista Terminal: Lobo Negro  ->  7 episodios
 226285  Elsbeth  ->  NAO ACHEI
 234572  Doggy Bank  ->  NAO ACHEI
 274022  Zusammenhalten  ->  NAO ACHEI
@@ -62059,7 +62059,7 @@ LISTA DAS SERIES PROCURADAS
 272600  Broodje aap  ->  NAO ACHEI
 273736  Great Irish Interiors  ->  NAO ACHEI
 222025  The Luckiest Guy in the World  ->  NAO ACHEI
-222236  A Família Stallone  ->  NAO ACHEI
+222236  A Família Stallone  ->  18 episodios
 225772  Killers: Caught on Camera  ->  NAO ACHEI
 333414  Mythical Kitchen  ->  NAO ACHEI
 315466  The Morning Show with Sanam Baloch  ->  NAO ACHEI
@@ -62128,7 +62128,7 @@ LISTA DAS SERIES PROCURADAS
 211123  Selling in the City  ->  NAO ACHEI
 239935  Éden Hotel  ->  NAO ACHEI
 214627  Inside the Heist  ->  NAO ACHEI
-239826  Ballard: Crimes Sem Resposta  ->  NAO ACHEI
+239826  Ballard: Crimes Sem Resposta  ->  10 episodios
 12474  Consolevania  ->  NAO ACHEI
 247147  Zakopane tajne  ->  NAO ACHEI
 225983  Grown & Gospel  ->  NAO ACHEI
@@ -62159,7 +62159,7 @@ LISTA DAS SERIES PROCURADAS
 241274  Small Town, Big Story  ->  NAO ACHEI
 225740  Man  ->  NAO ACHEI
 220182  Triangulando  ->  NAO ACHEI
-220115  Sobreviventes  ->  NAO ACHEI
+220115  Sobreviventes  ->  16 episodios
 220040  Bij van Duin op de achterbank  ->  NAO ACHEI
 222313  Intimate  ->  NAO ACHEI
 211799  Teen Mom Italia  ->  NAO ACHEI
@@ -62241,7 +62241,7 @@ LISTA DAS SERIES PROCURADAS
 215556  Viva Rai2!  ->  NAO ACHEI
 107137  America's Book of Secrets: Special Edition  ->  NAO ACHEI
 220333  Klamstvo  ->  NAO ACHEI
-242073  Kübra  ->  NAO ACHEI
+242073  Kübra  ->  16 episodios
 221489  Saving Lives in Leeds  ->  NAO ACHEI
 158403  Diese Ochsenknechts  ->  NAO ACHEI
 230224  Banded the Musician Competition  ->  NAO ACHEI
@@ -62268,7 +62268,7 @@ LISTA DAS SERIES PROCURADAS
 295102  Bekaboo  ->  NAO ACHEI
 281337  Suomitube  ->  NAO ACHEI
 44625  Oka Tokat  ->  NAO ACHEI
-220998  Quarterback  ->  NAO ACHEI
+220998  Quarterback  ->  8 episodios
 211488  Storefront Stories  ->  NAO ACHEI
 222598  LOL: Se Rir, Já Era Argentina  ->  NAO ACHEI
 220416  Bolighaj finder hjem  ->  NAO ACHEI
@@ -62305,7 +62305,7 @@ LISTA DAS SERIES PROCURADAS
 211050  Stasera c'è Cattelan su RaiDue  ->  NAO ACHEI
 320220  In Zaminiha  ->  NAO ACHEI
 222390  The Lesson Is Murder  ->  NAO ACHEI
-220597  Poder M  ->  NAO ACHEI
+220597  Poder M  ->  4 episodios
 221234  Saxo Bank bag facaden  ->  NAO ACHEI
 205141  Aboli  ->  NAO ACHEI
 116300  Bayern, Bier und Politik  ->  NAO ACHEI
@@ -62318,7 +62318,7 @@ LISTA DAS SERIES PROCURADAS
 290365  Amelia's Cooking Show  ->  NAO ACHEI
 223240  Celebrity Rebrand  ->  NAO ACHEI
 214165  Ghost Host  ->  NAO ACHEI
-221573  A Nova Vida de Ana  ->  NAO ACHEI
+221573  A Nova Vida de Ana  ->  50 episodios
 261478  Khloe  ->  NAO ACHEI
 295907  Scary Tales of New York  ->  NAO ACHEI
 219554  Cold Case Forensics  ->  NAO ACHEI
@@ -62350,7 +62350,7 @@ LISTA DAS SERIES PROCURADAS
 218412  The Trials That Shocked Scotland  ->  NAO ACHEI
 214932  FBOY Island NZ  ->  NAO ACHEI
 218635  FBOY Island Sverige  ->  NAO ACHEI
-221522  Emergência: Nova York  ->  NAO ACHEI
+221522  Emergência: Nova York  ->  8 episodios
 236327  Twin Love  ->  NAO ACHEI
 221189  Chuva Negra  ->  NAO ACHEI
 220897  Only You: An Animated Shorts Collection  ->  NAO ACHEI
@@ -62401,7 +62401,7 @@ LISTA DAS SERIES PROCURADAS
 232604  Kings of BBQ  ->  NAO ACHEI
 158140  Mãos pra cima, Chef!  ->  NAO ACHEI
 225917  Manos arriba, chef! Chile  ->  NAO ACHEI
-234721  Mestres do Universo: A Revolução  ->  NAO ACHEI
+234721  Mestres do Universo: A Revolução  ->  5 episodios
 227520  Kevin Costner's the West  ->  NAO ACHEI
 221955  Sem Bloqueio  ->  NAO ACHEI
 227274  FDR  ->  NAO ACHEI
@@ -62474,7 +62474,7 @@ LISTA DAS SERIES PROCURADAS
 213077  Projeto Delta  ->  NAO ACHEI
 310348  Harf Too Harf  ->  NAO ACHEI
 306233  Michel Roux's Provence Masterclass  ->  NAO ACHEI
-224981  Kitti Katz  ->  NAO ACHEI
+224981  Kitti Katz  ->  10 episodios
 224873  Murder in the Red Light  ->  NAO ACHEI
 261877  Back from the Brink  ->  NAO ACHEI
 231905  Wrongly Accused  ->  NAO ACHEI
@@ -62568,7 +62568,7 @@ LISTA DAS SERIES PROCURADAS
 197409  Worlds Collide: The Manchester Bombing  ->  NAO ACHEI
 222727  Sen, Ben, O  ->  NAO ACHEI
 223663  Coleções que Valem Ouro  ->  NAO ACHEI
-222839  Como Ficar Rico  ->  NAO ACHEI
+222839  Como Ficar Rico  ->  8 episodios
 230423  Fuochi d'artificio  ->  NAO ACHEI
 224667  Scared of the Dark  ->  NAO ACHEI
 237424  Evidence of the Unexplained  ->  NAO ACHEI
@@ -62657,7 +62657,7 @@ LISTA DAS SERIES PROCURADAS
 274462  Murder: Fight for the Truth  ->  NAO ACHEI
 67409  Størst  ->  NAO ACHEI
 229180  LOL: Last One Laughing South Africa  ->  NAO ACHEI
-223386  Homem em Chamas  ->  NAO ACHEI
+223386  Homem em Chamas  ->  7 episodios
 223503  Os Traidores  ->  NAO ACHEI
 218940  Dança no Gelo  ->  NAO ACHEI
 218942  Circo do Faustão  ->  NAO ACHEI
@@ -62675,7 +62675,7 @@ LISTA DAS SERIES PROCURADAS
 36704  Cloud Staircase  ->  NAO ACHEI
 118175  Unfck the World  ->  NAO ACHEI
 205143  Muramba  ->  NAO ACHEI
-249023  Ao Norte do Norte  ->  NAO ACHEI
+249023  Ao Norte do Norte  ->  8 episodios
 214472  Amour sans limite  ->  NAO ACHEI
 95847  Kus dreva ze stromu  ->  NAO ACHEI
 207723  Královny butiku  ->  NAO ACHEI
@@ -62706,7 +62706,7 @@ LISTA DAS SERIES PROCURADAS
 133193  71° Nord - Team  ->  NAO ACHEI
 224519  Bryllupsfeber  ->  NAO ACHEI
 217103  Guti  ->  NAO ACHEI
-237247  Oxen  ->  NAO ACHEI
+237247  Oxen  ->  12 episodios
 156164  De tranen van Tito  ->  NAO ACHEI
 223790  Strangers on a Plane  ->  NAO ACHEI
 14135  Famous Film Festival  ->  NAO ACHEI
@@ -62783,7 +62783,7 @@ LISTA DAS SERIES PROCURADAS
 237919  Erotic Stories  ->  NAO ACHEI
 226236  Dancing Queens  ->  NAO ACHEI
 210820  Power Trip: Those Who Seek Power and Those Who Chase Them  ->  NAO ACHEI
-224263  Stranger Things: Histórias de 85  ->  NAO ACHEI
+224263  Stranger Things: Histórias de 85  ->  18 episodios
 226774  I Survived Bear Grylls  ->  NAO ACHEI
 261587  Kovan viikon ilta  ->  NAO ACHEI
 224242  Beist  ->  NAO ACHEI
