@@ -1,0 +1,47 @@
+SERIE: The Mick
+NUMERO DA SERIE: 66551
+===================================================================
+Episodios encontrados: 37
+
+SERVIDOR: shd13
+  Temporada 1 (17 episodios): 1-17
+    http://shd13.oneplayer.site/SHD13/66551/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x6.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x7.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x8.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x9.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x10.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x11.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x12.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x13.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x14.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x15.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x16.mp4
+    http://shd13.oneplayer.site/SHD13/66551/1x17.mp4
+  Temporada 2 (20 episodios): 1-20
+    http://shd13.oneplayer.site/SHD13/66551/2x1.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x2.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x3.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x4.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x5.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x6.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x7.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x8.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x9.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x10.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x11.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x12.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x13.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x14.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x15.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x16.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x17.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x18.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x19.mp4
+    http://shd13.oneplayer.site/SHD13/66551/2x20.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
