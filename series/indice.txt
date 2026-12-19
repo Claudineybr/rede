@@ -16563,7 +16563,7 @@ LISTA DAS SERIES PROCURADAS
 136452  Jul med Clevin  ->  NAO ACHEI
 61817  Jul på Månetoppen  ->  NAO ACHEI
 13687  Kabouter Plop  ->  NAO ACHEI
-1453  Krypto, o Supercão  ->  NAO ACHEI
+1453  Krypto, o Supercão  ->  39 episodios
 14938  Modern Homemakers  ->  NAO ACHEI
 28171  Redakce  ->  NAO ACHEI
 3299  Satellite City  ->  NAO ACHEI
@@ -16644,7 +16644,7 @@ LISTA DAS SERIES PROCURADAS
 4355  Seis Dezesseis  ->  NAO ACHEI
 5089  969  ->  NAO ACHEI
 112844  Arrayán  ->  NAO ACHEI
-1878  Os Backyardigans  ->  NAO ACHEI
+1878  Os Backyardigans  ->  80 episodios
 25263  Blueprint for Homebuilding  ->  NAO ACHEI
 2727  Border Security: Australia's Front Line  ->  NAO ACHEI
 87565  Détect inc.  ->  NAO ACHEI
@@ -16716,7 +16716,7 @@ LISTA DAS SERIES PROCURADAS
 221701  Inkognito  ->  NAO ACHEI
 11466  Kaamelott  ->  NAO ACHEI
 49012  Köpek  ->  NAO ACHEI
-49933  Ruhun Duymaz  ->  NAO ACHEI
+49933  Ruhun Duymaz  ->  21 episodios
 62574  Die Schöngrubers  ->  NAO ACHEI
 30949  Teleexpress  ->  NAO ACHEI
 96209  Vertshuset den gyldne hale  ->  NAO ACHEI
@@ -16942,7 +16942,7 @@ LISTA DAS SERIES PROCURADAS
 31998  Immortal Love  ->  NAO ACHEI
 33261  Os Presidentes  ->  NAO ACHEI
 36178  Het bloed kruipt  ->  NAO ACHEI
-125282  A Faxineira  ->  NAO ACHEI
+125282  A Faxineira  ->  43 episodios
 28411  Ed's Nite In  ->  NAO ACHEI
 247528  El gato  ->  NAO ACHEI
 11126  I Married a Princess  ->  NAO ACHEI
@@ -16962,7 +16962,7 @@ LISTA DAS SERIES PROCURADAS
 20094  Hometown High-Q  ->  NAO ACHEI
 117169  Jagerpiloterne  ->  NAO ACHEI
 23832  Make Room for Baby  ->  NAO ACHEI
-130845  Novela  ->  NAO ACHEI
+130845  Novela  ->  8 episodios
 15326  Oki Doki Doc  ->  NAO ACHEI
 98007  La otra cara del espejo  ->  NAO ACHEI
 3853  Palibhasa lalake  ->  NAO ACHEI
@@ -16974,7 +16974,7 @@ LISTA DAS SERIES PROCURADAS
 41273  Zack! Comedy nach Maß  ->  NAO ACHEI
 20476  Strange Days on Planet Earth  ->  NAO ACHEI
 338306  Amor de mis amores  ->  NAO ACHEI
-3470  Mestres do Terror  ->  NAO ACHEI
+3470  Mestres do Terror  ->  13 episodios
 50447  Anne Babamla Evlensene  ->  NAO ACHEI
 52874  Berivan  ->  NAO ACHEI
 49234  Besik Kertmesi  ->  NAO ACHEI
@@ -17118,7 +17118,7 @@ LISTA DAS SERIES PROCURADAS
 2283  Supernova  ->  NAO ACHEI
 7794  Bitange i princeze  ->  NAO ACHEI
 40062  Broken House Chronicles  ->  NAO ACHEI
-127641  Águas Profundas  ->  NAO ACHEI
+127641  Águas Profundas  ->  16 episodios
 307547  Fear an Phoist  ->  NAO ACHEI
 109959  Floribella  ->  NAO ACHEI
 12628  It's Me Gerald  ->  NAO ACHEI
@@ -17162,7 +17162,7 @@ LISTA DAS SERIES PROCURADAS
 106932  Enigma  ->  NAO ACHEI
 11037  Histórias de Bombeiros  ->  NAO ACHEI
 104368  Historias de Juan Español  ->  NAO ACHEI
-1769  Johnny Test  ->  NAO ACHEI
+1769  Johnny Test  ->  234 episodios
 104169  Plaza de España  ->  NAO ACHEI
 57160  The Roaches  ->  NAO ACHEI
 6221  S1ngles  ->  NAO ACHEI
