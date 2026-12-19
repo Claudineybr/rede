@@ -6234,7 +6234,7 @@ LISTA DAS SERIES PROCURADAS
 10278  Live from Lincoln Center  ->  NAO ACHEI
 307119  Mackenzie  ->  NAO ACHEI
 30208  The Mackinnons  ->  NAO ACHEI
-1323  Mega Man  ->  NAO ACHEI
+1323  Mega Man  ->  27 episodios
 75216  Mortadelo e Salaminho  ->  NAO ACHEI
 26301  Murder Bag  ->  NAO ACHEI
 19463  Mystery and Imagination  ->  NAO ACHEI
@@ -6628,7 +6628,7 @@ LISTA DAS SERIES PROCURADAS
 100476  Le manège de Port-Barcarès  ->  NAO ACHEI
 46650  Marisol  ->  181 episodios
 10536  The Mike Douglas Show  ->  NAO ACHEI
-237  Mortal Kombat: A Conquista  ->  NAO ACHEI
+237  Mortal Kombat: A Conquista  ->  11 episodios
 41752  Der Nachtkurier meldet...  ->  NAO ACHEI
 128671  O Sobrinho da América  ->  NAO ACHEI
 1741  The Nightmare Man  ->  NAO ACHEI
@@ -6744,7 +6744,7 @@ LISTA DAS SERIES PROCURADAS
 9050  Skinnamarink TV  ->  NAO ACHEI
 3064  As Investigações do Major Zeman  ->  NAO ACHEI
 40172  Avocats & associés  ->  NAO ACHEI
-4477  Becker  ->  NAO ACHEI
+4477  Becker  ->  129 episodios
 85768  Blague à part  ->  NAO ACHEI
 66407  Don Quijote de la Mancha  ->  NAO ACHEI
 92  The Famous Jett Jackson  ->  NAO ACHEI
@@ -6770,7 +6770,7 @@ LISTA DAS SERIES PROCURADAS
 45862  Sports Theater with Shaquille O'Neal  ->  NAO ACHEI
 17484  Two Faces West  ->  NAO ACHEI
 29855  Worlds Beyond  ->  NAO ACHEI
-607  As Meninas Superpoderosas  ->  NAO ACHEI
+607  As Meninas Superpoderosas  ->  79 episodios
 29846  Ads Infinitum  ->  NAO ACHEI
 50821  Barátok közt  ->  NAO ACHEI
 13624  First Love  ->  NAO ACHEI
@@ -6876,7 +6876,7 @@ LISTA DAS SERIES PROCURADAS
 38630  De weg  ->  NAO ACHEI
 69581  A Bruxinha Atrapalhada  ->  51 episodios
 23270  Chicken Soup for the Soul  ->  NAO ACHEI
-1570  As Aventuras de Tintim  ->  NAO ACHEI
+1570  As Aventuras de Tintim  ->  39 episodios
 10129  The Alan Thicke Show  ->  NAO ACHEI
 11951  Os Dragões da Mesa Quadrada  ->  NAO ACHEI
 6460  O Mundo Encantado de Richard Scarry  ->  NAO ACHEI
@@ -7119,7 +7119,7 @@ LISTA DAS SERIES PROCURADAS
 233148  Pas på mor  ->  NAO ACHEI
 35214  Roland Rat: The Series  ->  NAO ACHEI
 95662  Spyder's Web  ->  NAO ACHEI
-67683  Travelers  ->  NAO ACHEI
+67683  Travelers  ->  34 episodios
 17259  O Quarto Escuro  ->  NAO ACHEI
 40159  Nilus the Sandman  ->  NAO ACHEI
 22706  A Word with Alf  ->  NAO ACHEI
