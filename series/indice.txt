@@ -72004,7 +72004,7 @@ LISTA DAS SERIES PROCURADAS
 277829  Jaksa paremmin  ->  NAO ACHEI
 233525  Pecie celé Slovensko  ->  NAO ACHEI
 322809  Bürgeranwalt  ->  NAO ACHEI
-303044  Campus Drivers  ->  NAO ACHEI
+303044  Campus Drivers  ->  6 episodios
 319260  Twenty-Something  ->  NAO ACHEI
 39145  The Runaway  ->  NAO ACHEI
 139649  Scorched Earth  ->  NAO ACHEI
@@ -72021,7 +72021,7 @@ LISTA DAS SERIES PROCURADAS
 314257  Bar Fight with Michael Knowles  ->  NAO ACHEI
 316503  Coach Phil et son chalet  ->  NAO ACHEI
 300752  Hvem kan slå Bakenga?  ->  NAO ACHEI
-314271  Bass ex Machina  ->  NAO ACHEI
+314271  Bass ex Machina  ->  6 episodios
 98269  Bright now  ->  NAO ACHEI
 316422  Selfie Family  ->  NAO ACHEI
 316716  Flower & Flour  ->  NAO ACHEI
@@ -72301,7 +72301,7 @@ LISTA DAS SERIES PROCURADAS
 327255  Hem till Skidsverige  ->  NAO ACHEI
 322536  Largados e Pelados: Campeões do Mundo  ->  NAO ACHEI
 330063  How to Catch a Dirtbag  ->  NAO ACHEI
-321456  In the Eye of the Storm: Chasers  ->  NAO ACHEI
+321456  In the Eye of the Storm: Chasers  ->  1 episodios
 316851  Jeff Dunham's the Cars That Drove Us  ->  NAO ACHEI
 317456  The Matter of Facts  ->  NAO ACHEI
 298588  Europe's Highlands  ->  NAO ACHEI
@@ -72471,7 +72471,7 @@ LISTA DAS SERIES PROCURADAS
 33688  Canadian Film Makers  ->  NAO ACHEI
 312758  The Pete Davidson Show  ->  NAO ACHEI
 322428  Moria  ->  NAO ACHEI
-340280  Gordon  ->  NAO ACHEI
+340280  Gordon  ->  7 episodios
 307988  Våra vilda grannar  ->  NAO ACHEI
 275972  En vildare värld  ->  NAO ACHEI
 326648  Juhi Mui  ->  NAO ACHEI
@@ -72539,7 +72539,7 @@ LISTA DAS SERIES PROCURADAS
 204225  Astro Boy Reboot  ->  NAO ACHEI
 303878  RAID: Derrière la légende  ->  NAO ACHEI
 319072  Mahnoor  ->  NAO ACHEI
-319800  NCIS: New York  ->  NAO ACHEI
+319800  NCIS: New York  ->  3 episodios
 90747  Bol Meri Machli  ->  NAO ACHEI
 48966  Automaniak  ->  NAO ACHEI
 309425  Tan Hien  ->  NAO ACHEI
@@ -72551,7 +72551,7 @@ LISTA DAS SERIES PROCURADAS
 209400  Les Cinquante  ->  NAO ACHEI
 313627  Partis skier  ->  NAO ACHEI
 30252  Bygglov  ->  NAO ACHEI
-334077  Destino Maior  ->  NAO ACHEI
+334077  Destino Maior  ->  45 episodios
 318326  Shift the Thrift  ->  NAO ACHEI
 314730  Stimmt es, dass...?  ->  NAO ACHEI
 317471  Petters kommandosentral  ->  NAO ACHEI
@@ -72715,7 +72715,7 @@ LISTA DAS SERIES PROCURADAS
 325266  The Baddie Rap Show  ->  NAO ACHEI
 61931  Banana  ->  NAO ACHEI
 324690  Fear Factor Célébrités  ->  NAO ACHEI
-260249  O Julgamento  ->  NAO ACHEI
+260249  O Julgamento  ->  8 episodios
 48998  Race Against Time  ->  NAO ACHEI
 306873  The Death of Sherlock Holmes  ->  NAO ACHEI
 324117  Taskforce Firewall  ->  NAO ACHEI
@@ -72734,7 +72734,7 @@ LISTA DAS SERIES PROCURADAS
 286407  O lidech a koních  ->  NAO ACHEI
 320987  Peelers: The PSNI for Real  ->  NAO ACHEI
 321392  Chopped Castaways  ->  NAO ACHEI
-322430  O Polígamo  ->  NAO ACHEI
+322430  O Polígamo  ->  22 episodios
 37844  Fight Klub  ->  NAO ACHEI
 9447  The Sons of Hercules  ->  NAO ACHEI
 328944  Hack Mack  ->  NAO ACHEI
@@ -72763,7 +72763,7 @@ LISTA DAS SERIES PROCURADAS
 311918  Zuffa Boxing  ->  NAO ACHEI
 318858  Convenient Work  ->  NAO ACHEI
 320901  Baddies Gone Wild DR  ->  NAO ACHEI
-330371  Alix Earle pelo Mundo  ->  NAO ACHEI
+330371  Alix Earle pelo Mundo  ->  8 episodios
 323240  Memu Copulam  ->  NAO ACHEI
 41990  Fab 5  ->  NAO ACHEI
 322520  Rylee on Sunday  ->  NAO ACHEI

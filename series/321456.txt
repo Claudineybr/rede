@@ -1,0 +1,10 @@
+SERIE: In the Eye of the Storm: Chasers
+NUMERO DA SERIE: 321456
+===================================================================
+Episodios encontrados: 1
+
+SERVIDOR: shd13
+  Temporada 1 (1 episodios): 1
+    http://shd13.oneplayer.site/SHD13/321456/1x1.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
