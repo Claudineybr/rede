@@ -1,0 +1,17 @@
+SERIE: Clássico americano
+NUMERO DA SERIE: 283228
+===================================================================
+Episodios encontrados: 8
+
+SERVIDOR: shd13
+  Temporada 1 (8 episodios): 1-2, 4-8, 13
+    http://shd13.oneplayer.site/SHD13/283228/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x6.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x7.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x8.mp4
+    http://shd13.oneplayer.site/SHD13/283228/1x13.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
