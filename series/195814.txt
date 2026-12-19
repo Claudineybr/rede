@@ -1,0 +1,14 @@
+SERIE: Compro Likes
+NUMERO DA SERIE: 195814
+===================================================================
+Episodios encontrados: 5
+
+SERVIDOR: shd9
+  Temporada 1 (5 episodios): 1-5
+    http://shd9.oneplayer.site/y456y654uj54tyg34gfwer45r3hj465yh354rtgfwe4rfgtwku51/SHD9/195814/1x1.mp4
+    http://shd9.oneplayer.site/y456y654uj54tyg34gfwer45r3hj465yh354rtgfwe4rfgtwku51/SHD9/195814/1x2.mp4
+    http://shd9.oneplayer.site/y456y654uj54tyg34gfwer45r3hj465yh354rtgfwe4rfgtwku51/SHD9/195814/1x3.mp4
+    http://shd9.oneplayer.site/y456y654uj54tyg34gfwer45r3hj465yh354rtgfwe4rfgtwku51/SHD9/195814/1x4.mp4
+    http://shd9.oneplayer.site/y456y654uj54tyg34gfwer45r3hj465yh354rtgfwe4rfgtwku51/SHD9/195814/1x5.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
