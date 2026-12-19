@@ -25567,7 +25567,7 @@ LISTA DAS SERIES PROCURADAS
 35938  Geheime Reichssache  ->  NAO ACHEI
 333525  Tak for i aften - On tour  ->  NAO ACHEI
 35847  The Robert Verdi Show Starring Robert Verdi  ->  NAO ACHEI
-32547  Anjo da Guarda  ->  NAO ACHEI
+32547  Anjo da Guarda  ->  31 episodios
 21766  Hero Corp  ->  NAO ACHEI
 39010  Stars of Tomorrow  ->  NAO ACHEI
 19152  The Project  ->  NAO ACHEI
@@ -25645,8 +25645,8 @@ LISTA DAS SERIES PROCURADAS
 223619  The Breakfast Club  ->  NAO ACHEI
 41696  The Zaz Report  ->  NAO ACHEI
 78191  You  ->  50 episodios
-285807  Nemesis  ->  NAO ACHEI
-18689  Camaleões  ->  NAO ACHEI
+285807  Nemesis  ->  8 episodios
+18689  Camaleões  ->  133 episodios
 29075  Finders Fixers  ->  NAO ACHEI
 35133  Food Investigators  ->  NAO ACHEI
 21593  Gabriela giros del destino  ->  NAO ACHEI
@@ -25665,7 +25665,7 @@ LISTA DAS SERIES PROCURADAS
 21704  Freak  ->  NAO ACHEI
 5016  Gross!  ->  NAO ACHEI
 23543  Dave Salmoni - Entre Leões  ->  NAO ACHEI
-1436  Justificado  ->  NAO ACHEI
+1436  Justificado  ->  78 episodios
 272024  Lepo je biti sosed  ->  NAO ACHEI
 21776  Lopez Tonight  ->  NAO ACHEI
 107218  Mercenaries  ->  NAO ACHEI
@@ -25806,7 +25806,7 @@ LISTA DAS SERIES PROCURADAS
 63103  La sagrada família  ->  NAO ACHEI
 98417  Los zand  ->  NAO ACHEI
 31329  SuperFetch  ->  NAO ACHEI
-158051  The Lake  ->  NAO ACHEI
+158051  The Lake  ->  16 episodios
 34594  Enlightened  ->  NAO ACHEI
 120698  La caja  ->  NAO ACHEI
 40170  The Broadroom  ->  NAO ACHEI
@@ -25885,7 +25885,7 @@ LISTA DAS SERIES PROCURADAS
 5896  Floyd on Africa  ->  NAO ACHEI
 30891  Happy Hollidays  ->  NAO ACHEI
 234126  Kjell  ->  NAO ACHEI
-21500  Hot Wheels: Battle Force 5  ->  NAO ACHEI
+21500  Hot Wheels: Battle Force 5  ->  52 episodios
 30962  Tinik sa dibdib  ->  NAO ACHEI
 17415  BrainSurge  ->  NAO ACHEI
 342227  East of the Moon  ->  NAO ACHEI
@@ -25907,9 +25907,9 @@ LISTA DAS SERIES PROCURADAS
 33818  Disaster Date  ->  NAO ACHEI
 79234  Fibrilando  ->  NAO ACHEI
 51537  Life on Top  ->  NAO ACHEI
-293808  Marked  ->  NAO ACHEI
+293808  Marked  ->  6 episodios
 31144  Ruth Watson's Hotel Rescue  ->  NAO ACHEI
-258989  The Greatest  ->  NAO ACHEI
+258989  The Greatest  ->  8 episodios
 223436  X-Machines  ->  NAO ACHEI
 38486  Maison close  ->  NAO ACHEI
 329006  Saídos da Casca  ->  NAO ACHEI
@@ -26088,7 +26088,7 @@ LISTA DAS SERIES PROCURADAS
 45080  Designer People  ->  NAO ACHEI
 31415  It Only Hurts When I Laugh  ->  NAO ACHEI
 36428  Happily Ever Faster  ->  NAO ACHEI
-39898  Kung Fu Panda: Lendas do Dragão Guerreiro  ->  NAO ACHEI
+39898  Kung Fu Panda: Lendas do Dragão Guerreiro  ->  80 episodios
 223124  The Last Days of World War II  ->  NAO ACHEI
 51139  Kristian  ->  NAO ACHEI
 253126  Steffens entdeckt...  ->  NAO ACHEI
@@ -26194,7 +26194,7 @@ LISTA DAS SERIES PROCURADAS
 28622  Young, Dumb and Living Off Mum  ->  NAO ACHEI
 31906  The Crews  ->  NAO ACHEI
 196860  Guldregn  ->  NAO ACHEI
-32856  Bela, a Feia  ->  NAO ACHEI
+32856  Bela, a Feia  ->  217 episodios
 32726  Bob's Burgers  ->  274 episodios
 33054  O Verdadeiro Universo L  ->  NAO ACHEI
 236177  Hochzeitsfieber!  ->  NAO ACHEI
@@ -26276,7 +26276,7 @@ LISTA DAS SERIES PROCURADAS
 33204  Retired at 35  ->  NAO ACHEI
 29498  Forensics: You Decide  ->  NAO ACHEI
 27109  Prison Wives  ->  NAO ACHEI
-31628  Par de Reis  ->  NAO ACHEI
+31628  Par de Reis  ->  69 episodios
 44078  Wild Recon  ->  NAO ACHEI
 275929  Yeni Bastan  ->  NAO ACHEI
 36555  Half Pint Brawlers  ->  NAO ACHEI
@@ -26432,7 +26432,7 @@ LISTA DAS SERIES PROCURADAS
 32708  Prova do Crime  ->  42 episodios
 32829  Happy Endings  ->  57 episodios
 32806  Off the Map  ->  NAO ACHEI
-113224  Catalendas  ->  NAO ACHEI
+113224  Catalendas  ->  87 episodios
 338428  Més dinamita  ->  NAO ACHEI
 101823  Rá-Tim-Bum  ->  NAO ACHEI
 19133  20Q  ->  NAO ACHEI
@@ -26480,7 +26480,7 @@ LISTA DAS SERIES PROCURADAS
 32820  Outlaw  ->  NAO ACHEI
 32253  Trenches  ->  NAO ACHEI
 32766  Warren the Ape  ->  NAO ACHEI
-32858  Neighbors from Hell  ->  NAO ACHEI
+32858  Neighbors from Hell  ->  10 episodios
 18639  Mitwa - Phool Kamal Ke  ->  NAO ACHEI
 50661  Ömre Bedel  ->  NAO ACHEI
 102862  Morir en Martes  ->  NAO ACHEI
@@ -26528,7 +26528,7 @@ LISTA DAS SERIES PROCURADAS
 38310  Breaking Down the Bars  ->  NAO ACHEI
 49530  Dexter: Early Cuts  ->  NAO ACHEI
 45352  Make: Television  ->  NAO ACHEI
-66556  Wrecked  ->  NAO ACHEI
+66556  Wrecked  ->  30 episodios
 233540  All Mod Cons  ->  NAO ACHEI
 32504  Hellcats - Líderes de Torcida  ->  NAO ACHEI
 38685  Searching for...  ->  NAO ACHEI
@@ -26567,7 +26567,7 @@ LISTA DAS SERIES PROCURADAS
 33031  Famous Crime Scene  ->  NAO ACHEI
 41654  Weltberühmt in Österreich - 50 Jahre Austropop  ->  NAO ACHEI
 62824  Clem  ->  NAO ACHEI
-17572  Kick Buttowski: Um Projeto de Dublê  ->  NAO ACHEI
+17572  Kick Buttowski: Um Projeto de Dublê  ->  31 episodios
 16218  Akkara Kazhchakal  ->  NAO ACHEI
 37369  Machines!  ->  NAO ACHEI
 270796  Vid vintergatans slut  ->  NAO ACHEI
