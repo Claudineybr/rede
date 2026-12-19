@@ -37926,7 +37926,7 @@ LISTA DAS SERIES PROCURADAS
 138921  Kolo srece  ->  NAO ACHEI
 7209  Hrvatski top model  ->  NAO ACHEI
 78963  Horvatovi  ->  NAO ACHEI
-231380  69  ->  NAO ACHEI
+231380  69  ->  6 episodios
 333280  Istraga  ->  NAO ACHEI
 13719  Latinica  ->  NAO ACHEI
 319227  Nocna mora Zeljka Malnara  ->  NAO ACHEI
@@ -38060,7 +38060,7 @@ LISTA DAS SERIES PROCURADAS
 93031  Mini Ninjas  ->  NAO ACHEI
 248878  Fetch the Vet  ->  NAO ACHEI
 133778  Sweet Revenge  ->  NAO ACHEI
-64043  Casual  ->  NAO ACHEI
+64043  Casual  ->  23 episodios
 112405  Million Dollar American Princesses  ->  NAO ACHEI
 326442  Binge  ->  NAO ACHEI
 67725  Famous in Love  ->  20 episodios
@@ -38098,7 +38098,7 @@ LISTA DAS SERIES PROCURADAS
 293407  Suave Says  ->  NAO ACHEI
 62304  Luke! Die Woche und ich  ->  NAO ACHEI
 65505  Five Day Flip  ->  NAO ACHEI
-136192  Vizinhos  ->  NAO ACHEI
+136192  Vizinhos  ->  13 episodios
 78814  Latina rica e famosa  ->  NAO ACHEI
 64402  Outlaw Country  ->  NAO ACHEI
 62533  500 Questions  ->  NAO ACHEI
@@ -38172,7 +38172,7 @@ LISTA DAS SERIES PROCURADAS
 139413  Floyd on Oz  ->  NAO ACHEI
 246019  Give Up Yer Aul Sins  ->  NAO ACHEI
 21899  The Peter Couchman Show  ->  NAO ACHEI
-68569  Anne+  ->  NAO ACHEI
+68569  Anne+  ->  85 episodios
 244423  Mercs  ->  NAO ACHEI
 35451  The Grand Chef  ->  NAO ACHEI
 6320  Newsbeat  ->  NAO ACHEI
@@ -38321,7 +38321,7 @@ LISTA DAS SERIES PROCURADAS
 317148  Das Apartment  ->  NAO ACHEI
 314126  Buzz & Poppy  ->  NAO ACHEI
 63353  Difficult People  ->  NAO ACHEI
-63054  Perdidos em Oz  ->  NAO ACHEI
+63054  Perdidos em Oz  ->  26 episodios
 63593  Documentary Now!  ->  NAO ACHEI
 62903  3:AM  ->  NAO ACHEI
 43174  True Talent  ->  NAO ACHEI
@@ -38351,7 +38351,7 @@ LISTA DAS SERIES PROCURADAS
 131728  RTL Direkt  ->  NAO ACHEI
 302051  10  ->  NAO ACHEI
 67384  Goliath  ->  32 episodios
-64396  Patriot  ->  NAO ACHEI
+64396  Patriot  ->  17 episodios
 66869  Good Girls Revolt  ->  NAO ACHEI
 131682  Is Your Dog a Genius?  ->  NAO ACHEI
 63031  Milat  ->  NAO ACHEI
@@ -38403,7 +38403,7 @@ LISTA DAS SERIES PROCURADAS
 334327  Mohabbat Subh Ka Sitara Hai  ->  NAO ACHEI
 93920  Sadqay Tumhare  ->  NAO ACHEI
 23205  Sounds Like Us  ->  NAO ACHEI
-64264  Game Shakers  ->  NAO ACHEI
+64264  Game Shakers  ->  61 episodios
 247140  Samo ti pricaj  ->  NAO ACHEI
 310354  Oxygen  ->  NAO ACHEI
 207335  The Inspectors  ->  NAO ACHEI
@@ -38607,7 +38607,7 @@ LISTA DAS SERIES PROCURADAS
 277431  Bist Du deppert!  ->  NAO ACHEI
 286784  Supernowak - Der Held der Konsumenten  ->  NAO ACHEI
 341601  Kitchen Lab  ->  NAO ACHEI
-78173  Dragões: Corrida até o Limite  ->  NAO ACHEI
+78173  Dragões: Corrida até o Limite  ->  78 episodios
 342351  Coded  ->  NAO ACHEI
 115006  L'invité  ->  NAO ACHEI
 230343  Sticky  ->  NAO ACHEI
@@ -38644,7 +38644,7 @@ LISTA DAS SERIES PROCURADAS
 64182  Million Dollar Listing San Francisco  ->  NAO ACHEI
 270463  Midnight Sun  ->  NAO ACHEI
 3244  The Woodsmen  ->  NAO ACHEI
-63401  Ursos Sem Curso  ->  NAO ACHEI
+63401  Ursos Sem Curso  ->  138 episodios
 29824  Look at It This Way  ->  NAO ACHEI
 63421  Boss Nails  ->  NAO ACHEI
 63769  Road Rivals  ->  NAO ACHEI
@@ -38766,7 +38766,7 @@ LISTA DAS SERIES PROCURADAS
 112455  Padjaklubi  ->  NAO ACHEI
 35604  Sirdys paklydeles  ->  NAO ACHEI
 243367  How to Be Gay  ->  NAO ACHEI
-115521  Alba  ->  NAO ACHEI
+115521  Alba  ->  13 episodios
 118176  Pred fajront  ->  NAO ACHEI
 133174  All the Queen's Men  ->  NAO ACHEI
 302419  Zindagi Khatti Meethi  ->  NAO ACHEI
@@ -38883,7 +38883,7 @@ LISTA DAS SERIES PROCURADAS
 29088  Per seconde wijzer  ->  NAO ACHEI
 63332  Life on Marbs  ->  NAO ACHEI
 96758  Chocolate Covered  ->  NAO ACHEI
-66620  I'm Dying Up Here  ->  NAO ACHEI
+66620  I'm Dying Up Here  ->  16 episodios
 100169  World Class Championship Wrestling  ->  NAO ACHEI
 213949  Inspiration  ->  NAO ACHEI
 67779  Callboys  ->  NAO ACHEI
@@ -38913,7 +38913,7 @@ LISTA DAS SERIES PROCURADAS
 71359  Home Town  ->  NAO ACHEI
 79310  Trair e Coçar é Só Começar  ->  NAO ACHEI
 99372  I Escaped My Killer  ->  NAO ACHEI
-65016  Descendentes: Mundo de Vilões  ->  NAO ACHEI
+65016  Descendentes: Mundo de Vilões  ->  14 episodios
 227104  La case de l'oncle Doc  ->  NAO ACHEI
 301848  Mighty Bug 5  ->  NAO ACHEI
 331965  Well Read  ->  NAO ACHEI
