@@ -79215,7 +79215,7 @@ LISTA DAS SERIES PROCURADAS
 344563  Final Run  ->  NAO ACHEI
 52897  Sunday Night  ->  NAO ACHEI
 6701  Wipeout  ->  NAO ACHEI
-288672  Orgulho e Preconceito  ->  NAO ACHEI
+288672  Orgulho e Preconceito  ->  6 episodios
 24153  Marion  ->  NAO ACHEI
 8084  New Faces  ->  NAO ACHEI
 10474  Spin-Off  ->  NAO ACHEI
@@ -79322,7 +79322,7 @@ LISTA DAS SERIES PROCURADAS
 90935  Express Yourself  ->  NAO ACHEI
 47021  Wedding Day  ->  NAO ACHEI
 13083  Occupation double  ->  NAO ACHEI
-4686  Ben 10  ->  NAO ACHEI
+4686  Ben 10  ->  52 episodios
 17915  Mil e Uma Noites  ->  162 episodios
 127314  Welcome Home  ->  NAO ACHEI
 344661  Mein Leben  ->  NAO ACHEI
@@ -79371,7 +79371,7 @@ LISTA DAS SERIES PROCURADAS
 343562  Geef niet Op! - Nederland  ->  NAO ACHEI
 344725  Audience Music  ->  NAO ACHEI
 344672  Dariba Diaries  ->  NAO ACHEI
-82798  1983  ->  NAO ACHEI
+82798  1983  ->  16 episodios
 19080  The Frank Sinatra Show  ->  NAO ACHEI
 256366  Diagnosis: Unknown  ->  NAO ACHEI
 303604  O Vigilante  ->  NAO ACHEI
@@ -79448,7 +79448,7 @@ LISTA DAS SERIES PROCURADAS
 633  I-Witness  ->  NAO ACHEI
 91505  The Family  ->  NAO ACHEI
 44960  The Group  ->  NAO ACHEI
-246  Avatar: A Lenda de Aang  ->  NAO ACHEI
+246  Avatar: A Lenda de Aang  ->  56 episodios
 131993  Superstar  ->  NAO ACHEI
 38625  Irmãos e Detetives  ->  NAO ACHEI
 86417  Black Coffee  ->  NAO ACHEI
@@ -79493,7 +79493,7 @@ LISTA DAS SERIES PROCURADAS
 344864  Cinema Diversidade  ->  NAO ACHEI
 344878  Storm of Suspicion  ->  NAO ACHEI
 344874  10 Minute Power Hour  ->  NAO ACHEI
-213338  Os Corsários  ->  NAO ACHEI
+213338  Os Corsários  ->  16 episodios
 30661  For the People  ->  NAO ACHEI
 20066  High & Dry  ->  NAO ACHEI
 18305  Ultraman: The Ultimate Hero  ->  NAO ACHEI
@@ -79639,7 +79639,7 @@ LISTA DAS SERIES PROCURADAS
 345251  The Escape of R.D.7  ->  NAO ACHEI
 70838  Khan!  ->  NAO ACHEI
 116736  The Crew  ->  NAO ACHEI
-14180  The Passion  ->  NAO ACHEI
+14180  The Passion  ->  6 episodios
 42518  Great Expectations  ->  NAO ACHEI
 285952  Sin límites  ->  NAO ACHEI
 345273  Loriot  ->  NAO ACHEI
@@ -79770,7 +79770,7 @@ LISTA DAS SERIES PROCURADAS
 345470  Navigating the World  ->  NAO ACHEI
 345450  We Begin at the End  ->  NAO ACHEI
 345480  Bunch of Friends  ->  NAO ACHEI
-61174  Bee e o Gatiorrinho  ->  NAO ACHEI
+61174  Bee e o Gatiorrinho  ->  16 episodios
 345492  The Theresa Bruno Show  ->  NAO ACHEI
 344269  Billie Walker  ->  NAO ACHEI
 344413  Vanity Fair: Notorious  ->  NAO ACHEI
@@ -79878,7 +79878,7 @@ LISTA DAS SERIES PROCURADAS
 308473  Zeg eens Euh!  ->  NAO ACHEI
 338953  Stripped  ->  NAO ACHEI
 17174  Ghosts  ->  NAO ACHEI
-80341  Sugar Rush  ->  NAO ACHEI
+80341  Sugar Rush  ->  20 episodios
 341064  Ordinary People  ->  NAO ACHEI
 216956  Feride  ->  NAO ACHEI
 29309  Built for the Kill  ->  NAO ACHEI
@@ -80001,7 +80001,7 @@ LISTA DAS SERIES PROCURADAS
 8077  Dear Friend  ->  NAO ACHEI
 93011  11  ->  NAO ACHEI
 345898  How to Cook Well at Christmas with Rory O'Connell  ->  NAO ACHEI
-218994  Delete  ->  NAO ACHEI
+218994  Delete  ->  8 episodios
 345857  Secrets de Villages  ->  NAO ACHEI
 292825  Islands: Nature's Wild Laboratories  ->  NAO ACHEI
 210471  J'ai frôlé la mort  ->  NAO ACHEI
@@ -80189,3 +80189,38 @@ LISTA DAS SERIES PROCURADAS
 335762  En barndom fuld af druk  ->  NAO ACHEI
 309273  Fly  ->  NAO ACHEI
 346226  Animator vs. Animation  ->  NAO ACHEI
+98842  #Luimelia  ->  26 episodios
+101200  ->  NAO ACHEI
+115734  ->  NAO ACHEI
+118267  ->  NAO ACHEI
+125785  ->  NAO ACHEI
+128177  ->  NAO ACHEI
+133623  ->  NAO ACHEI
+133791  ->  NAO ACHEI
+136497  ->  NAO ACHEI
+204948  ->  NAO ACHEI
+209329  ->  NAO ACHEI
+220802  ->  NAO ACHEI
+225877  ->  NAO ACHEI
+244442  ->  NAO ACHEI
+245190  ->  NAO ACHEI
+247804  ->  NAO ACHEI
+249668  ->  NAO ACHEI
+257217  ->  NAO ACHEI
+257660  ->  NAO ACHEI
+257776  ->  NAO ACHEI
+26645  ->  NAO ACHEI
+272107  ->  NAO ACHEI
+273157  ->  NAO ACHEI
+273908  ->  NAO ACHEI
+278602  ->  NAO ACHEI
+285880  ->  NAO ACHEI
+290495  ->  NAO ACHEI
+299345  ->  NAO ACHEI
+299830  ->  NAO ACHEI
+315248  ->  NAO ACHEI
+317207  ->  NAO ACHEI
+82206  ->  NAO ACHEI
+82792  ->  NAO ACHEI
+88737  ->  NAO ACHEI
+98624  ->  NAO ACHEI
