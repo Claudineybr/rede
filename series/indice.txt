@@ -11469,7 +11469,7 @@ LISTA DAS SERIES PROCURADAS
 51169  Oi athlioi ton Athinon  ->  NAO ACHEI
 101  Beat the Geeks  ->  NAO ACHEI
 49546  Bizimkiler  ->  NAO ACHEI
-136365  Blackout  ->  NAO ACHEI
+136365  Blackout  ->  6 episodios
 79607  Carnage  ->  NAO ACHEI
 292389  Disney Club  ->  NAO ACHEI
 3003  The Cramp Twins  ->  NAO ACHEI
@@ -11534,7 +11534,7 @@ LISTA DAS SERIES PROCURADAS
 30102  Blouse and Skirt  ->  NAO ACHEI
 9128  Canned Carrott  ->  NAO ACHEI
 25958  Costa!  ->  NAO ACHEI
-12727  Cúmplices de um Resgate  ->  NAO ACHEI
+12727  Cúmplices de um Resgate  ->  132 episodios
 117313  Dennis  ->  NAO ACHEI
 41812  Don Francisco presenta  ->  NAO ACHEI
 14660  Duel  ->  NAO ACHEI
@@ -11715,7 +11715,7 @@ LISTA DAS SERIES PROCURADAS
 9814  The Jamie Kennedy Experiment  ->  NAO ACHEI
 136540  Jul i hjemmeværnet  ->  NAO ACHEI
 23021  The Yearling  ->  NAO ACHEI
-291507  O Corpo  ->  NAO ACHEI
+291507  O Corpo  ->  8 episodios
 5330  Last Call with Carson Daly  ->  NAO ACHEI
 241299  Das literarische Quartett  ->  NAO ACHEI
 83698  Marcelino, Pão e Vinho  ->  NAO ACHEI
@@ -11865,7 +11865,7 @@ LISTA DAS SERIES PROCURADAS
 40650  Vento di ponente  ->  NAO ACHEI
 45805  When I Grow Up  ->  NAO ACHEI
 29547  Woodstock  ->  NAO ACHEI
-229854  Champion  ->  NAO ACHEI
+229854  Champion  ->  8 episodios
 256102  Willkommen im Club  ->  NAO ACHEI
 61946  Willkommen Österreich  ->  NAO ACHEI
 42318  The Bench  ->  NAO ACHEI
@@ -11971,7 +11971,7 @@ LISTA DAS SERIES PROCURADAS
 2570  Calendar  ->  NAO ACHEI
 40887  Carabinieri  ->  NAO ACHEI
 315898  Claudia  ->  NAO ACHEI
-2660  KND: A Turma do Bairro  ->  NAO ACHEI
+2660  KND: A Turma do Bairro  ->  110 episodios
 19297  Cuando hay pasión  ->  NAO ACHEI
 100928  Cárcel de mujeres  ->  NAO ACHEI
 25761  Day in Court  ->  NAO ACHEI
@@ -11996,7 +11996,7 @@ LISTA DAS SERIES PROCURADAS
 47879  Samochodzik i templariusze  ->  NAO ACHEI
 278309  Petimata ot RMS  ->  NAO ACHEI
 34222  Peixe das Cores  ->  NAO ACHEI
-4344  Éden  ->  NAO ACHEI
+4344  Éden  ->  93 episodios
 17744  Scavengers  ->  NAO ACHEI
 23740  Seitenblicke  ->  NAO ACHEI
 10193  Sorority Life  ->  NAO ACHEI
@@ -12011,9 +12011,9 @@ LISTA DAS SERIES PROCURADAS
 4152  Whammy! The All New Press Your Luck  ->  NAO ACHEI
 1789  Jonas, o Robô  ->  NAO ACHEI
 11653  Winner Takes All  ->  NAO ACHEI
-293610  X  ->  NAO ACHEI
+293610  X  ->  12 episodios
 63899  Zwei Engel auf Streife  ->  NAO ACHEI
-278624  Lucky  ->  NAO ACHEI
+278624  Lucky  ->  7 episodios
 19880  The Last Detective  ->  NAO ACHEI
 45585  30 by 30: Kid Flicks  ->  NAO ACHEI
 37219  Adrenalina  ->  NAO ACHEI
@@ -12032,7 +12032,7 @@ LISTA DAS SERIES PROCURADAS
 41087  Compagni di scuola  ->  NAO ACHEI
 13744  Creepy Crawlies  ->  NAO ACHEI
 52567  Dalnoboyshchiki  ->  NAO ACHEI
-130987  Dead Ringers  ->  NAO ACHEI
+130987  Dead Ringers  ->  6 episodios
 317107  Dos caras tiene el destino  ->  NAO ACHEI
 35734  Byli jednou dva písari  ->  NAO ACHEI
 81946  The Enemy Within  ->  13 episodios
