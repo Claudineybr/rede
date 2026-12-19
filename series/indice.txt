@@ -71392,7 +71392,7 @@ LISTA DAS SERIES PROCURADAS
 273761  Cinta Untuk Sekali Lagi  ->  NAO ACHEI
 281331  Layang Layang Perkahwinan  ->  NAO ACHEI
 307578  It's Andrew!  ->  NAO ACHEI
-135022  De Volta à Terra  ->  NAO ACHEI
+135022  De Volta à Terra  ->  8 episodios
 215184  Oseanworld  ->  NAO ACHEI
 305930  Orelsan: Yoroï, un an dans l'armure  ->  NAO ACHEI
 330812  Lady Diama  ->  NAO ACHEI
@@ -71427,7 +71427,7 @@ LISTA DAS SERIES PROCURADAS
 307906  Voidborn  ->  NAO ACHEI
 338601  Growing Faith  ->  NAO ACHEI
 307808  All We Ever Wanted  ->  NAO ACHEI
-296523  Girl Taken  ->  NAO ACHEI
+296523  Girl Taken  ->  6 episodios
 2328  Power Rangers  ->  NAO ACHEI
 306379  The Most Embarrassing TV Moments  ->  NAO ACHEI
 93334  Mon oeil  ->  NAO ACHEI
@@ -71450,7 +71450,7 @@ LISTA DAS SERIES PROCURADAS
 94225  Just a Dash  ->  NAO ACHEI
 119754  Gente maravillosa  ->  NAO ACHEI
 306487  The 1% Club Rollover  ->  NAO ACHEI
-318420  Os 12 Signos de Valentina  ->  NAO ACHEI
+318420  Os 12 Signos de Valentina  ->  8 episodios
 308113  Vinny Ki Kitaab  ->  NAO ACHEI
 325622  Aula de Assassinato  ->  NAO ACHEI
 308321  Shane and James  ->  NAO ACHEI
@@ -71709,7 +71709,7 @@ LISTA DAS SERIES PROCURADAS
 324416  Sara Price: Chasing Dakar  ->  NAO ACHEI
 321152  Number One Fan  ->  NAO ACHEI
 310438  Sådan bliver du en vild type  ->  NAO ACHEI
-308963  Habeas Corpus  ->  NAO ACHEI
+308963  Habeas Corpus  ->  8 episodios
 311379  Fallout Shelter: The Experiment  ->  NAO ACHEI
 320365  Hela vägen  ->  NAO ACHEI
 311248  The Apprentice: Unfinished Business  ->  NAO ACHEI
