@@ -52572,7 +52572,7 @@ LISTA DAS SERIES PROCURADAS
 249546  Third sense  ->  NAO ACHEI
 110220  Married at First Sight: Couples' Cam  ->  NAO ACHEI
 130372  Doogie Kamealoha: Doutora Precoce  ->  20 episodios
-222024  Erin & Aaron  ->  NAO ACHEI
+222024  Erin & Aaron  ->  13 episodios
 22160  Boven Wotter  ->  NAO ACHEI
 154355  Class of '92: Full Time  ->  NAO ACHEI
 94521  Restaurando Casas com Dave e Jenny  ->  NAO ACHEI
@@ -52659,7 +52659,7 @@ LISTA DAS SERIES PROCURADAS
 212477  Cinta Si Wedding Planner  ->  NAO ACHEI
 102515  Bedzie dobrze, kochanie  ->  NAO ACHEI
 104791  Design at Your Door  ->  NAO ACHEI
-154910  Lov3  ->  NAO ACHEI
+154910  Lov3  ->  6 episodios
 334362  Hostal Morrison  ->  NAO ACHEI
 96764  Griff's Great Kiwi Road Trip  ->  NAO ACHEI
 122125  Filthy House SOS  ->  NAO ACHEI
@@ -52728,12 +52728,12 @@ LISTA DAS SERIES PROCURADAS
 92867  Projet 2000  ->  NAO ACHEI
 293075  Food Truck - Na Estrada  ->  NAO ACHEI
 202968  Feita Pra Sonhar  ->  NAO ACHEI
-103540  Percy Jackson e os Olimpianos  ->  NAO ACHEI
+103540  Percy Jackson e os Olimpianos  ->  24 episodios
 98310  ARTE Reportage  ->  NAO ACHEI
 12761  Calvento Files  ->  NAO ACHEI
 104056  Pretty Single  ->  NAO ACHEI
 91588  Krass Klassenfahrt  ->  NAO ACHEI
-103516  Star Trek: Strange New Worlds  ->  NAO ACHEI
+103516  Star Trek: Strange New Worlds  ->  40 episodios
 103733  Dark Side of the Ring: After Dark  ->  NAO ACHEI
 320303  9 Years to Neptune  ->  NAO ACHEI
 99752  Secrets of the Solar System  ->  NAO ACHEI
@@ -52843,7 +52843,7 @@ LISTA DAS SERIES PROCURADAS
 341910  Kadhalikka Neramillai  ->  NAO ACHEI
 53440  Destination Flavour  ->  NAO ACHEI
 281078  Anbudan Kushi  ->  NAO ACHEI
-155594  Murderville  ->  NAO ACHEI
+155594  Murderville  ->  6 episodios
 130854  Baakiyalakshmi  ->  NAO ACHEI
 120590  Viva la pipol  ->  NAO ACHEI
 102861  Top radio  ->  NAO ACHEI
@@ -52921,7 +52921,7 @@ LISTA DAS SERIES PROCURADAS
 27888  Salvage  ->  NAO ACHEI
 87567  Partir autrement  ->  NAO ACHEI
 59376  Hum Aapke Hain in Laws  ->  NAO ACHEI
-113963  Brasil Imperial  ->  NAO ACHEI
+113963  Brasil Imperial  ->  10 episodios
 87808  L'académie Mira  ->  NAO ACHEI
 284638  La p'tite librairie  ->  NAO ACHEI
 128480  Quarantine Tales  ->  NAO ACHEI
@@ -53076,7 +53076,7 @@ LISTA DAS SERIES PROCURADAS
 115502  Deudas  ->  NAO ACHEI
 14036  It's Polka Time  ->  NAO ACHEI
 104425  Big Time Bake  ->  NAO ACHEI
-139397  Pelos Nossos Olhos  ->  NAO ACHEI
+139397  Pelos Nossos Olhos  ->  8 episodios
 337113  Mint Condition  ->  NAO ACHEI
 271503  Jalan  ->  NAO ACHEI
 107415  Aile Sirketi  ->  NAO ACHEI
@@ -53084,7 +53084,7 @@ LISTA DAS SERIES PROCURADAS
 240703  Mafia  ->  NAO ACHEI
 275945  Didi No. 1  ->  NAO ACHEI
 301867  Following the Messiah  ->  NAO ACHEI
-84751  Criadores de Supercarros  ->  NAO ACHEI
+84751  Criadores de Supercarros  ->  18 episodios
 105074  Love and Affairs  ->  NAO ACHEI
 105203  Finalmente... Sim!  ->  NAO ACHEI
 110169  Norsk-ish  ->  NAO ACHEI
@@ -53138,7 +53138,7 @@ LISTA DAS SERIES PROCURADAS
 235440  Face to Fate  ->  NAO ACHEI
 116957  Salve Meu Restaurante!  ->  NAO ACHEI
 224077  Ouro Velho, Mundo Novo  ->  NAO ACHEI
-105689  Casamento à Indiana  ->  NAO ACHEI
+105689  Casamento à Indiana  ->  24 episodios
 155711  APTN Investigates  ->  NAO ACHEI
 107066  Om natten lyver jeg aldrig  ->  NAO ACHEI
 105398  As Épicas Aventuras do Capitão Cueca no Espaço  ->  NAO ACHEI
@@ -53182,7 +53182,7 @@ LISTA DAS SERIES PROCURADAS
 323932  Latter-Day Profiles  ->  NAO ACHEI
 105881  Dino Hunters  ->  NAO ACHEI
 110386  Sunny - Wer bist du wirklich?  ->  NAO ACHEI
-99777  Onyx Equinox  ->  NAO ACHEI
+99777  Onyx Equinox  ->  12 episodios
 90415  L'homme des bois  ->  NAO ACHEI
 40671  Extra Large  ->  NAO ACHEI
 111893  Yok Olmadan Kesfet  ->  NAO ACHEI
@@ -53196,7 +53196,7 @@ LISTA DAS SERIES PROCURADAS
 104394  Jeeva Hoovagide  ->  NAO ACHEI
 281008  Savitrammagari Abbayi  ->  NAO ACHEI
 290248  Goth  ->  NAO ACHEI
-106454  Depois da Festa  ->  NAO ACHEI
+106454  Depois da Festa  ->  18 episodios
 104148  Greatness Code  ->  NAO ACHEI
 104656  The Chef in a Truck  ->  NAO ACHEI
 198003  Las increíbles aventuras de un Hada Madrina  ->  NAO ACHEI
@@ -53213,7 +53213,7 @@ LISTA DAS SERIES PROCURADAS
 106567  Love in the Time of Corona  ->  4 episodios
 194757  Arkeo  ->  NAO ACHEI
 292223  Staycation  ->  NAO ACHEI
-158793  Harina  ->  NAO ACHEI
+158793  Harina  ->  8 episodios
 219396  Cada Um No Seu Quadrado  ->  NAO ACHEI
 125702  Frickin Dangerous Bro on the Road  ->  NAO ACHEI
 241366  Raat Hone Ko Hai  ->  NAO ACHEI
@@ -53227,7 +53227,7 @@ LISTA DAS SERIES PROCURADAS
 96842  Tromba Trem  ->  NAO ACHEI
 96188  Arvinge okänd  ->  NAO ACHEI
 101319  Wayne Brady's Comedy IQ  ->  NAO ACHEI
-158139  Guardiões da Mansão do Terror  ->  NAO ACHEI
+158139  Guardiões da Mansão do Terror  ->  20 episodios
 101885  Raw Terror  ->  NAO ACHEI
 106756  My Family's Deadly Secret  ->  NAO ACHEI
 195457  Stitches  ->  NAO ACHEI
@@ -53429,7 +53429,7 @@ LISTA DAS SERIES PROCURADAS
 106480  Kaizoku Oujo  ->  NAO ACHEI
 19110  Qui studio a voi stadio  ->  NAO ACHEI
 120303  Muthiya  ->  NAO ACHEI
-123277  Reyes de la noche  ->  NAO ACHEI
+123277  Reyes de la noche  ->  6 episodios
 294025  Honey Trap  ->  NAO ACHEI
 283863  Sicilia Cabaret  ->  NAO ACHEI
 32925  Slovenski Top Model  ->  NAO ACHEI
@@ -53470,7 +53470,7 @@ LISTA DAS SERIES PROCURADAS
 258612  Submission Possible  ->  NAO ACHEI
 194957  Time Trip!  ->  NAO ACHEI
 201898  James Martin's Mediterranean  ->  NAO ACHEI
-127366  Splinter Cell: Deathwatch  ->  NAO ACHEI
+127366  Splinter Cell: Deathwatch  ->  8 episodios
 106996  Growing Belushi  ->  NAO ACHEI
 103768  Sweet Tooth  ->  24 episodios
 109608  Connecting...  ->  NAO ACHEI
@@ -53565,7 +53565,7 @@ LISTA DAS SERIES PROCURADAS
 85113  Le gros laboratoire  ->  NAO ACHEI
 209168  Shin-Men  ->  NAO ACHEI
 273836  Urban Tails  ->  NAO ACHEI
-107365  Bel-Air  ->  NAO ACHEI
+107365  Bel-Air  ->  38 episodios
 119986  A Bárbara e o Troll  ->  NAO ACHEI
 127143  Translation  ->  NAO ACHEI
 136300  A Pequena Espiã  ->  NAO ACHEI
@@ -53573,7 +53573,7 @@ LISTA DAS SERIES PROCURADAS
 118474  After Corona Club  ->  NAO ACHEI
 302585  Halita  ->  NAO ACHEI
 62115  La grande storia  ->  NAO ACHEI
-169590  O Último Ônibus do Mundo  ->  NAO ACHEI
+169590  O Último Ônibus do Mundo  ->  10 episodios
 108409  Shaadi Mubarak  ->  NAO ACHEI
 68827  Kosinus  ->  NAO ACHEI
 283994  Se Alquila el 42B  ->  NAO ACHEI
