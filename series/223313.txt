@@ -1,0 +1,13 @@
+SERIE: Obsession
+NUMERO DA SERIE: 223313
+===================================================================
+Episodios encontrados: 4
+
+SERVIDOR: shd8
+  Temporada 1 (4 episodios): 1-4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/223313/1x1.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/223313/1x2.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/223313/1x3.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/223313/1x4.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
