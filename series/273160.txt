@@ -1,0 +1,20 @@
+SERIE: The Beauty: Lindos de Morrer
+NUMERO DA SERIE: 273160
+===================================================================
+Episodios encontrados: 11
+
+SERVIDOR: shd13
+  Temporada 1 (11 episodios): 1-11
+    http://shd13.oneplayer.site/SHD13/273160/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x4.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x5.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x6.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x7.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x8.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x9.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x10.mp4
+    http://shd13.oneplayer.site/SHD13/273160/1x11.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
