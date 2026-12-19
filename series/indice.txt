@@ -10298,7 +10298,7 @@ LISTA DAS SERIES PROCURADAS
 233337  Porobdzije  ->  NAO ACHEI
 35526  Primer impacto  ->  NAO ACHEI
 104632  Les redoutables  ->  NAO ACHEI
-85904  A Ilha da Tentação - EUA  ->  NAO ACHEI
+85904  A Ilha da Tentação - EUA  ->  48 episodios
 6135  Timewatch  ->  NAO ACHEI
 88091  Treks in a Wild World  ->  NAO ACHEI
 3948  Curso: Incerto  ->  NAO ACHEI
@@ -10363,7 +10363,7 @@ LISTA DAS SERIES PROCURADAS
 29959  Lifegame  ->  NAO ACHEI
 10801  Name That Video  ->  NAO ACHEI
 1383  Popworld  ->  NAO ACHEI
-20113  Os Sete Monstrinhos  ->  NAO ACHEI
+20113  Os Sete Monstrinhos  ->  64 episodios
 12362  Six-Five Special  ->  NAO ACHEI
 11585  Small Shots  ->  NAO ACHEI
 99  System Crash  ->  NAO ACHEI
@@ -10626,7 +10626,7 @@ LISTA DAS SERIES PROCURADAS
 436  Still Game  ->  NAO ACHEI
 287714  Talk im Turm  ->  NAO ACHEI
 94747  Tele tele  ->  NAO ACHEI
-333101  Treasure Island  ->  NAO ACHEI
+333101  Treasure Island  ->  6 episodios
 22695  Velvet Soup  ->  NAO ACHEI
 111776  The Weakest Link  ->  NAO ACHEI
 121449  Welt der Wunder  ->  NAO ACHEI
@@ -10717,7 +10717,7 @@ LISTA DAS SERIES PROCURADAS
 14616  My Parents Are Aliens  ->  NAO ACHEI
 256513  Pim  ->  NAO ACHEI
 47140  Big Brother Uncut  ->  NAO ACHEI
-138971  Billy the Kid  ->  NAO ACHEI
+138971  Billy the Kid  ->  24 episodios
 5394  Os Biskitts  ->  NAO ACHEI
 15828  The California Raisin Show  ->  NAO ACHEI
 9773  Capitão Caverna e as Panterinhas  ->  NAO ACHEI
@@ -11016,7 +11016,7 @@ LISTA DAS SERIES PROCURADAS
 17472  Nighthawks  ->  NAO ACHEI
 270554  Que le meilleur gagne !  ->  NAO ACHEI
 12253  Size Small  ->  NAO ACHEI
-1664  Homem-Aranha - A Nova Série Animada  ->  NAO ACHEI
+1664  Homem-Aranha - A Nova Série Animada  ->  13 episodios
 13725  StarStreet  ->  NAO ACHEI
 158228  Steambath  ->  NAO ACHEI
 3796  Trailer Park Boys  ->  NAO ACHEI
@@ -11026,7 +11026,7 @@ LISTA DAS SERIES PROCURADAS
 48342  Yeditepe Istanbul  ->  NAO ACHEI
 112546  Chasing the Sun  ->  NAO ACHEI
 58806  Turning Points of History  ->  NAO ACHEI
-293607  100%  ->  NAO ACHEI
+293607  100%  ->  16 episodios
 30973  120 Minutes  ->  NAO ACHEI
 35587  Against All Odds: Lost and Found  ->  NAO ACHEI
 96452  Bocage  ->  NAO ACHEI
@@ -11042,7 +11042,7 @@ LISTA DAS SERIES PROCURADAS
 10116  Leap of Faith  ->  NAO ACHEI
 13296  Oliver Twist  ->  NAO ACHEI
 22120  Otoko no ibasho  ->  NAO ACHEI
-124890  A Pequena Sonhadora  ->  NAO ACHEI
+124890  A Pequena Sonhadora  ->  97 episodios
 35196  Rad van fortuin  ->  NAO ACHEI
 4600  Robin Hood  ->  NAO ACHEI
 20670  Sen kväll med Luuk  ->  NAO ACHEI
@@ -11159,7 +11159,7 @@ LISTA DAS SERIES PROCURADAS
 10153  Double Up  ->  NAO ACHEI
 25752  Celebrity Profile  ->  NAO ACHEI
 11006  Eat Carpet  ->  NAO ACHEI
-122226  Echo  ->  NAO ACHEI
+122226  Echo  ->  5 episodios
 27228  Edinburgh Comedy  ->  NAO ACHEI
 54724  I exafanisi tou John Avlakioti  ->  NAO ACHEI
 36008  Eén tegen 100  ->  NAO ACHEI
