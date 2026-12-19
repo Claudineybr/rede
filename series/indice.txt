@@ -68036,7 +68036,7 @@ LISTA DAS SERIES PROCURADAS
 276090  Eltons 12  ->  NAO ACHEI
 277410  Dino Ranch: Exploradores da Ilha  ->  NAO ACHEI
 281099  Mga batang riles  ->  NAO ACHEI
-279013  Tremembé  ->  NAO ACHEI
+279013  Tremembé  ->  5 episodios
 26975  She's the One  ->  NAO ACHEI
 91901  Mittendrin - Flughafen Frankfurt  ->  NAO ACHEI
 289949  Yukon Rescue  ->  NAO ACHEI
@@ -68130,7 +68130,7 @@ LISTA DAS SERIES PROCURADAS
 277582  Life on the Wabash  ->  NAO ACHEI
 280541  Zembilli  ->  NAO ACHEI
 282705  Santo escritório  ->  NAO ACHEI
-277439  Cabo do Medo  ->  NAO ACHEI
+277439  Cabo do Medo  ->  10 episodios
 276232  Wasteland Wonders  ->  NAO ACHEI
 286246  Faraar  ->  NAO ACHEI
 303723  The Young Midwives of Essex  ->  NAO ACHEI
@@ -68343,7 +68343,7 @@ LISTA DAS SERIES PROCURADAS
 301024  Plaha  ->  NAO ACHEI
 279307  Il était deux fois  ->  NAO ACHEI
 279991  Ambiciosas, Ricas e Comprometidas  ->  NAO ACHEI
-299167  Rancho Dutton  ->  NAO ACHEI
+299167  Rancho Dutton  ->  9 episodios
 312514  Secrets of Ancient Structures  ->  NAO ACHEI
 301294  Malgré Moi  ->  NAO ACHEI
 281821  Pesadelo na Cozinha: A Selecion  ->  NAO ACHEI
@@ -68382,7 +68382,7 @@ LISTA DAS SERIES PROCURADAS
 276111  Limbs in the Loch: Catching a Killer  ->  NAO ACHEI
 53186  Fikrimin ince Gülü  ->  NAO ACHEI
 288676  Alaca  ->  NAO ACHEI
-335536  Tyson  ->  NAO ACHEI
+335536  Tyson  ->  4 episodios
 296128  Dirty Neck  ->  NAO ACHEI
 274465  ZOO Nové zacátky  ->  NAO ACHEI
 282665  Gadis Masa  ->  NAO ACHEI
@@ -68433,7 +68433,7 @@ LISTA DAS SERIES PROCURADAS
 275513  Jake Makes It Easy  ->  NAO ACHEI
 279366  Joanna Page's Wild Life  ->  NAO ACHEI
 79896  Les 100 Lieux qu'il faut voir  ->  NAO ACHEI
-258901  Sanda  ->  NAO ACHEI
+258901  Sanda  ->  12 episodios
 250394  Nobody Asked  ->  NAO ACHEI
 309412  Laid Bare  ->  NAO ACHEI
 281280  Kardelenler  ->  NAO ACHEI
@@ -68479,7 +68479,7 @@ LISTA DAS SERIES PROCURADAS
 242075  Die Mainzels  ->  NAO ACHEI
 279776  Apollena  ->  NAO ACHEI
 219753  Ostfriesenkrimis  ->  NAO ACHEI
-242396  Ponto Final  ->  NAO ACHEI
+242396  Ponto Final  ->  7 episodios
 281990  Peltsi ja Osmo  ->  NAO ACHEI
 280901  Next Level Chef (España)  ->  NAO ACHEI
 310138  På fisketur med Bård og Lars  ->  NAO ACHEI
@@ -68533,7 +68533,7 @@ LISTA DAS SERIES PROCURADAS
 319235  Police Filez  ->  NAO ACHEI
 282447  Binnenvet  ->  NAO ACHEI
 281540  Ek Farzi Love Story  ->  NAO ACHEI
-277702  Colapso  ->  NAO ACHEI
+277702  Colapso  ->  6 episodios
 99308  Mea Culpa  ->  NAO ACHEI
 279175  JAMES & co  ->  NAO ACHEI
 73106  Celebrity Big Brother's Bit on the Side  ->  NAO ACHEI
@@ -68645,8 +68645,8 @@ LISTA DAS SERIES PROCURADAS
 204502  The Phone - A Missão  ->  NAO ACHEI
 224017  Estúdio I  ->  NAO ACHEI
 339610  Dansen voor je leven  ->  NAO ACHEI
-281401  Patinando no Amor  ->  NAO ACHEI
-301507  Rivalidade Ardente  ->  NAO ACHEI
+281401  Patinando no Amor  ->  8 episodios
+301507  Rivalidade Ardente  ->  6 episodios
 342430  Bottom Bitch  ->  NAO ACHEI
 281746  Bir Zamanlar Istanbul  ->  NAO ACHEI
 282692  Doubters to Believers - Liverpool FC: Klopp's Era  ->  NAO ACHEI
@@ -68674,7 +68674,7 @@ LISTA DAS SERIES PROCURADAS
 331727  Portugal Fenomenal  ->  NAO ACHEI
 152585  Winter on the Farm  ->  NAO ACHEI
 276290  MMA Academy  ->  NAO ACHEI
-289560  CIA  ->  NAO ACHEI
+289560  CIA  ->  12 episodios
 243477  Onside: Major League Soccer  ->  NAO ACHEI
 204377  Colosseum  ->  NAO ACHEI
 94060  Co nase babicky umely a na co my jsme zapomneli  ->  NAO ACHEI
@@ -68725,7 +68725,7 @@ LISTA DAS SERIES PROCURADAS
 283252  How I Escaped My Cult  ->  NAO ACHEI
 229372  Dovidenia, stará mama!  ->  NAO ACHEI
 55240  Sah Al-Noum  ->  NAO ACHEI
-283297  Sterling Point  ->  NAO ACHEI
+283297  Sterling Point  ->  8 episodios
 284556  My Big Fat Italian Wedding  ->  NAO ACHEI
 303634  Herbstresidenz mit Tim Mälzer und André Dietz  ->  NAO ACHEI
 283152  My Pet Ate What!?  ->  NAO ACHEI
@@ -68819,14 +68819,14 @@ LISTA DAS SERIES PROCURADAS
 283795  Mama-Mama Pengejar Cinta  ->  NAO ACHEI
 283793  My Stupid Boss: The Animated Series  ->  NAO ACHEI
 284169  Coulda Been Love  ->  NAO ACHEI
-286183  Hollywood Arts  ->  NAO ACHEI
+286183  Hollywood Arts  ->  26 episodios
 284471  Hart aber fair 360  ->  NAO ACHEI
 21788  Peace Maker  ->  NAO ACHEI
 290468  Sabse Bada Rupaiya  ->  NAO ACHEI
 297171  Made in India: A Titan Story  ->  NAO ACHEI
 312148  Zombie Me  ->  NAO ACHEI
 246717  High: Surviving a Dubai Drugs Bust  ->  NAO ACHEI
-217699  Trial by Fire  ->  NAO ACHEI
+217699  Trial by Fire  ->  7 episodios
 283853  Privilégios  ->  NAO ACHEI
 283251  Hasçelikler and the City  ->  NAO ACHEI
 330804  ARD Wissen  ->  NAO ACHEI
@@ -68869,7 +68869,7 @@ LISTA DAS SERIES PROCURADAS
 283579  Tuiskoms  ->  NAO ACHEI
 294117  California Avenue  ->  NAO ACHEI
 283852  De Kluis: Het Masterplan  ->  NAO ACHEI
-291339  Memória de um Assassino  ->  NAO ACHEI
+291339  Memória de um Assassino  ->  10 episodios
 120312  Mord i Familien  ->  NAO ACHEI
 284050  Taylor Lautner: Werewolf Hunter  ->  NAO ACHEI
 255234  Funboys  ->  NAO ACHEI
