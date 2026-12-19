@@ -42092,7 +42092,7 @@ LISTA DAS SERIES PROCURADAS
 70302  True North Calling  ->  NAO ACHEI
 86451  Kroymann  ->  NAO ACHEI
 75161  Magic Funhouse!  ->  NAO ACHEI
-70177  Abstract: The Art of Design  ->  NAO ACHEI
+70177  Abstract: The Art of Design  ->  8 episodios
 302339  Love and Hate  ->  NAO ACHEI
 289041  Muslims Like Us  ->  NAO ACHEI
 82101  Brilliant Ideas  ->  NAO ACHEI
@@ -42102,7 +42102,7 @@ LISTA DAS SERIES PROCURADAS
 337015  Boyfriends  ->  NAO ACHEI
 137711  The Edge of the Bush  ->  NAO ACHEI
 113792  Not Today Bianca  ->  NAO ACHEI
-74428  Rosário  ->  NAO ACHEI
+74428  Rosário  ->  277 episodios
 124739  Spying on the Royals  ->  NAO ACHEI
 72503  Dive  ->  NAO ACHEI
 246362  Honest Ads  ->  NAO ACHEI
@@ -42330,7 +42330,7 @@ LISTA DAS SERIES PROCURADAS
 68090  Mucho Ruido  ->  NAO ACHEI
 77631  The Great Pottery Throw Down  ->  NAO ACHEI
 298593  Caesar  ->  NAO ACHEI
-231001  Carême  ->  NAO ACHEI
+231001  Carême  ->  8 episodios
 43955  Super Mario  ->  NAO ACHEI
 70403  Jep & Jessica: Growing the Dynasty  ->  NAO ACHEI
 14699  Front Runners  ->  NAO ACHEI
@@ -42448,7 +42448,7 @@ LISTA DAS SERIES PROCURADAS
 70773  Belle époque  ->  NAO ACHEI
 74351  Worst to First  ->  NAO ACHEI
 71763  Alex, Inc.  ->  NAO ACHEI
-70390  Somewhere Between  ->  NAO ACHEI
+70390  Somewhere Between  ->  10 episodios
 64418  Extreme Football  ->  NAO ACHEI
 131502  My Pet and Me  ->  NAO ACHEI
 342492  Vitaminix  ->  NAO ACHEI
@@ -42504,7 +42504,7 @@ LISTA DAS SERIES PROCURADAS
 70746  Les Blood Brothers  ->  NAO ACHEI
 93587  Modrá krev  ->  NAO ACHEI
 20244  Head 2 Head  ->  NAO ACHEI
-70897  Ingobernable  ->  NAO ACHEI
+70897  Ingobernable  ->  27 episodios
 64910  Somos as Lalaloopsy  ->  NAO ACHEI
 241817  RBT: Random Breath Testing  ->  NAO ACHEI
 254435  Notas aparte  ->  NAO ACHEI
@@ -42523,7 +42523,7 @@ LISTA DAS SERIES PROCURADAS
 96896  Abraca  ->  NAO ACHEI
 26864  The Daryl Somers Show  ->  NAO ACHEI
 203472  Reisen in ferne Welten  ->  NAO ACHEI
-71806  Valor  ->  NAO ACHEI
+71806  Valor  ->  13 episodios
 45721  In the Loop with Betty Liu  ->  NAO ACHEI
 137155  EK Vivah Aisa Bhi  ->  NAO ACHEI
 158766  Dokumente Deutschen Daseins  ->  NAO ACHEI
@@ -42536,14 +42536,14 @@ LISTA DAS SERIES PROCURADAS
 46347  The Town  ->  NAO ACHEI
 69875  Uncensored with Michael Ware  ->  NAO ACHEI
 75016  Buena familia  ->  NAO ACHEI
-123856  Florida Man  ->  NAO ACHEI
+123856  Florida Man  ->  7 episodios
 71146  Condor  ->  20 episodios
 95613  Campamento de verano  ->  NAO ACHEI
 90510  Beaufort  ->  NAO ACHEI
 75404  El accidente  ->  NAO ACHEI
 99085  A Escola dos Rugidos  ->  NAO ACHEI
 306585  Ollie the Boy Who Became What He Ate  ->  NAO ACHEI
-67416  Historietas Assombradas  ->  NAO ACHEI
+67416  Historietas Assombradas  ->  40 episodios
 107188  Tú sí que sí  ->  NAO ACHEI
 308067  Teen Spirit  ->  NAO ACHEI
 68908  Ámbar  ->  NAO ACHEI
@@ -42570,7 +42570,7 @@ LISTA DAS SERIES PROCURADAS
 74376  Wie geht das?  ->  NAO ACHEI
 154645  Schulbus 13  ->  NAO ACHEI
 211924  Hollywood's Greatest Mysteries: Movies That Kill  ->  NAO ACHEI
-90725  Exhibit A  ->  NAO ACHEI
+90725  Exhibit A  ->  4 episodios
 80550  The Conners  ->  NAO ACHEI
 328141  Psusy  ->  NAO ACHEI
 41401  Don Luca c'è  ->  NAO ACHEI
@@ -42714,7 +42714,7 @@ LISTA DAS SERIES PROCURADAS
 86906  Big Dogs  ->  NAO ACHEI
 291859  Trip for Biscuits  ->  NAO ACHEI
 102867  Perseguidos  ->  NAO ACHEI
-81026  O Despertar das Tartarugas Ninja  ->  NAO ACHEI
+81026  O Despertar das Tartarugas Ninja  ->  26 episodios
 37764  Românii au talent  ->  NAO ACHEI
 17607  SNN: Showbiz News Ngayon  ->  NAO ACHEI
 97666  Inkaar  ->  NAO ACHEI
@@ -42785,7 +42785,7 @@ LISTA DAS SERIES PROCURADAS
 103689  The Zainab Salbi Project  ->  NAO ACHEI
 136281  Atlántico  ->  NAO ACHEI
 85628  Walking on Sunshine  ->  NAO ACHEI
-157270  Febre do Ouro: O Desafio de Parker  ->  NAO ACHEI
+157270  Febre do Ouro: O Desafio de Parker  ->  34 episodios
 129146  Chop Chop Ninja  ->  NAO ACHEI
 107347  Shark Tank México  ->  NAO ACHEI
 106035  Réplica  ->  NAO ACHEI
@@ -42849,7 +42849,7 @@ LISTA DAS SERIES PROCURADAS
 132785  Supersize Structures  ->  NAO ACHEI
 342620  Kabhi Yeh Kabhi Woh  ->  NAO ACHEI
 74815  Soof: een nieuw begin  ->  NAO ACHEI
-86256  Divina, está en tu corazón  ->  NAO ACHEI
+86256  Divina, está en tu corazón  ->  60 episodios
 42525  Lost Souls  ->  NAO ACHEI
 67769  Silvia's Italian Table  ->  NAO ACHEI
 105577  Three Wives, One Husband  ->  NAO ACHEI
@@ -42869,7 +42869,7 @@ LISTA DAS SERIES PROCURADAS
 77332  Reis de Atlantis  ->  NAO ACHEI
 7554  Top Club  ->  NAO ACHEI
 87834  Game(r)  ->  NAO ACHEI
-71411  El Chapo  ->  NAO ACHEI
+71411  El Chapo  ->  34 episodios
 73784  Farai  ->  NAO ACHEI
 58104  Gun Hill  ->  NAO ACHEI
 339829  Varning för barn  ->  NAO ACHEI
@@ -42903,7 +42903,7 @@ LISTA DAS SERIES PROCURADAS
 102231  Devious Customs  ->  NAO ACHEI
 70899  Rich House, Poor House  ->  NAO ACHEI
 243997  Dark Horse  ->  NAO ACHEI
-78938  Pequenos Espiões: Missão Crítica  ->  NAO ACHEI
+78938  Pequenos Espiões: Missão Crítica  ->  10 episodios
 72943  The Jury Speaks  ->  NAO ACHEI
 338238  Das Gespräch des Monats  ->  NAO ACHEI
 118771  Lúcia McCartney  ->  NAO ACHEI
@@ -42926,7 +42926,7 @@ LISTA DAS SERIES PROCURADAS
 80044  BuzzFeed Unsolved: Supernatural  ->  NAO ACHEI
 71036  Fi  ->  NAO ACHEI
 71123  Scene of the Crime with Tony Harris  ->  NAO ACHEI
-194567  The Lazarus Project  ->  NAO ACHEI
+194567  The Lazarus Project  ->  16 episodios
 123981  Mostly Human with Laurie Segall  ->  NAO ACHEI
 71038  Klovn til kaffen  ->  NAO ACHEI
 71389  Mad Cook Show  ->  NAO ACHEI
@@ -43026,7 +43026,7 @@ LISTA DAS SERIES PROCURADAS
 79346  John Bishop: in Conversation With  ->  NAO ACHEI
 118556  Sasquatch  ->  NAO ACHEI
 79756  Mexicanicos  ->  NAO ACHEI
-260458  Adultos  ->  NAO ACHEI
+260458  Adultos  ->  16 episodios
 286934  Pinoy Boyband Superstar  ->  NAO ACHEI
 331062  PsicoVip  ->  NAO ACHEI
 339308  Nandhini  ->  NAO ACHEI
@@ -43081,7 +43081,7 @@ LISTA DAS SERIES PROCURADAS
 80305  Jenny: Echt gerecht  ->  NAO ACHEI
 77347  Beck Is Back!  ->  NAO ACHEI
 237004  Das ist Deutschland  ->  NAO ACHEI
-69925  Pesadelo na Cozinha  ->  NAO ACHEI
+69925  Pesadelo na Cozinha  ->  36 episodios
 70479  Navy SEALs: America's Secret Warriors  ->  NAO ACHEI
 255078  Vintage Flip  ->  NAO ACHEI
 246883  Joc de cartes  ->  NAO ACHEI
