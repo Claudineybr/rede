@@ -56711,7 +56711,7 @@ LISTA DAS SERIES PROCURADAS
 118332  De K van Karlijn  ->  NAO ACHEI
 132712  Secret Story: la casa de los secretos  ->  NAO ACHEI
 315930  Evil Deeds  ->  NAO ACHEI
-128904  Dark Winds  ->  NAO ACHEI
+128904  Dark Winds  ->  28 episodios
 128914  Toque-me  ->  NAO ACHEI
 129104  Hallberg  ->  NAO ACHEI
 128822  The Office PL  ->  NAO ACHEI
@@ -56745,7 +56745,7 @@ LISTA DAS SERIES PROCURADAS
 157202  Super/Natural  ->  NAO ACHEI
 209710  Turma CoComelon  ->  NAO ACHEI
 225261  Little Baby Bum: Hora da Música  ->  18 episodios
-212512  Vida de Casal  ->  NAO ACHEI
+212512  Vida de Casal  ->  6 episodios
 125388  Rosalie dans ta cuisine  ->  NAO ACHEI
 127037  Night Doctor  ->  NAO ACHEI
 302739  True Naked Yoga - Male  ->  NAO ACHEI
@@ -56765,7 +56765,7 @@ LISTA DAS SERIES PROCURADAS
 206326  Love Story the Series  ->  NAO ACHEI
 204038  Buku Harian Seorang Istri  ->  NAO ACHEI
 226863  Hard Times to Fall in Love  ->  NAO ACHEI
-223601  Amor na Real  ->  NAO ACHEI
+223601  Amor na Real  ->  10 episodios
 138358  Moneybags  ->  NAO ACHEI
 196845  Hullraisers  ->  NAO ACHEI
 129026  Çile Bülbülüm  ->  NAO ACHEI
@@ -56803,7 +56803,7 @@ LISTA DAS SERIES PROCURADAS
 258099  Çarli  ->  NAO ACHEI
 202964  The Sounds of Baseball  ->  NAO ACHEI
 232382  Founder  ->  NAO ACHEI
-129674  Esquadrão de Confeiteiros  ->  NAO ACHEI
+129674  Esquadrão de Confeiteiros  ->  16 episodios
 23062  For Rent  ->  NAO ACHEI
 113181  La Preuve  ->  NAO ACHEI
 130209  Deadlines  ->  NAO ACHEI
@@ -56837,7 +56837,7 @@ LISTA DAS SERIES PROCURADAS
 129818  The Grandeur That Was Rome  ->  NAO ACHEI
 315392  Log Kia Kahengay  ->  NAO ACHEI
 199326  Tweede Hans  ->  NAO ACHEI
-130125  Girlsquad  ->  NAO ACHEI
+130125  Girlsquad  ->  5 episodios
 255782  El sentido de la birra  ->  NAO ACHEI
 71073  New  ->  NAO ACHEI
 129707  Family Feud: la batalla de los famosos  ->  NAO ACHEI
@@ -56849,7 +56849,7 @@ LISTA DAS SERIES PROCURADAS
 133933  Wild Villa  ->  NAO ACHEI
 131836  Entre Casamentos  ->  8 episodios
 313291  The Alliance  ->  NAO ACHEI
-207318  Todo Mundo Ainda Odeia o Chris  ->  NAO ACHEI
+207318  Todo Mundo Ainda Odeia o Chris  ->  20 episodios
 132024  Celebration Nation  ->  NAO ACHEI
 208530  Freitagnacht Jews  ->  NAO ACHEI
 153604  ¿Y si sí...?  ->  NAO ACHEI
@@ -57065,7 +57065,7 @@ LISTA DAS SERIES PROCURADAS
 49918  Dur Yolcu  ->  NAO ACHEI
 129492  Murder on CCTV  ->  NAO ACHEI
 229678  MLAndersen0  ->  NAO ACHEI
-124031  Hype House  ->  NAO ACHEI
+124031  Hype House  ->  8 episodios
 202972  Alasca: Sabedoria Nativa  ->  NAO ACHEI
 131436  Appetite for Adventure  ->  NAO ACHEI
 131435  7 Toughest Days  ->  NAO ACHEI
@@ -57122,7 +57122,7 @@ LISTA DAS SERIES PROCURADAS
 131474  Det svenska spelundret  ->  NAO ACHEI
 270791  DW the 77 Percent  ->  NAO ACHEI
 132521  Thirties in Colour: Countdown to War  ->  NAO ACHEI
-204418  Geração Z no Perrengue  ->  NAO ACHEI
+204418  Geração Z no Perrengue  ->  8 episodios
 214668  Feras da Dança  ->  NAO ACHEI
 207461  Dated and Related  ->  10 episodios
 139004  Baking It  ->  NAO ACHEI
@@ -57138,7 +57138,7 @@ LISTA DAS SERIES PROCURADAS
 155367  Duran  ->  NAO ACHEI
 202354  Pena Ajena  ->  NAO ACHEI
 292745  United Plates of America  ->  NAO ACHEI
-157717  Young, Famous & African  ->  NAO ACHEI
+157717  Young, Famous & African  ->  16 episodios
 238474  Linda's wintermaand  ->  NAO ACHEI
 136166  Lang leve de liefde  ->  NAO ACHEI
 209577  Fenris  ->  NAO ACHEI
@@ -57196,7 +57196,7 @@ LISTA DAS SERIES PROCURADAS
 285657  Octopus  ->  NAO ACHEI
 132343  Grensoverschrijdend  ->  NAO ACHEI
 137669  Mer panik i tomteverkstan  ->  NAO ACHEI
-132559  A Árvore Familiar dos Croods  ->  NAO ACHEI
+132559  A Árvore Familiar dos Croods  ->  45 episodios
 282328  Procureurs  ->  NAO ACHEI
 323417  Darüber staunt die Welt  ->  NAO ACHEI
 133145  Office Ladies Animated Series  ->  NAO ACHEI
@@ -57205,7 +57205,7 @@ LISTA DAS SERIES PROCURADAS
 136700  Kljun  ->  NAO ACHEI
 231603  The Vintage Space  ->  NAO ACHEI
 39454  DocTalk  ->  NAO ACHEI
-127942  Terapia Alternativa  ->  NAO ACHEI
+127942  Terapia Alternativa  ->  10 episodios
 197242  Three Pines  ->  8 episodios
 209634  Relative Justice  ->  NAO ACHEI
 134215  Eli's Places  ->  NAO ACHEI
@@ -57236,7 +57236,7 @@ LISTA DAS SERIES PROCURADAS
 116955  Camping Coppens  ->  NAO ACHEI
 133289  The Holden Girls: Mandy & Myrtle  ->  NAO ACHEI
 223614  I Met My Murderer Online  ->  NAO ACHEI
-196556  MaveriX  ->  NAO ACHEI
+196556  MaveriX  ->  10 episodios
 226013  The Wiggles: Fruit Salad TV  ->  NAO ACHEI
 137671  Minha Fortuna é Te Amar  ->  103 episodios
 233671  Van Roosmalen & Groenteman  ->  NAO ACHEI
@@ -57317,7 +57317,7 @@ LISTA DAS SERIES PROCURADAS
 229397  Inspirational Sounds  ->  NAO ACHEI
 201948  Alasca: Em Busca da Notícia  ->  11 episodios
 38201  Swingaround  ->  NAO ACHEI
-205440  Olhos Atentos  ->  NAO ACHEI
+205440  Olhos Atentos  ->  10 episodios
 133583  Ase mas re mama  ->  NAO ACHEI
 135384  Cóctel  ->  NAO ACHEI
 196041  Eric Hollenbeck: O Mestre da Restauração  ->  NAO ACHEI
@@ -57326,13 +57326,13 @@ LISTA DAS SERIES PROCURADAS
 138927  Tschugger  ->  NAO ACHEI
 342589  Grendel  ->  NAO ACHEI
 135529  Sociedade do Cansaço  ->  NAO ACHEI
-204276  Turismo Selvagem  ->  NAO ACHEI
+204276  Turismo Selvagem  ->  6 episodios
 99914  Fridge Wars  ->  NAO ACHEI
 293401  Peter  ->  NAO ACHEI
 137499  Boy Boy Montréal  ->  NAO ACHEI
 214616  The Villbergs Chronicles  ->  NAO ACHEI
 83887  Wild Britain  ->  NAO ACHEI
-207863  As Bruxas Mayfair  ->  NAO ACHEI
+207863  As Bruxas Mayfair  ->  16 episodios
 137831  After the Verdict  ->  NAO ACHEI
 231618  N/A  ->  NAO ACHEI
 133829  Gary Neville's the Overlap  ->  NAO ACHEI
@@ -57346,7 +57346,7 @@ LISTA DAS SERIES PROCURADAS
 155517  The Dream Machine  ->  NAO ACHEI
 10693  Sex Symbols  ->  NAO ACHEI
 330912  The Varnell Hill Show  ->  NAO ACHEI
-133813  A Morte Entre Outros Mistérios  ->  NAO ACHEI
+133813  A Morte Entre Outros Mistérios  ->  10 episodios
 136375  Twenties After-Show with B. Scott  ->  NAO ACHEI
 205080  Inside the Mind of a Con Artist  ->  NAO ACHEI
 127877  Nos années 20  ->  NAO ACHEI
@@ -57362,7 +57362,7 @@ LISTA DAS SERIES PROCURADAS
 136602  An American Story  ->  NAO ACHEI
 234552  Bajaj Bajuri  ->  NAO ACHEI
 109308  Brødrene Ost  ->  NAO ACHEI
-223168  O Roubo  ->  NAO ACHEI
+223168  O Roubo  ->  10 episodios
 132144  Hodet i klemme  ->  NAO ACHEI
 132964  Chansons!  ->  NAO ACHEI
 135290  Michel Roux's French Country Cooking  ->  NAO ACHEI
@@ -57385,8 +57385,8 @@ LISTA DAS SERIES PROCURADAS
 221493  La noche de los cazadores  ->  NAO ACHEI
 58561  La Voix  ->  NAO ACHEI
 156332  A Escolha Perfeita: Bumper em Berlim  ->  NAO ACHEI
-223668  Diamantes Brutos  ->  NAO ACHEI
-199318  Mal de Família  ->  NAO ACHEI
+223668  Diamantes Brutos  ->  8 episodios
+199318  Mal de Família  ->  18 episodios
 138765  Fuera del mapa  ->  NAO ACHEI
 229116  Dust  ->  NAO ACHEI
 134367  goop: Muito Além do Prazer  ->  6 episodios
@@ -57401,7 +57401,7 @@ LISTA DAS SERIES PROCURADAS
 106755  The Deceived  ->  4 episodios
 138955  Dragões: Equipe de Resgate: Heróis do Céu  ->  NAO ACHEI
 209980  American Gold: The Legend of Bear Gulch  ->  NAO ACHEI
-230225  Doce Mistério  ->  NAO ACHEI
+230225  Doce Mistério  ->  8 episodios
 154792  Speak Sis  ->  NAO ACHEI
 236257  Mission: Accessible  ->  NAO ACHEI
 135449  Tina mobil  ->  NAO ACHEI
@@ -57431,9 +57431,9 @@ LISTA DAS SERIES PROCURADAS
 284381  Missir  ->  NAO ACHEI
 76201  Fugueuse  ->  NAO ACHEI
 226666  Hip Hop Machine  ->  NAO ACHEI
-134865  Wolf Pack  ->  NAO ACHEI
+134865  Wolf Pack  ->  8 episodios
 229637  Classic All-Star Wrestling with Adam Parsons  ->  NAO ACHEI
-135134  Férias Mortais: O Assassinato Selvagem  ->  NAO ACHEI
+135134  Férias Mortais: O Assassinato Selvagem  ->  4 episodios
 99810  257  ->  NAO ACHEI
 200970  El retador  ->  NAO ACHEI
 135374  The Prison Breaker  ->  NAO ACHEI
@@ -57456,7 +57456,7 @@ LISTA DAS SERIES PROCURADAS
 231598  Ganjil  ->  NAO ACHEI
 135096  States of Mind  ->  NAO ACHEI
 201134  I Bought a Dump... Now What?  ->  NAO ACHEI
-136394  Freeridge  ->  NAO ACHEI
+136394  Freeridge  ->  8 episodios
 117296  Tennessee Civil War 150  ->  NAO ACHEI
 275235  Narrative Telephone  ->  NAO ACHEI
 338578  All Work No Play  ->  NAO ACHEI
@@ -57514,7 +57514,7 @@ LISTA DAS SERIES PROCURADAS
 154060  Yuki 7  ->  NAO ACHEI
 137330  Aisa Waisa Pyaar  ->  NAO ACHEI
 122049  O Lutador Mascarado  ->  NAO ACHEI
-135292  Tribe Nine  ->  NAO ACHEI
+135292  Tribe Nine  ->  12 episodios
 116903  Doomsday  ->  NAO ACHEI
 228528  Segundas Intenções  ->  8 episodios
 214786  Lucha: Despierta tu naturaleza  ->  NAO ACHEI
@@ -57566,7 +57566,7 @@ LISTA DAS SERIES PROCURADAS
 51443  Telegol  ->  NAO ACHEI
 135270  Under overflaten  ->  NAO ACHEI
 134534  Wacht ff  ->  NAO ACHEI
-98734  Bang Bang Baby  ->  NAO ACHEI
+98734  Bang Bang Baby  ->  10 episodios
 155986  Tout sexplique  ->  NAO ACHEI
 156508  Babble Bop!  ->  NAO ACHEI
 134206  In with the Old  ->  NAO ACHEI
@@ -57594,13 +57594,13 @@ LISTA DAS SERIES PROCURADAS
 322706  Iedereen K3  ->  NAO ACHEI
 135517  Murder Island  ->  NAO ACHEI
 155097  My Mom, Your Dad  ->  NAO ACHEI
-137527  Undercover Underage  ->  NAO ACHEI
+137527  Undercover Underage  ->  14 episodios
 197400  Rachael Ray's Italian Dream Home  ->  NAO ACHEI
 68214  Padoem Patsss  ->  NAO ACHEI
 123519  Kåss til kvelds  ->  NAO ACHEI
 235089  Act of Faith  ->  NAO ACHEI
 138057  Love, Honor, Betray  ->  NAO ACHEI
-291212  Murder Drones  ->  NAO ACHEI
+291212  Murder Drones  ->  8 episodios
 121992  Cranston  ->  NAO ACHEI
 50817  Gençler  ->  NAO ACHEI
 45109  Hum 2 Hain Na  ->  NAO ACHEI
@@ -57643,7 +57643,7 @@ LISTA DAS SERIES PROCURADAS
 114356  Kampong Pisang Bersiri-siri  ->  NAO ACHEI
 136407  INephew  ->  NAO ACHEI
 136306  Vlog da Berê  ->  NAO ACHEI
-136248  Tales of the Walking Dead  ->  NAO ACHEI
+136248  Tales of the Walking Dead  ->  6 episodios
 12884  The Children's Hour  ->  NAO ACHEI
 330528  The White Cowboy  ->  NAO ACHEI
 131449  The Real Housewives of Durban  ->  NAO ACHEI
@@ -57654,7 +57654,7 @@ LISTA DAS SERIES PROCURADAS
 153577  Selenkay  ->  NAO ACHEI
 136649  Eli Roth Presents: A Ghost Ruined My Life  ->  NAO ACHEI
 136323  A Ótica do Cinema  ->  NAO ACHEI
-136311  Falando a Real  ->  NAO ACHEI
+136311  Falando a Real  ->  33 episodios
 153656  Hum Kahan Ke Sachay Thay  ->  NAO ACHEI
 120921  Gejzir  ->  NAO ACHEI
 231112  Kod Velje  ->  NAO ACHEI
