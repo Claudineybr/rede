@@ -29670,7 +29670,7 @@ LISTA DAS SERIES PROCURADAS
 41489  The Harvest Show  ->  NAO ACHEI
 337307  The Walking Dead: Webisodes  ->  NAO ACHEI
 39689  Wall of Fame  ->  NAO ACHEI
-44169  Brickleberry  ->  NAO ACHEI
+44169  Brickleberry  ->  36 episodios
 39540  Flea Man  ->  NAO ACHEI
 42338  Pinoy Explorer  ->  NAO ACHEI
 134296  Ungeklärte Morde - Dem Täter auf der Spur  ->  NAO ACHEI
@@ -29734,7 +29734,7 @@ LISTA DAS SERIES PROCURADAS
 100968  Reunions  ->  NAO ACHEI
 61195  Spedition Marcus  ->  NAO ACHEI
 299846  Unicorn Plan-It  ->  NAO ACHEI
-127428  Fanático  ->  NAO ACHEI
+127428  Fanático  ->  5 episodios
 297063  Fighting Angels: The Series  ->  NAO ACHEI
 270520  Garo: Makaisenki  ->  NAO ACHEI
 197461  Goisern Goes East  ->  NAO ACHEI
@@ -29814,7 +29814,7 @@ LISTA DAS SERIES PROCURADAS
 41751  Bear Swamp Recovery  ->  NAO ACHEI
 66293  Welcome to Reality  ->  NAO ACHEI
 102989  El Diez  ->  NAO ACHEI
-62417  Emerald City  ->  NAO ACHEI
+62417  Emerald City  ->  10 episodios
 45845  Fate/Zero  ->  NAO ACHEI
 51729  Olive the Ostrich  ->  NAO ACHEI
 40487  Rove LA  ->  NAO ACHEI
@@ -29833,7 +29833,7 @@ LISTA DAS SERIES PROCURADAS
 60297  No t'ho perdis  ->  NAO ACHEI
 32258  This Is Jinsy  ->  NAO ACHEI
 60231  8 al dia  ->  NAO ACHEI
-146176  Berlin  ->  NAO ACHEI
+146176  Berlin  ->  8 episodios
 52269  Born to Explore  ->  NAO ACHEI
 62220  Donna Decorates Dallas  ->  NAO ACHEI
 60848  Heiter bis tödlich - Henker & Richter  ->  NAO ACHEI
@@ -29878,7 +29878,7 @@ LISTA DAS SERIES PROCURADAS
 38353  Nature's Miracle Babies  ->  NAO ACHEI
 90112  Next 3  ->  NAO ACHEI
 329522  Postcode  ->  NAO ACHEI
-39659  Tiger & Bunny  ->  NAO ACHEI
+39659  Tiger & Bunny  ->  50 episodios
 217954  What's Cooking  ->  NAO ACHEI
 47856  Educating Essex  ->  NAO ACHEI
 194702  32eins!  ->  NAO ACHEI
@@ -30225,7 +30225,7 @@ LISTA DAS SERIES PROCURADAS
 28754  The F-List  ->  NAO ACHEI
 61478  Predadores Africanos  ->  NAO ACHEI
 39418  Four Rooms  ->  NAO ACHEI
-282440  Os Donos do Jogo  ->  NAO ACHEI
+282440  Os Donos do Jogo  ->  8 episodios
 42764  Starving Secrets with Tracey Gold  ->  NAO ACHEI
 42307  A Laranja Irritante  ->  NAO ACHEI
 42167  Big Shrimpin'  ->  NAO ACHEI
@@ -30370,14 +30370,14 @@ LISTA DAS SERIES PROCURADAS
 139535  Le ciné du Comité  ->  NAO ACHEI
 72484  Rain  ->  NAO ACHEI
 42197  Safebreakers  ->  NAO ACHEI
-46928  Princesinha Sofia  ->  NAO ACHEI
+46928  Princesinha Sofia  ->  109 episodios
 49297  Clínica Animal  ->  56 episodios
 87775  O Substituto  ->  NAO ACHEI
 119937  Eu Sou um Gênio  ->  NAO ACHEI
 53354  Walulis sieht fern  ->  NAO ACHEI
 13717  Zoom In  ->  NAO ACHEI
-244416  Malice  ->  NAO ACHEI
-58937  Masters of Sex  ->  NAO ACHEI
+244416  Malice  ->  6 episodios
+58937  Masters of Sex  ->  36 episodios
 11206  Memorialul Durerii  ->  NAO ACHEI
 35428  Against the Tide  ->  NAO ACHEI
 239906  Anubis Unlocked  ->  NAO ACHEI
@@ -30431,12 +30431,12 @@ LISTA DAS SERIES PROCURADAS
 154445  Geek Love  ->  NAO ACHEI
 7122  Hugh's Chicken Run  ->  NAO ACHEI
 321815  Backstage BYU  ->  NAO ACHEI
-97401  Cheer  ->  NAO ACHEI
+97401  Cheer  ->  6 episodios
 12035  The Fifth Quarter  ->  NAO ACHEI
 32801  NeighbourHOOD  ->  NAO ACHEI
 50898  Particka  ->  NAO ACHEI
 289834  Debt Collectors  ->  NAO ACHEI
-112581  Mistério no Mar  ->  NAO ACHEI
+112581  Mistério no Mar  ->  6 episodios
 58936  Mystery Diners  ->  NAO ACHEI
 67688  Apparences  ->  NAO ACHEI
 239682  Kur Royal  ->  NAO ACHEI
@@ -30468,7 +30468,7 @@ LISTA DAS SERIES PROCURADAS
 44871  Alice Bungisngis and her Wonder Walis  ->  NAO ACHEI
 44873  Broken Vow  ->  NAO ACHEI
 44859  Hiram na puso  ->  NAO ACHEI
-249565  The Good Daughter  ->  NAO ACHEI
+249565  The Good Daughter  ->  5 episodios
 58236  The Pioneer Woman  ->  NAO ACHEI
 62485  Tooned!  ->  NAO ACHEI
 62288  Heartless  ->  NAO ACHEI
@@ -30487,7 +30487,7 @@ LISTA DAS SERIES PROCURADAS
 239406  Frontiers of Flight  ->  NAO ACHEI
 59271  Muquiranas  ->  24 episodios
 213502  Show da Virada  ->  NAO ACHEI
-57311  Preamar  ->  NAO ACHEI
+57311  Preamar  ->  13 episodios
 55388  Myf Warhurst's Nice  ->  NAO ACHEI
 63605  Aus Liebe zum Sport  ->  NAO ACHEI
 46396  Sporting Nation  ->  NAO ACHEI
@@ -30583,7 +30583,7 @@ LISTA DAS SERIES PROCURADAS
 46504  MeatEater  ->  NAO ACHEI
 46443  Moyers & Company  ->  NAO ACHEI
 57980  MyMusic  ->  NAO ACHEI
-54613  Cachito do Céu  ->  NAO ACHEI
+54613  Cachito do Céu  ->  110 episodios
 51497  Pilvede all  ->  NAO ACHEI
 62836  Unternehmen Kummerkasten  ->  NAO ACHEI
 30852  Seeta Aur Geeta  ->  NAO ACHEI
@@ -30652,7 +30652,7 @@ LISTA DAS SERIES PROCURADAS
 57320  Hyvät ja huonot uutiset  ->  NAO ACHEI
 271403  Kalbim 4 Mevsim  ->  NAO ACHEI
 45408  Kathy  ->  NAO ACHEI
-44840  Mob City  ->  NAO ACHEI
+44840  Mob City  ->  6 episodios
 44182  Leave It to Bryan  ->  NAO ACHEI
 46178  Mulheres Ricas  ->  NAO ACHEI
 59026  Obese: A Year to Save My Life  ->  NAO ACHEI
