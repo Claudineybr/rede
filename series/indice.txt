@@ -20533,7 +20533,7 @@ LISTA DAS SERIES PROCURADAS
 273971  Parable  ->  NAO ACHEI
 4870  The Real Seachange  ->  NAO ACHEI
 104806  Sendung ohne Namen  ->  NAO ACHEI
-7869  Os Pinguins de Madagascar  ->  NAO ACHEI
+7869  Os Pinguins de Madagascar  ->  148 episodios
 4910  The Wendy Williams Experience  ->  NAO ACHEI
 3261  What a Year  ->  NAO ACHEI
 54133  Al-andaleeb hikayt shaab  ->  NAO ACHEI
@@ -20635,7 +20635,7 @@ LISTA DAS SERIES PROCURADAS
 63077  Zwei Engel für Amor  ->  NAO ACHEI
 5561  Rich Bride, Poor Bride  ->  NAO ACHEI
 8155  Tank Overhaul  ->  NAO ACHEI
-1215  Californication  ->  NAO ACHEI
+1215  Californication  ->  84 episodios
 14914  Everyday Edisons  ->  NAO ACHEI
 29563  Floors, Doors & Windows  ->  NAO ACHEI
 7089  Head Case  ->  NAO ACHEI
@@ -20711,7 +20711,7 @@ LISTA DAS SERIES PROCURADAS
 30044  Love Ride  ->  NAO ACHEI
 28578  My Life for Sale  ->  NAO ACHEI
 5768  Paradise City  ->  NAO ACHEI
-4920  Damages  ->  NAO ACHEI
+4920  Damages  ->  59 episodios
 28402  Destination Tennis  ->  NAO ACHEI
 3550  In the Grid  ->  NAO ACHEI
 48104  ITV Play of the Week  ->  NAO ACHEI
@@ -20887,8 +20887,8 @@ LISTA DAS SERIES PROCURADAS
 41574  Raccontami  ->  NAO ACHEI
 1210  Sana maulit muli  ->  NAO ACHEI
 54562  Velmi krehké vztahy  ->  NAO ACHEI
-1404  Chuck  ->  NAO ACHEI
-7235  Testemunha Ocular  ->  NAO ACHEI
+1404  Chuck  ->  91 episodios
+7235  Testemunha Ocular  ->  62 episodios
 128137  Filmgeschichte(n) aus Österreich  ->  NAO ACHEI
 322788  Hierzuland  ->  NAO ACHEI
 12533  1000 Lugares para Conhecer Antes de Morrer  ->  NAO ACHEI
@@ -20896,7 +20896,7 @@ LISTA DAS SERIES PROCURADAS
 14880  Little Britain USA  ->  NAO ACHEI
 252203  Hele historien  ->  NAO ACHEI
 83960  Un flic  ->  NAO ACHEI
-77238  Kamen Rider - O Cavaleiro Dragão  ->  NAO ACHEI
+77238  Kamen Rider - O Cavaleiro Dragão  ->  40 episodios
 54263  Da mo fang  ->  NAO ACHEI
 33723  Fables of La Fontaine  ->  NAO ACHEI
 40685  Fashion Star  ->  NAO ACHEI
@@ -21350,7 +21350,7 @@ LISTA DAS SERIES PROCURADAS
 30632  EarthPulse  ->  NAO ACHEI
 271280  Heute in Europa  ->  NAO ACHEI
 16525  Night Head Genesis  ->  NAO ACHEI
-3902  Shaun, o Carneiro  ->  NAO ACHEI
+3902  Shaun, o Carneiro  ->  150 episodios
 85460  Tutsak  ->  NAO ACHEI
 56567  Umizaru Evolution  ->  NAO ACHEI
 255109  Unsere Farm in Afrika  ->  NAO ACHEI
