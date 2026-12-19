@@ -53619,7 +53619,7 @@ LISTA DAS SERIES PROCURADAS
 108320  Dark Polo Gang - La serie  ->  NAO ACHEI
 111086  Bad Boys e Bilionários: Índia  ->  NAO ACHEI
 109293  Sing On!  ->  NAO ACHEI
-229153  Capitão Fall  ->  NAO ACHEI
+229153  Capitão Fall  ->  10 episodios
 327414  Monkey Wrench  ->  NAO ACHEI
 206547  Celebrity Karaoke Club  ->  NAO ACHEI
 217913  Spiraling  ->  NAO ACHEI
@@ -53830,7 +53830,7 @@ LISTA DAS SERIES PROCURADAS
 212210  You Bet Your Life with Jay Leno  ->  NAO ACHEI
 104194  Bob Marley: Legacy  ->  NAO ACHEI
 43005  Web Zeroes  ->  NAO ACHEI
-211684  The Walking Dead: Daryl Dixon  ->  NAO ACHEI
+211684  The Walking Dead: Daryl Dixon  ->  19 episodios
 155054  Kaun Banegi Shikharwati  ->  NAO ACHEI
 305131  2 für 300  ->  NAO ACHEI
 210128  Amningsrummet  ->  NAO ACHEI
@@ -53840,14 +53840,14 @@ LISTA DAS SERIES PROCURADAS
 108671  Karsten og Leif  ->  NAO ACHEI
 110128  Haute Dog  ->  NAO ACHEI
 137917  Wild West Chronicles  ->  NAO ACHEI
-221300  Fubar  ->  NAO ACHEI
+221300  Fubar  ->  16 episodios
 125761  Oppa Keki  ->  NAO ACHEI
 196856  Come Dance with Me  ->  NAO ACHEI
 334382  A Cobertura  ->  NAO ACHEI
 134141  Conta-me  ->  NAO ACHEI
 106524  MIU404  ->  NAO ACHEI
 224958  Sammy e Raj: Viajantes do Tempo  ->  NAO ACHEI
-212196  A Ex-mulher  ->  NAO ACHEI
+212196  A Ex-mulher  ->  8 episodios
 340076  Dirty Tony  ->  NAO ACHEI
 155073  Tell Me More with Kelly Corrigan  ->  NAO ACHEI
 110749  Além do Som  ->  NAO ACHEI
@@ -53947,7 +53947,7 @@ LISTA DAS SERIES PROCURADAS
 111834  Sereno - O Panda Zen  ->  NAO ACHEI
 329446  Protective Custody  ->  NAO ACHEI
 328216  Irregardlessly Trish  ->  NAO ACHEI
-116887  Exterminadores do Além  ->  NAO ACHEI
+116887  Exterminadores do Além  ->  10 episodios
 127424  Alma  ->  9 episodios
 255693  Dot Conner: Webtective  ->  NAO ACHEI
 110176  Dra. Sandra Lee: Consulta a Distância  ->  NAO ACHEI
@@ -53963,7 +53963,7 @@ LISTA DAS SERIES PROCURADAS
 112156  Top Secret Videos  ->  NAO ACHEI
 112291  My Big Italian Adventure  ->  NAO ACHEI
 113206  Behind Every Man  ->  NAO ACHEI
-116793  Deserto Selvagem  ->  NAO ACHEI
+116793  Deserto Selvagem  ->  3 episodios
 111988  McGraw Ave  ->  NAO ACHEI
 110371  Wixoss Diva(A)Live  ->  NAO ACHEI
 218067  Monsters Across America  ->  NAO ACHEI
@@ -53993,7 +53993,7 @@ LISTA DAS SERIES PROCURADAS
 110608  Amor - Distância  ->  NAO ACHEI
 258124  Danny Go!  ->  NAO ACHEI
 124162  Tesoros de la tele  ->  NAO ACHEI
-205715  Gen V  ->  NAO ACHEI
+205715  Gen V  ->  16 episodios
 66427  9 meses con Samanta  ->  NAO ACHEI
 86083  La vida con Samanta  ->  NAO ACHEI
 312284  Linnea Quigley's Paranormal Truth  ->  NAO ACHEI
@@ -54188,9 +54188,9 @@ LISTA DAS SERIES PROCURADAS
 117030  Ursinhos em Curso  ->  NAO ACHEI
 340965  Suction Cup Man  ->  NAO ACHEI
 249295  Smaashhing Simmba  ->  NAO ACHEI
-108291  Snowdrop  ->  NAO ACHEI
-114899  O Clube  ->  NAO ACHEI
-225180  Samurai de Olhos Azuis  ->  NAO ACHEI
+108291  Snowdrop  ->  16 episodios
+114899  O Clube  ->  23 episodios
+225180  Samurai de Olhos Azuis  ->  8 episodios
 105714  Scott's Vacation House Rules  ->  NAO ACHEI
 113794  Big Dating  ->  NAO ACHEI
 111822  The Hot Daga  ->  NAO ACHEI
@@ -54202,11 +54202,11 @@ LISTA DAS SERIES PROCURADAS
 112164  Aunty Donna: Barraco da Diversão  ->  NAO ACHEI
 126870  A Série  ->  NAO ACHEI
 112994  Texas 6  ->  NAO ACHEI
-195930  O Submarino  ->  NAO ACHEI
+195930  O Submarino  ->  7 episodios
 102849  Hapi ang buhay  ->  NAO ACHEI
 133620  O Mundo de Karma  ->  NAO ACHEI
 243880  For the Love of Pets  ->  NAO ACHEI
-114992  Vida de Madereiro  ->  NAO ACHEI
+114992  Vida de Madereiro  ->  18 episodios
 323651  Quijotes del siglo XXI  ->  NAO ACHEI
 113816  Story 9 Months Ki  ->  NAO ACHEI
 127226  Minnet av ett brott  ->  NAO ACHEI
@@ -54260,13 +54260,13 @@ LISTA DAS SERIES PROCURADAS
 228416  Cat Hospital  ->  NAO ACHEI
 112149  Empires of New York  ->  NAO ACHEI
 197193  The Reckoning  ->  NAO ACHEI
-229183  Todo Mundo Ama Diamantes  ->  NAO ACHEI
+229183  Todo Mundo Ama Diamantes  ->  8 episodios
 280054  My Pride  ->  NAO ACHEI
 261903  Swearnet Studios  ->  NAO ACHEI
 327113  Tamasha with Harsha  ->  NAO ACHEI
 113266  Kaatelal & Sons  ->  NAO ACHEI
 333874  Ana Cristina  ->  NAO ACHEI
-111894  Anos-luz  ->  NAO ACHEI
+111894  Anos-luz  ->  8 episodios
 112241  Reputation Rehab  ->  NAO ACHEI
 70624  Fratelli di Crozza  ->  NAO ACHEI
 109222  Soul America  ->  NAO ACHEI
@@ -54277,7 +54277,7 @@ LISTA DAS SERIES PROCURADAS
 127062  Chegar a Casa  ->  NAO ACHEI
 211561  Imlie  ->  NAO ACHEI
 195988  Peek Zoo  ->  NAO ACHEI
-112314  Arquivo 81  ->  NAO ACHEI
+112314  Arquivo 81  ->  8 episodios
 240532  Inside the Masters of Dirt  ->  NAO ACHEI
 139499  Over grænsen  ->  NAO ACHEI
 60337  Fazenda de Verão  ->  NAO ACHEI
@@ -54373,7 +54373,7 @@ LISTA DAS SERIES PROCURADAS
 113026  Terapie sdílením  ->  NAO ACHEI
 216886  Mayflies  ->  NAO ACHEI
 114429  Food Fantasies  ->  NAO ACHEI
-157221  O Meu Pai é um Caçador de Recompensas!  ->  NAO ACHEI
+157221  O Meu Pai é um Caçador de Recompensas!  ->  19 episodios
 111784  De Anderhalve Meter Show  ->  NAO ACHEI
 127839  Top Chef Amateurs  ->  NAO ACHEI
 121271  This Is MY House  ->  NAO ACHEI
@@ -54431,7 +54431,7 @@ LISTA DAS SERIES PROCURADAS
 222221  The Cats That Rule the World  ->  NAO ACHEI
 116893  Miski Takiy  ->  NAO ACHEI
 112240  Searching for Superhuman  ->  NAO ACHEI
-132380  Tom Swift  ->  NAO ACHEI
+132380  Tom Swift  ->  10 episodios
 245731  De tafel van K3  ->  NAO ACHEI
 305048  Forgiven  ->  NAO ACHEI
 114271  Music's Greatest Mysteries  ->  NAO ACHEI
@@ -54536,7 +54536,7 @@ LISTA DAS SERIES PROCURADAS
 303733  Dulum zemlje  ->  NAO ACHEI
 135104  Nem a Gente Janta  ->  NAO ACHEI
 113829  Hvor ligger Løkken?  ->  NAO ACHEI
-250988  House of Guinness  ->  NAO ACHEI
+250988  House of Guinness  ->  8 episodios
 203242  Ninja of the Rockies  ->  NAO ACHEI
 196371  Super Geek Heroes  ->  NAO ACHEI
 111880  Taskmaster NZ  ->  NAO ACHEI
@@ -54568,7 +54568,7 @@ LISTA DAS SERIES PROCURADAS
 133858  Mein Freund das Ekel  ->  NAO ACHEI
 115957  A Batalha dos Piores Cozinheiros: Em Pratos Limpos  ->  NAO ACHEI
 114175  Isteri Misteri  ->  NAO ACHEI
-134955  Condo Ladies  ->  NAO ACHEI
+134955  Condo Ladies  ->  7 episodios
 107336  Power Trip: the Story of Energy  ->  NAO ACHEI
 201129  Axmo Deus  ->  NAO ACHEI
 91448  Rewind with Samina Peerzada  ->  NAO ACHEI
