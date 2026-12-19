@@ -15425,7 +15425,7 @@ LISTA DAS SERIES PROCURADAS
 11391  Memory Bank  ->  NAO ACHEI
 91577  My z konce sveta  ->  NAO ACHEI
 48420  Najwazniejszy dzien zycia  ->  NAO ACHEI
-1600  Manual de Sobrevivência Escolar do Ned  ->  NAO ACHEI
+1600  Manual de Sobrevivência Escolar do Ned  ->  54 episodios
 24254  No Exit  ->  NAO ACHEI
 81901  On the Edge  ->  NAO ACHEI
 104909  Ramón y Cajal  ->  NAO ACHEI
@@ -15493,7 +15493,7 @@ LISTA DAS SERIES PROCURADAS
 66758  Gut gefragt ist halb gewonnen  ->  NAO ACHEI
 117167  Den halve sandhed  ->  NAO ACHEI
 29848  Head 2 Toe  ->  NAO ACHEI
-255  Hi Hi Puffy AmiYumi  ->  NAO ACHEI
+255  Hi Hi Puffy AmiYumi  ->  39 episodios
 117865  Iron Chef America: Battle of the Masters  ->  NAO ACHEI
 29063  The Jazz Age  ->  NAO ACHEI
 21981  Just for Laughs  ->  NAO ACHEI
@@ -15656,7 +15656,7 @@ LISTA DAS SERIES PROCURADAS
 24537  The Carnforth Practice  ->  NAO ACHEI
 41472  Changing Your World  ->  NAO ACHEI
 158383  Cokoladne sanje  ->  NAO ACHEI
-216228  The Days  ->  NAO ACHEI
+216228  The Days  ->  8 episodios
 17549  Diplodo  ->  NAO ACHEI
 26152  Dwell  ->  NAO ACHEI
 46351  Everyday  ->  NAO ACHEI
@@ -15785,7 +15785,7 @@ LISTA DAS SERIES PROCURADAS
 158538  Zoo Cup  ->  NAO ACHEI
 118192  Zoo Olympics  ->  NAO ACHEI
 10504  ALF's Hit Talk Show  ->  NAO ACHEI
-82452  Avatar: A Lenda de Aang  ->  NAO ACHEI
+82452  Avatar: A Lenda de Aang  ->  15 episodios
 747  Lads Army  ->  NAO ACHEI
 121516  Bananas  ->  NAO ACHEI
 10698  CMT Crossroads  ->  NAO ACHEI
@@ -15853,14 +15853,14 @@ LISTA DAS SERIES PROCURADAS
 4246  Mal Encarnado  ->  NAO ACHEI
 255613  Eyes: Controle de Risco  ->  NAO ACHEI
 11085  Fire Me... Please  ->  NAO ACHEI
-1720  A Mansão Foster para Amigos Imaginários  ->  NAO ACHEI
+1720  A Mansão Foster para Amigos Imaginários  ->  76 episodios
 21619  Going Bananas  ->  NAO ACHEI
 8106  Homes Under the Hammer  ->  NAO ACHEI
 23371  House Invaders  ->  NAO ACHEI
 10146  I Wanna Date a Race Car Driver  ->  NAO ACHEI
 302529  Kajsas ko  ->  NAO ACHEI
 9105  The Keith Barret Show  ->  NAO ACHEI
-446  A Vida e Aventuras de Juniper Lee  ->  NAO ACHEI
+446  A Vida e Aventuras de Juniper Lee  ->  40 episodios
 28804  Maneater  ->  NAO ACHEI
 40772  Niedrig und Kuhnt - Kommissare ermitteln  ->  NAO ACHEI
 1919  Silversun  ->  NAO ACHEI
@@ -15918,9 +15918,9 @@ LISTA DAS SERIES PROCURADAS
 46703  The Queen's Traitor  ->  NAO ACHEI
 231552  State of Emergency  ->  NAO ACHEI
 2590  Stroker and Hoop  ->  NAO ACHEI
-4392  Amor Imenso  ->  NAO ACHEI
+4392  Amor Imenso  ->  53 episodios
 9137  Gana la verde  ->  NAO ACHEI
-47663  The Ark  ->  NAO ACHEI
+47663  The Ark  ->  23 episodios
 6948  BattleField Detectives  ->  NAO ACHEI
 33452  Dappledown Farm  ->  NAO ACHEI
 34752  Decisive Battles  ->  NAO ACHEI
@@ -16280,7 +16280,7 @@ LISTA DAS SERIES PROCURADAS
 327934  Two Women  ->  NAO ACHEI
 60792  Alle Hunde lieben Theobald  ->  NAO ACHEI
 80989  Alle machen Musik  ->  NAO ACHEI
-123925  Anna  ->  NAO ACHEI
+123925  Anna  ->  6 episodios
 296878  Babalou  ->  NAO ACHEI
 11140  Battle for Ozzfest  ->  NAO ACHEI
 81070  Bettkantengeschichten  ->  NAO ACHEI
