@@ -26604,7 +26604,7 @@ LISTA DAS SERIES PROCURADAS
 41342  Giallo club - Invito al poliziesco  ->  NAO ACHEI
 19790  Weekend World  ->  NAO ACHEI
 208627  Agenda  ->  NAO ACHEI
-33907  Downton Abbey  ->  NAO ACHEI
+33907  Downton Abbey  ->  55 episodios
 31843  Panday Kids  ->  NAO ACHEI
 34418  1 Girl 5 Gays  ->  NAO ACHEI
 31892  Gordon's Great Escape  ->  NAO ACHEI
@@ -26617,7 +26617,7 @@ LISTA DAS SERIES PROCURADAS
 32838  Squatters  ->  NAO ACHEI
 30202  The Eric Barker Half-Hour  ->  NAO ACHEI
 32709  Mike & Molly: Um Casal de Peso  ->  126 episodios
-40064  Black Dynamite  ->  NAO ACHEI
+40064  Black Dynamite  ->  19 episodios
 68674  Doctori de mame  ->  NAO ACHEI
 56858  Five Star Insider  ->  NAO ACHEI
 209005  Indigo no yoru  ->  NAO ACHEI
@@ -26666,7 +26666,7 @@ LISTA DAS SERIES PROCURADAS
 35724  Rare Anatomy  ->  NAO ACHEI
 37248  Road Warriors  ->  NAO ACHEI
 29695  Sex: How to Do Everything  ->  NAO ACHEI
-97083  The Circle  ->  NAO ACHEI
+97083  The Circle  ->  90 episodios
 37376  The Estate We're In  ->  NAO ACHEI
 30829  The Love School  ->  NAO ACHEI
 31769  The Truth About Crime  ->  NAO ACHEI
@@ -26679,7 +26679,7 @@ LISTA DAS SERIES PROCURADAS
 32412  Minute to Win It  ->  NAO ACHEI
 25679  Orangutan Diary  ->  NAO ACHEI
 32815  Raising Hope  ->  88 episodios
-35299  Supah Ninjas  ->  NAO ACHEI
+35299  Supah Ninjas  ->  37 episodios
 32757  Running Wilde  ->  NAO ACHEI
 106729  Das große Los  ->  NAO ACHEI
 253539  Die Stunde der Stars  ->  NAO ACHEI
@@ -26724,7 +26724,7 @@ LISTA DAS SERIES PROCURADAS
 302050  Savage Wild  ->  NAO ACHEI
 1226  Mr. Conductor's Thomas Tales  ->  NAO ACHEI
 32351  Ugly Americans  ->  NAO ACHEI
-31109  Ben 10: Supremacia Alienígena  ->  NAO ACHEI
+31109  Ben 10: Supremacia Alienígena  ->  52 episodios
 53711  Iljimae: O Ladrão Fantasma  ->  NAO ACHEI
 39022  Is It Possible?  ->  NAO ACHEI
 35823  Kid Pitch  ->  NAO ACHEI
@@ -26762,7 +26762,7 @@ LISTA DAS SERIES PROCURADAS
 82563  World's Most Expensive Rides  ->  NAO ACHEI
 85305  A Vida Alheia  ->  NAO ACHEI
 33273  Love/Hate  ->  NAO ACHEI
-33623  Os Vingadores: Os Super-Heróis Mais Poderosos da Terra  ->  NAO ACHEI
+33623  Os Vingadores: Os Super-Heróis Mais Poderosos da Terra  ->  51 episodios
 29199  First Love, Second Chance  ->  NAO ACHEI
 44515  KING 5 News  ->  NAO ACHEI
 30745  My Kitchen Rules  ->  NAO ACHEI
@@ -26787,7 +26787,7 @@ LISTA DAS SERIES PROCURADAS
 41780  Little Krishna  ->  NAO ACHEI
 38080  Out of the Frying Pan  ->  NAO ACHEI
 295842  Outa-Space!  ->  NAO ACHEI
-220932  Unseen  ->  NAO ACHEI
+220932  Unseen  ->  12 episodios
 37342  XXS  ->  NAO ACHEI
 45658  Metal Hurlant Chronicles  ->  6 episodios
 45696  Future Food  ->  NAO ACHEI
@@ -26882,7 +26882,7 @@ LISTA DAS SERIES PROCURADAS
 25396  De TV Kantine  ->  NAO ACHEI
 37042  Hints  ->  NAO ACHEI
 32916  Malparida  ->  NAO ACHEI
-32608  Alienígenas do Passado  ->  NAO ACHEI
+32608  Alienígenas do Passado  ->  195 episodios
 81206  D.I.E. Detektive im Einsatz  ->  NAO ACHEI
 201354  Das 100.000 Euro-Haus  ->  NAO ACHEI
 158006  Deutschlands Küsten  ->  NAO ACHEI
@@ -26986,7 +26986,7 @@ LISTA DAS SERIES PROCURADAS
 33052  Bert the Conqueror  ->  NAO ACHEI
 81533  Faszination Leben  ->  NAO ACHEI
 32551  Jersey Couture  ->  NAO ACHEI
-18123  Scooby-Doo! Mistério S/A  ->  NAO ACHEI
+18123  Scooby-Doo! Mistério S/A  ->  52 episodios
 5440  The Lampies  ->  NAO ACHEI
 36160  Weird or What?  ->  NAO ACHEI
 35194  C'è posta per te  ->  NAO ACHEI
@@ -27080,7 +27080,7 @@ LISTA DAS SERIES PROCURADAS
 38136  Art of Germany  ->  NAO ACHEI
 35322  Usta usta  ->  NAO ACHEI
 28335  At Your Service, Ltd.  ->  NAO ACHEI
-32997  Dual Survival  ->  NAO ACHEI
+32997  Dual Survival  ->  86 episodios
 40200  Rock N' Roll Fantasy Camp  ->  NAO ACHEI
 33889  Goin' Country  ->  NAO ACHEI
 33108  Boston Med  ->  NAO ACHEI
@@ -27171,7 +27171,7 @@ LISTA DAS SERIES PROCURADAS
 88948  Edinburgh or Bust  ->  NAO ACHEI
 25617  Hey Brian!  ->  NAO ACHEI
 41625  Judith Lucy's Spiritual Journey  ->  NAO ACHEI
-32955  A Mulher Perfeita  ->  NAO ACHEI
+32955  A Mulher Perfeita  ->  70 episodios
 200688  Maternidade  ->  NAO ACHEI
 205747  Voo Directo  ->  NAO ACHEI
 194679  3, 2, 1... keins! - Das Oli-Quiz  ->  NAO ACHEI
@@ -27313,7 +27313,7 @@ LISTA DAS SERIES PROCURADAS
 325985  Rock statt Rente! Das Beste kommt zum Schluss  ->  NAO ACHEI
 29011  Air Force Afghanistan  ->  NAO ACHEI
 34298  Hardcover Mysteries  ->  NAO ACHEI
-32200  Criminal Minds: Suspect Behavior  ->  NAO ACHEI
+32200  Criminal Minds: Suspect Behavior  ->  13 episodios
 34906  Eco Company  ->  NAO ACHEI
 153679  La leçon de musique de Jean-François Zygel  ->  NAO ACHEI
 33004  Australian Families of Crime  ->  NAO ACHEI
@@ -27378,7 +27378,7 @@ LISTA DAS SERIES PROCURADAS
 33769  Totally Tracked Down  ->  NAO ACHEI
 72535  Ultimate Weapons  ->  NAO ACHEI
 135967  Ojo por ojo  ->  NAO ACHEI
-32315  Titã Simbiônico  ->  NAO ACHEI
+32315  Titã Simbiônico  ->  20 episodios
 46262  Doutora Brinquedos  ->  NAO ACHEI
 31132  Apenas um Show  ->  492 episodios
 36970  So You Wanna Be...  ->  NAO ACHEI
@@ -27416,7 +27416,7 @@ LISTA DAS SERIES PROCURADAS
 34639  XIII: The Series  ->  26 episodios
 42747  Flipping Vegas  ->  NAO ACHEI
 36480  Wild Nights  ->  NAO ACHEI
-39957  Perception: Truques da Mente  ->  NAO ACHEI
+39957  Perception: Truques da Mente  ->  38 episodios
 321820  Death Row Dates  ->  NAO ACHEI
 37562  Fatal Attractions  ->  NAO ACHEI
 33994  Benidorm Bastards  ->  NAO ACHEI
@@ -27516,7 +27516,7 @@ LISTA DAS SERIES PROCURADAS
 202465  Penthouse 5-0  ->  NAO ACHEI
 316416  The Sunday Drama  ->  NAO ACHEI
 54999  Uusi päivä  ->  NAO ACHEI
-40351  Lanterna Verde: A Série Animada  ->  NAO ACHEI
+40351  Lanterna Verde: A Série Animada  ->  26 episodios
 34929  Ebert Presents: At the Movies  ->  NAO ACHEI
 31817  The Steve Katsos Show  ->  NAO ACHEI
 86345  Cheetah Kingdom  ->  NAO ACHEI
@@ -27547,7 +27547,7 @@ LISTA DAS SERIES PROCURADAS
 39518  Minha Babá é Uma Vampira  ->  27 episodios
 296615  El convidat  ->  NAO ACHEI
 26232  Live! Dick Clark Presents  ->  NAO ACHEI
-271855  Sandokan  ->  NAO ACHEI
+271855  Sandokan  ->  8 episodios
 34253  The Rob Brydon Show  ->  NAO ACHEI
 35339  Alcatraz  ->  13 episodios
 34905  Pearlie  ->  NAO ACHEI
@@ -27555,7 +27555,7 @@ LISTA DAS SERIES PROCURADAS
 74343  Gol & Gincu: The Series  ->  NAO ACHEI
 50966  To kanali ton paranomon  ->  NAO ACHEI
 32752  Eagleheart  ->  NAO ACHEI
-276643  Film Club  ->  NAO ACHEI
+276643  Film Club  ->  6 episodios
 34939  Ma's Roadhouse  ->  NAO ACHEI
 215618  The Resistance  ->  NAO ACHEI
 246494  Tit for Tat  ->  NAO ACHEI
