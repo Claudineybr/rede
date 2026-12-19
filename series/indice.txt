@@ -19512,7 +19512,7 @@ LISTA DAS SERIES PROCURADAS
 9049  Crésus  ->  NAO ACHEI
 10695  The Complete Guide to Parenting  ->  NAO ACHEI
 4925  Fight School  ->  NAO ACHEI
-214160  Found  ->  NAO ACHEI
+214160  Found  ->  34 episodios
 25103  FutureWeapons  ->  NAO ACHEI
 54924  I geitonia mas  ->  NAO ACHEI
 41660  Gore-Tex Outdoor Adventures  ->  NAO ACHEI
@@ -19740,7 +19740,7 @@ LISTA DAS SERIES PROCURADAS
 37438  Heart of a Poet  ->  NAO ACHEI
 130934  My Kind of Town  ->  NAO ACHEI
 25580  Women on Top  ->  NAO ACHEI
-4619  Blade: A Série  ->  NAO ACHEI
+4619  Blade: A Série  ->  12 episodios
 83478  Daybreak  ->  10 episodios
 313404  Te tengo en salsa  ->  NAO ACHEI
 116272  Las vírgenes de la cumbia  ->  NAO ACHEI
@@ -19787,7 +19787,7 @@ LISTA DAS SERIES PROCURADAS
 250097  Ruhrpott-Schnauzen  ->  NAO ACHEI
 24544  Hollywood Babylon  ->  NAO ACHEI
 4892  10 Items or Less  ->  NAO ACHEI
-34415  The Killing - Além de um Crime  ->  NAO ACHEI
+34415  The Killing - Além de um Crime  ->  44 episodios
 23829  Totally Football  ->  NAO ACHEI
 41657  Every Woman  ->  NAO ACHEI
 46133  Scherzi a parte  ->  NAO ACHEI
@@ -19810,7 +19810,7 @@ LISTA DAS SERIES PROCURADAS
 22990  Hollywood Heat  ->  NAO ACHEI
 11060  Late Edition with Wolf Blitzer  ->  NAO ACHEI
 205591  Payback  ->  NAO ACHEI
-120998  Poker Face  ->  NAO ACHEI
+120998  Poker Face  ->  22 episodios
 1991  Rachael Ray  ->  NAO ACHEI
 5284  Reliable Sources  ->  NAO ACHEI
 9702  Yankeeography  ->  NAO ACHEI
@@ -20083,7 +20083,7 @@ LISTA DAS SERIES PROCURADAS
 21662  Play TV  ->  NAO ACHEI
 20293  Star!Daily  ->  NAO ACHEI
 53770  Allra mest tecknat  ->  NAO ACHEI
-3787  Chaotic  ->  NAO ACHEI
+3787  Chaotic  ->  66 episodios
 23449  Fuse Get Malled Tour  ->  NAO ACHEI
 12905  The Inn Chef  ->  NAO ACHEI
 17506  Alergia Monstra  ->  NAO ACHEI
@@ -20173,7 +20173,7 @@ LISTA DAS SERIES PROCURADAS
 158499  Ein Doc für alle Felle  ->  NAO ACHEI
 40666  Eisbär, Affe & Co.  ->  NAO ACHEI
 231513  Elegidos  ->  NAO ACHEI
-218137  Full Swing  ->  NAO ACHEI
+218137  Full Swing  ->  16 episodios
 1292  How Do They Do It?  ->  NAO ACHEI
 120492  Ich trage einen großen Namen  ->  NAO ACHEI
 103997  Kaffee oder Tee?  ->  NAO ACHEI
@@ -20217,7 +20217,7 @@ LISTA DAS SERIES PROCURADAS
 5024  Os Vegetais  ->  NAO ACHEI
 27002  Who's Got Jokes?  ->  NAO ACHEI
 6343  Força Secreta  ->  22 episodios
-8624  Eastbound & Down  ->  NAO ACHEI
+8624  Eastbound & Down  ->  29 episodios
 28955  Buildings That Shaped Britain  ->  NAO ACHEI
 24540  Corkscrewed: The Wrath of Grapes  ->  NAO ACHEI
 20923  Dogtown  ->  NAO ACHEI
