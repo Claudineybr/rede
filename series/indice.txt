@@ -13510,8 +13510,8 @@ LISTA DAS SERIES PROCURADAS
 59380  Handu pumpulla  ->  NAO ACHEI
 13547  Lazer Tag Academy  ->  NAO ACHEI
 38294  Life's Too Short  ->  NAO ACHEI
-321958  Line of Fire  ->  NAO ACHEI
-472  Megas XLR  ->  NAO ACHEI
+321958  Line of Fire  ->  6 episodios
+472  Megas XLR  ->  26 episodios
 16442  Luisa Fernanda  ->  NAO ACHEI
 39967  Lyric Cafe  ->  NAO ACHEI
 35506  Makeover Mamas  ->  NAO ACHEI
@@ -13574,11 +13574,11 @@ LISTA DAS SERIES PROCURADAS
 136321  L'adieu  ->  NAO ACHEI
 10573  Rupert  ->  NAO ACHEI
 331  America's Next Top Model  ->  NAO ACHEI
-11190  Os Cavaleiros da Arábia  ->  NAO ACHEI
+11190  Os Cavaleiros da Arábia  ->  12 episodios
 216280  Art of the Western World  ->  NAO ACHEI
 146400  De bende van Wim  ->  NAO ACHEI
 29104  Born to Diva  ->  NAO ACHEI
-2038  Drake & Josh  ->  NAO ACHEI
+2038  Drake & Josh  ->  57 episodios
 81573  Flieg, Opa, flieg!  ->  NAO ACHEI
 10974  Greeks on the Roof  ->  NAO ACHEI
 107469  Horska sluzba  ->  NAO ACHEI
@@ -13740,7 +13740,7 @@ LISTA DAS SERIES PROCURADAS
 13857  Photon  ->  NAO ACHEI
 48789  Pogranicze w ogniu  ->  NAO ACHEI
 299191  Protagonistas de la fama  ->  NAO ACHEI
-201697  El refugio  ->  NAO ACHEI
+201697  El refugio  ->  6 episodios
 1696  Rock Me, Baby  ->  NAO ACHEI
 239948  Rompeportones  ->  NAO ACHEI
 315235  Rosalia  ->  NAO ACHEI
@@ -13802,7 +13802,7 @@ LISTA DAS SERIES PROCURADAS
 11982  Max e Ruby  ->  NAO ACHEI
 102385  Media naranja  ->  NAO ACHEI
 9819  The Mullets  ->  NAO ACHEI
-206285  Nacho  ->  NAO ACHEI
+206285  Nacho  ->  8 episodios
 1994  Alfinetadas  ->  NAO ACHEI
 55022  Ota ja omista  ->  NAO ACHEI
 27261  Outer Spaces  ->  NAO ACHEI
@@ -13817,7 +13817,7 @@ LISTA DAS SERIES PROCURADAS
 15287  Saan ka man naroroon  ->  NAO ACHEI
 57740  Sana mania  ->  NAO ACHEI
 78091  The Secret Life of Kids  ->  NAO ACHEI
-104699  Shaman King  ->  NAO ACHEI
+104699  Shaman King  ->  52 episodios
 12911  Summer's Best  ->  NAO ACHEI
 2626  Sunday Night Sex Show  ->  NAO ACHEI
 61757  Taller mecánico  ->  NAO ACHEI
@@ -13868,7 +13868,7 @@ LISTA DAS SERIES PROCURADAS
 269  One Tree Hill: Lances da Vida  ->  187 episodios
 38961  El paseo de la gracia de Dios  ->  NAO ACHEI
 38905  Piel  ->  NAO ACHEI
-12961  Rubi  ->  NAO ACHEI
+12961  Rubi  ->  115 episodios
 8706  Sana ay ikaw na nga  ->  NAO ACHEI
 118576  Die Schöneberger Show  ->  NAO ACHEI
 20260  Uma Cidade Devastada  ->  NAO ACHEI
@@ -14044,7 +14044,7 @@ LISTA DAS SERIES PROCURADAS
 404  Fimbles  ->  NAO ACHEI
 12973  Francoeur  ->  NAO ACHEI
 332125  Greg le millionnaire  ->  NAO ACHEI
-91540  Ilha Rá-Tim-Bum  ->  NAO ACHEI
+91540  Ilha Rá-Tim-Bum  ->  52 episodios
 6174  Isidingo  ->  NAO ACHEI
 2699  Japanorama  ->  NAO ACHEI
 104763  Juan y Manuela  ->  NAO ACHEI
@@ -14052,7 +14052,7 @@ LISTA DAS SERIES PROCURADAS
 22770  Lo + plus  ->  NAO ACHEI
 60393  The Main Event  ->  NAO ACHEI
 94812  Mamma mía  ->  NAO ACHEI
-16684  Mariana da Noite  ->  NAO ACHEI
+16684  Mariana da Noite  ->  135 episodios
 16338  Mirada de mujer: El regreso  ->  NAO ACHEI
 79637  Mission: Eureka  ->  NAO ACHEI
 14973  The More You Know  ->  NAO ACHEI
@@ -14177,7 +14177,7 @@ LISTA DAS SERIES PROCURADAS
 8396  S Club Search  ->  NAO ACHEI
 45156  Amores de Mercado  ->  NAO ACHEI
 244812  Ask ve Gurur  ->  NAO ACHEI
-216  Duck Dodgers  ->  NAO ACHEI
+216  Duck Dodgers  ->  33 episodios
 44246  Going a Bundle  ->  NAO ACHEI
 24596  The Home Front  ->  NAO ACHEI
 129466  Intervilles  ->  NAO ACHEI
@@ -14353,11 +14353,11 @@ LISTA DAS SERIES PROCURADAS
 35955  Video & Arcade Top 10  ->  NAO ACHEI
 27545  Locusts and Wild Honey  ->  NAO ACHEI
 237419  Amalia  ->  NAO ACHEI
-211125  Amanhecer  ->  NAO ACHEI
+211125  Amanhecer  ->  150 episodios
 310065  Amor a domicilio, la comedia  ->  NAO ACHEI
 215388  Amor a la plancha  ->  NAO ACHEI
 154198  Ángel de la guarda, mi dulce compañía  ->  NAO ACHEI
-228421  Average Joe  ->  NAO ACHEI
+228421  Average Joe  ->  18 episodios
 259741  Bollo, bries en bondgenoten  ->  NAO ACHEI
 252356  Brand New Towkay  ->  NAO ACHEI
 30602  Carrots  ->  NAO ACHEI
