@@ -31887,7 +31887,7 @@ LISTA DAS SERIES PROCURADAS
 60976  Buenas noches y Buenafuente  ->  NAO ACHEI
 49394  Kuba Wojewódzki  ->  NAO ACHEI
 56938  Move It Mob Style  ->  NAO ACHEI
-40403  Miss XV  ->  NAO ACHEI
+40403  Miss XV  ->  120 episodios
 222189  The Willow Bend Mystery  ->  NAO ACHEI
 38015  The Seasons with Alan Titchmarsh  ->  NAO ACHEI
 46648  True Detective  ->  24 episodios
@@ -31973,7 +31973,7 @@ LISTA DAS SERIES PROCURADAS
 65095  Dangerous Grounds  ->  NAO ACHEI
 50668  Armed & Ready  ->  NAO ACHEI
 52028  Dokter Tinus  ->  NAO ACHEI
-60556  Fome de Loba  ->  NAO ACHEI
+60556  Fome de Loba  ->  33 episodios
 44929  The GC  ->  NAO ACHEI
 80912  Paula und die wilden Tiere  ->  NAO ACHEI
 81400  Precht  ->  NAO ACHEI
@@ -32179,7 +32179,7 @@ LISTA DAS SERIES PROCURADAS
 280248  Daryl  ->  NAO ACHEI
 33166  Gears and Tears  ->  NAO ACHEI
 38740  Life in a Cottage Garden with Carol Klein  ->  NAO ACHEI
-46995  Motorcity  ->  NAO ACHEI
+46995  Motorcity  ->  20 episodios
 44593  Pac-Man e as Aventuras Fantasmagóricas  ->  52 episodios
 43237  The Lizzie Bennet Diaries  ->  NAO ACHEI
 82564  Jerusalem: The Making of a Holy City  ->  NAO ACHEI
@@ -32241,7 +32241,7 @@ LISTA DAS SERIES PROCURADAS
 44728  Big Ang  ->  NAO ACHEI
 55052  Hounds  ->  NAO ACHEI
 68776  King of the Nerds  ->  NAO ACHEI
-126501  How to Be a Carioca  ->  NAO ACHEI
+126501  How to Be a Carioca  ->  6 episodios
 44130  A Poem Is...  ->  NAO ACHEI
 71178  Heroes of the North  ->  NAO ACHEI
 44132  The Time I...  ->  NAO ACHEI
@@ -32559,7 +32559,7 @@ LISTA DAS SERIES PROCURADAS
 64846  Diggers  ->  NAO ACHEI
 61365  Lazy Company  ->  NAO ACHEI
 70515  The Partner  ->  NAO ACHEI
-64872  SAF3 - Força de Resgate  ->  NAO ACHEI
+64872  SAF3 - Força de Resgate  ->  20 episodios
 49008  Axe Cop  ->  NAO ACHEI
 59634  Great Continental Railway Journeys  ->  NAO ACHEI
 308971  Mujeres en la historia  ->  NAO ACHEI
@@ -32673,17 +32673,17 @@ LISTA DAS SERIES PROCURADAS
 62310  Space Racers  ->  NAO ACHEI
 50234  Dia Ayu  ->  NAO ACHEI
 69754  Subat  ->  NAO ACHEI
-59659  Halt and Catch Fire  ->  NAO ACHEI
+59659  Halt and Catch Fire  ->  40 episodios
 57276  TURN: Os Espiões de Washington  ->  40 episodios
 46733  Married to Medicine  ->  NAO ACHEI
 60762  The New Atlanta  ->  NAO ACHEI
-46028  Garota Conhece o Mundo  ->  NAO ACHEI
+46028  Garota Conhece o Mundo  ->  60 episodios
 55726  Mankind Decoded  ->  NAO ACHEI
 58188  Mamãe Instantânea  ->  NAO ACHEI
 70777  The Gorburger Show  ->  NAO ACHEI
 58729  Great Night Out  ->  NAO ACHEI
 62019  Uncle  ->  NAO ACHEI
-46994  Slugterrâneo  ->  NAO ACHEI
+46994  Slugterrâneo  ->  54 episodios
 88849  Questo nostro amore  ->  NAO ACHEI
 74908  Construções no Alasca  ->  NAO ACHEI
 246360  Between Jupiter and Mars  ->  NAO ACHEI
@@ -32692,7 +32692,7 @@ LISTA DAS SERIES PROCURADAS
 50087  Amnesia  ->  NAO ACHEI
 55772  In the Kitchen with Stefano Faita  ->  NAO ACHEI
 52264  NFL Rush Zone  ->  NAO ACHEI
-58593  Uma Alma, Duas Caras  ->  NAO ACHEI
+58593  Uma Alma, Duas Caras  ->  10 episodios
 45115  Maldição de Amor  ->  NAO ACHEI
 341928  Let's Do Christmas with Gino & Mel  ->  NAO ACHEI
 59540  Taste in Translation  ->  NAO ACHEI
