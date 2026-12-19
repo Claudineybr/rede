@@ -8265,7 +8265,7 @@ LISTA DAS SERIES PROCURADAS
 56568  Nanà  ->  NAO ACHEI
 45567  Pets: Part of the Family  ->  NAO ACHEI
 5575  Up and Coming  ->  NAO ACHEI
-16140  Abigail  ->  NAO ACHEI
+16140  Abigail  ->  257 episodios
 101799  Laços de Amor  ->  NAO ACHEI
 156345  Al derecho y al Derbez  ->  NAO ACHEI
 12992  Alcançar Uma Estrela II  ->  NAO ACHEI
@@ -8276,7 +8276,7 @@ LISTA DAS SERIES PROCURADAS
 42867  Baila conmigo  ->  NAO ACHEI
 87672  Bendita mentira  ->  NAO ACHEI
 90856  Besos prohibidos  ->  NAO ACHEI
-12813  Camila  ->  NAO ACHEI
+12813  Camila  ->  90 episodios
 309737  Canción de amor  ->  NAO ACHEI
 73299  Canavial de Paixões  ->  NAO ACHEI
 310516  Confidente de secundaria  ->  NAO ACHEI
@@ -8333,10 +8333,10 @@ LISTA DAS SERIES PROCURADAS
 23979  Star for a Night  ->  NAO ACHEI
 63048  Die Sternbergs - Ärzte, Brüder, Leidenschaften  ->  NAO ACHEI
 14523  StreetMate  ->  NAO ACHEI
-117584  Sigo Te Amando  ->  NAO ACHEI
+117584  Sigo Te Amando  ->  30 episodios
 216500  Tres destinos  ->  NAO ACHEI
 88831  Tu y yo  ->  NAO ACHEI
-4184  A Usurpadora  ->  NAO ACHEI
+4184  A Usurpadora  ->  102 episodios
 201038  Verónica: El rostro del amor  ->  NAO ACHEI
 532  Watercolour Challenge  ->  NAO ACHEI
 11690  Em Busca de Watership Down  ->  NAO ACHEI
@@ -8437,7 +8437,7 @@ LISTA DAS SERIES PROCURADAS
 216496  Brigade des mineurs  ->  NAO ACHEI
 211485  El camino secreto  ->  NAO ACHEI
 215619  Commandant X  ->  NAO ACHEI
-12859  Ambição  ->  NAO ACHEI
+12859  Ambição  ->  82 episodios
 18051  Déjame vivir  ->  NAO ACHEI
 96962  Désiré Lafarge  ->  NAO ACHEI
 314465  Extraños caminos del amor  ->  NAO ACHEI
@@ -8507,7 +8507,7 @@ LISTA DAS SERIES PROCURADAS
 328557  Black Silk  ->  NAO ACHEI
 11226  The Bob Morrison Show  ->  NAO ACHEI
 99833  A Brigada dos Sortilégios  ->  NAO ACHEI
-16961  Café com Aroma de Mulher  ->  NAO ACHEI
+16961  Café com Aroma de Mulher  ->  139 episodios
 220658  Cobardias  ->  NAO ACHEI
 216692  Crecer con papá  ->  NAO ACHEI
 2165  DIY SOS  ->  NAO ACHEI
@@ -8538,7 +8538,7 @@ LISTA DAS SERIES PROCURADAS
 15128  Buddy  ->  NAO ACHEI
 81126  Die Buschspringer  ->  NAO ACHEI
 305871  Countdown Revolution  ->  NAO ACHEI
-158308  Cristal  ->  NAO ACHEI
+158308  Cristal  ->  119 episodios
 79035  Darüber lacht die Welt  ->  NAO ACHEI
 294121  Deman  ->  NAO ACHEI
 74819  Die drei Klumberger  ->  NAO ACHEI
@@ -8682,7 +8682,7 @@ LISTA DAS SERIES PROCURADAS
 107019  De frente al sol  ->  NAO ACHEI
 113497  Les Deschiens  ->  NAO ACHEI
 23361  Dr Willoughby  ->  NAO ACHEI
-11144  Família Drácula  ->  NAO ACHEI
+11144  Família Drácula  ->  16 episodios
 403  Eureeka's Castle  ->  NAO ACHEI
 312741  Flor y canela  ->  NAO ACHEI
 40921  Der Forellenhof  ->  NAO ACHEI
@@ -9120,7 +9120,7 @@ LISTA DAS SERIES PROCURADAS
 125538  Fuera de serie  ->  NAO ACHEI
 41079  Hafenpolizei  ->  NAO ACHEI
 2758  Bandas Fabulosas  ->  NAO ACHEI
-46974  Max Steel  ->  NAO ACHEI
+46974  Max Steel  ->  52 episodios
 19331  Maximum Security  ->  NAO ACHEI
 3233  De Mol  ->  NAO ACHEI
 41094  Motown Live  ->  NAO ACHEI
@@ -9150,7 +9150,7 @@ LISTA DAS SERIES PROCURADAS
 48652  Room at the Top  ->  NAO ACHEI
 28051  Shopping City  ->  NAO ACHEI
 3288  A Turma do Fim de Semana  ->  NAO ACHEI
-126914  With Love  ->  NAO ACHEI
+126914  With Love  ->  11 episodios
 11171  You Wrote It, You Watch It  ->  NAO ACHEI
 113095  Australia: Eye of the Storm  ->  NAO ACHEI
 195252  Mesto Anatol  ->  NAO ACHEI
