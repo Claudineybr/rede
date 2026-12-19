@@ -74091,7 +74091,7 @@ LISTA DAS SERIES PROCURADAS
 340370  Stacey Dooley's Australia: Off the Beaten Track  ->  NAO ACHEI
 339379  Griff Across the Alps  ->  NAO ACHEI
 341897  The Tommy Archive  ->  NAO ACHEI
-341600  Os 12 Jogos de Natal de Salish  ->  NAO ACHEI
+341600  Os 12 Jogos de Natal de Salish  ->  7 episodios
 339251  MaeBee  ->  NAO ACHEI
 340836  Dil Ki Bewafaiyaan  ->  NAO ACHEI
 340694  Journal deluxe  ->  NAO ACHEI
@@ -74216,7 +74216,7 @@ LISTA DAS SERIES PROCURADAS
 336955  Happy Jack  ->  NAO ACHEI
 337395  Baddies USA Chapter 3  ->  NAO ACHEI
 342304  90 Day: Florida  ->  NAO ACHEI
-340784  The Jigsaw Puzzle Murder  ->  NAO ACHEI
+340784  The Jigsaw Puzzle Murder  ->  2 episodios
 198966  Martínez y hermanos  ->  NAO ACHEI
 342003  Pushpak Vimaan  ->  NAO ACHEI
 325819  Game of Glory  ->  NAO ACHEI
@@ -74269,7 +74269,7 @@ LISTA DAS SERIES PROCURADAS
 330059  AI, Decoded  ->  NAO ACHEI
 336128  Selfmade Sisters  ->  NAO ACHEI
 336133  De Narsisters  ->  NAO ACHEI
-334629  Love Is Blind: South Africa  ->  NAO ACHEI
+334629  Love Is Blind: South Africa  ->  8 episodios
 113456  Kopen Zonder Kijken  ->  NAO ACHEI
 50288  Hatha Waladna  ->  NAO ACHEI
 337425  I nissernes tjeneste  ->  NAO ACHEI
@@ -74497,8 +74497,8 @@ LISTA DAS SERIES PROCURADAS
 84058  A Comédia da Vida Privada  ->  NAO ACHEI
 12970  Two Women, One Road  ->  NAO ACHEI
 156692  Wynne and Penkovsky  ->  NAO ACHEI
-12703  Amigos para Sempre  ->  NAO ACHEI
-16138  A Dama de Rosa  ->  NAO ACHEI
+12703  Amigos para Sempre  ->  220 episodios
+16138  A Dama de Rosa  ->  116 episodios
 201431  Let Me Love You  ->  NAO ACHEI
 107055  Além do Horizonte  ->  NAO ACHEI
 326498  The Shadow of Desire  ->  NAO ACHEI
@@ -74513,7 +74513,7 @@ LISTA DAS SERIES PROCURADAS
 207321  The Beach House  ->  NAO ACHEI
 47  Chaves  ->  275 episodios
 826  NBC Nightly News with Tom Llamas  ->  NAO ACHEI
-15277  Abraça-me Muito Forte  ->  NAO ACHEI
+15277  Abraça-me Muito Forte  ->  135 episodios
 16286  Betty, a Feia  ->  194 episodios
 36990  Dangerous Relationship  ->  NAO ACHEI
 40895  Sincerely Yours in Cold Blood  ->  NAO ACHEI
@@ -74835,7 +74835,7 @@ LISTA DAS SERIES PROCURADAS
 51891  Hugo the Jungle Animal  ->  NAO ACHEI
 13792  Moomins  ->  NAO ACHEI
 88560  Carandiru, Outras Histórias  ->  NAO ACHEI
-158158  Prova de Amor  ->  NAO ACHEI
+158158  Prova de Amor  ->  229 episodios
 39855  Sex & More  ->  NAO ACHEI
 4650  Caçadores de Dragões  ->  NAO ACHEI
 6924  Show do Tom  ->  NAO ACHEI
@@ -74857,7 +74857,7 @@ LISTA DAS SERIES PROCURADAS
 36414  Village Green  ->  NAO ACHEI
 35112  Guardian of Souls  ->  NAO ACHEI
 58876  Selva dos Montes  ->  NAO ACHEI
-158240  Cidadão Brasileiro  ->  NAO ACHEI
+158240  Cidadão Brasileiro  ->  212 episodios
 9173  Purple & Brown  ->  NAO ACHEI
 57310  Filhos do Carnaval  ->  NAO ACHEI
 63493  Love on Lake Garda  ->  NAO ACHEI
@@ -74903,7 +74903,7 @@ LISTA DAS SERIES PROCURADAS
 2343  Inspector Lewis  ->  NAO ACHEI
 235009  Men Don't Cry  ->  NAO ACHEI
 94023  Spaced out  ->  NAO ACHEI
-7821  Chaves em Desenho Animado  ->  NAO ACHEI
+7821  Chaves em Desenho Animado  ->  133 episodios
 96454  Papa Luciani: O Sorriso De Deus  ->  NAO ACHEI
 91955  Loopdidoo  ->  NAO ACHEI
 19716  House of Anubis  ->  NAO ACHEI
@@ -74944,12 +74944,12 @@ LISTA DAS SERIES PROCURADAS
 51270  10th Commandment  ->  NAO ACHEI
 14773  Paris Contra o Crime  ->  NAO ACHEI
 97787  The Lake  ->  NAO ACHEI
-92999  Bauhaus - A New Era  ->  NAO ACHEI
-97609  Perdida  ->  NAO ACHEI
+92999  Bauhaus - A New Era  ->  6 episodios
+97609  Perdida  ->  11 episodios
 327820  The Adventures of Dodo  ->  NAO ACHEI
 95612  Namorado de Natal  ->  12 episodios
-96348  O Segredo do Templo  ->  NAO ACHEI
-88240  Serviço Secreto  ->  NAO ACHEI
+96348  O Segredo do Templo  ->  16 episodios
+88240  Serviço Secreto  ->  24 episodios
 88016  A La Carte  ->  NAO ACHEI
 95347  The Schouwendam 12  ->  NAO ACHEI
 97005  Amesterdão em chamas  ->  NAO ACHEI
