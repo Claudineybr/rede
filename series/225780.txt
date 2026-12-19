@@ -1,0 +1,23 @@
+SERIE: Deadloch
+NUMERO DA SERIE: 225780
+===================================================================
+Episodios encontrados: 13
+
+SERVIDOR: shd8
+  Temporada 1 (7 episodios): 1-4, 6-8
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x1.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x2.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x3.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x4.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x6.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x7.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/1x8.mp4
+  Temporada 2 (6 episodios): 1-6
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x1.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x2.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x3.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x4.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x5.mp4
+    http://shd8.oneplayer.site/67i567uyh56r4tgyh54rteh45yhg465uhy456ju56l2q/SHD8/225780/2x6.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
