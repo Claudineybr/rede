@@ -23923,7 +23923,7 @@ LISTA DAS SERIES PROCURADAS
 7967  The Rachel Maddow Show  ->  NAO ACHEI
 5928  Surviving Suburbia  ->  NAO ACHEI
 30064  Mobsters  ->  NAO ACHEI
-18520  Sob Medida  ->  NAO ACHEI
+18520  Sob Medida  ->  78 episodios
 23923  Engine Room  ->  NAO ACHEI
 37386  G2G: Got to Go!  ->  NAO ACHEI
 8670  Holidays in the Danger Zone  ->  NAO ACHEI
@@ -24168,7 +24168,7 @@ LISTA DAS SERIES PROCURADAS
 30267  Moment of Luxury  ->  NAO ACHEI
 84431  Paul Panzers 33  ->  NAO ACHEI
 315151  G4  ->  NAO ACHEI
-18594  Isa TKM  ->  NAO ACHEI
+18594  Isa TKM  ->  105 episodios
 8487  Sports Soup  ->  NAO ACHEI
 15813  Bogan Pride  ->  NAO ACHEI
 17823  Emeril Green  ->  NAO ACHEI
@@ -24188,7 +24188,7 @@ LISTA DAS SERIES PROCURADAS
 137176  Life Bites  ->  NAO ACHEI
 25576  Twiggy's Frock Exchange  ->  NAO ACHEI
 48274  Hotel pod zyrafa i nosorozcem  ->  NAO ACHEI
-156441  The Fame Game  ->  NAO ACHEI
+156441  The Fame Game  ->  8 episodios
 26103  Hindsight  ->  NAO ACHEI
 17463  Kid vs. Kat  ->  NAO ACHEI
 28600  My Life in Food  ->  NAO ACHEI
@@ -24310,7 +24310,7 @@ LISTA DAS SERIES PROCURADAS
 32449  Roy  ->  NAO ACHEI
 11538  Cityline  ->  NAO ACHEI
 8607  Defying Gravity  ->  NAO ACHEI
-18779  Royal Pains  ->  NAO ACHEI
+18779  Royal Pains  ->  105 episodios
 296199  Destination Golf  ->  NAO ACHEI
 17937  Destino Paranormal  ->  NAO ACHEI
 15941  Inside Golf  ->  NAO ACHEI
@@ -24339,7 +24339,7 @@ LISTA DAS SERIES PROCURADAS
 17507  10 Coisas que Eu Odeio em Você  ->  NAO ACHEI
 17281  Brothers to Brutha  ->  NAO ACHEI
 26914  Cachito de mi corazón  ->  NAO ACHEI
-99654  18  ->  NAO ACHEI
+99654  18  ->  16 episodios
 18865  The IFC Media Project  ->  NAO ACHEI
 37732  Kriminálka Andel  ->  NAO ACHEI
 30782  The Legend of Neil  ->  NAO ACHEI
@@ -24425,7 +24425,7 @@ LISTA DAS SERIES PROCURADAS
 20512  Adventures in Booga Booga Land  ->  NAO ACHEI
 38198  Hot Stove  ->  NAO ACHEI
 39292  Agentes Libertinos  ->  NAO ACHEI
-209504  Maestro  ->  NAO ACHEI
+209504  Maestro  ->  19 episodios
 48127  Thursday Theatre  ->  NAO ACHEI
 194710  Black Book  ->  NAO ACHEI
 30904  BrzydUla  ->  NAO ACHEI
@@ -24474,7 +24474,7 @@ LISTA DAS SERIES PROCURADAS
 20404  Factory Floor with Marshall Brain  ->  NAO ACHEI
 24102  Half of Us  ->  NAO ACHEI
 38348  Crime Scene Wild  ->  NAO ACHEI
-135389  Revelação  ->  NAO ACHEI
+135389  Revelação  ->  163 episodios
 336641  Marta sempre, Marta tothora  ->  NAO ACHEI
 37887  Runaway Squad  ->  NAO ACHEI
 18632  Moving On  ->  NAO ACHEI
@@ -24532,7 +24532,7 @@ LISTA DAS SERIES PROCURADAS
 328641  Seize millions de jeunes  ->  NAO ACHEI
 313160  Fashion  ->  NAO ACHEI
 8497  Tool Academy  ->  NAO ACHEI
-32022  Ser Humano  ->  NAO ACHEI
+32022  Ser Humano  ->  26 episodios
 5449  Keith Lemon's Very Brilliant World Tour  ->  NAO ACHEI
 17486  Scrubs: Interns  ->  NAO ACHEI
 117081  Receita de Amor  ->  NAO ACHEI
