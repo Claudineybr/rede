@@ -1,0 +1,19 @@
+SERIE: Operação Maré Negra
+NUMERO DA SERIE: 128676
+===================================================================
+Episodios encontrados: 9
+
+SERVIDOR: shd7
+  Temporada 1 (4 episodios): 1-4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/1x1.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/1x2.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/1x3.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/1x4.mp4
+  Temporada 2 (5 episodios): 1-5
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/2x1.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/2x2.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/2x3.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/2x4.mp4
+    http://shd7.oneplayer.site/u657uy56y5r4tfg4r3eftg345tgy45hj456th45tjh456uj56ujhryz3/SHD7/128676/2x5.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
