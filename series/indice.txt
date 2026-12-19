@@ -24621,7 +24621,7 @@ LISTA DAS SERIES PROCURADAS
 100560  The Savage Eye  ->  NAO ACHEI
 7979  Caminho das Índias  ->  NAO ACHEI
 32094  Married Single Other  ->  NAO ACHEI
-258165  East of Eden  ->  NAO ACHEI
+258165  East of Eden  ->  7 episodios
 28211  Girls of FHM  ->  NAO ACHEI
 45925  Hanamaru Market  ->  NAO ACHEI
 36095  Trashy Girls  ->  NAO ACHEI
@@ -24632,7 +24632,7 @@ LISTA DAS SERIES PROCURADAS
 27689  De brekers  ->  NAO ACHEI
 19132  Cutting Ties  ->  NAO ACHEI
 91896  Diary of a Single Mom  ->  NAO ACHEI
-273247  The Lowdown  ->  NAO ACHEI
+273247  The Lowdown  ->  8 episodios
 21317  One Minute Wonders  ->  NAO ACHEI
 260757  Sin retorno  ->  NAO ACHEI
 24018  New York Confessions  ->  NAO ACHEI
@@ -24751,7 +24751,7 @@ LISTA DAS SERIES PROCURADAS
 5420  A Lenda de Garra Branca  ->  NAO ACHEI
 17610  NCIS: Los Angeles  ->  300 episodios
 27290  When Animals Strike  ->  NAO ACHEI
-75116  Stretch Armstrong e os Guerreiros Flex  ->  NAO ACHEI
+75116  Stretch Armstrong e os Guerreiros Flex  ->  21 episodios
 31275  How to Be Indie  ->  NAO ACHEI
 19825  Mystery Island  ->  NAO ACHEI
 27378  A Thousand Apologies  ->  NAO ACHEI
@@ -24790,7 +24790,7 @@ LISTA DAS SERIES PROCURADAS
 113296  Atom TV  ->  NAO ACHEI
 21207  Dogg After Dark  ->  NAO ACHEI
 16734  That Metal Show  ->  NAO ACHEI
-18856  Hawthorne  ->  NAO ACHEI
+18856  Hawthorne  ->  30 episodios
 77779  La hora de José Mota  ->  NAO ACHEI
 29570  Midlife Crisis  ->  NAO ACHEI
 73892  Soutmansland  ->  NAO ACHEI
@@ -24825,7 +24825,7 @@ LISTA DAS SERIES PROCURADAS
 41623  Tschuschen:Power  ->  NAO ACHEI
 8188  Young Person's Guide to History  ->  NAO ACHEI
 25584  Karl III  ->  NAO ACHEI
-21781  Esquadrão de Heróis  ->  NAO ACHEI
+21781  Esquadrão de Heróis  ->  52 episodios
 208620  Bermúdez  ->  NAO ACHEI
 38426  Kinderen voor kinderen  ->  NAO ACHEI
 58930  Driven by Vision  ->  NAO ACHEI
@@ -25031,7 +25031,7 @@ LISTA DAS SERIES PROCURADAS
 18548  Pitchmen  ->  NAO ACHEI
 35693  The Shift  ->  NAO ACHEI
 55706  Drama Queenz  ->  NAO ACHEI
-46759  Meu Amigãozão  ->  NAO ACHEI
+46759  Meu Amigãozão  ->  99 episodios
 250460  Life After  ->  NAO ACHEI
 27289  Played by Fame  ->  NAO ACHEI
 8483  Galacticast  ->  NAO ACHEI
@@ -25078,7 +25078,7 @@ LISTA DAS SERIES PROCURADAS
 49838  Begin Japanology  ->  NAO ACHEI
 41552  I (Almost) Got Away with It  ->  NAO ACHEI
 15550  Sleek Geeks  ->  NAO ACHEI
-18067  Os Incríveis Espiões  ->  NAO ACHEI
+18067  Os Incríveis Espiões  ->  52 episodios
 30704  Os Esquecidos  ->  NAO ACHEI
 291247  Thomas P.  ->  NAO ACHEI
 219809  Météo+  ->  NAO ACHEI
@@ -25194,7 +25194,7 @@ LISTA DAS SERIES PROCURADAS
 55399  Hushove  ->  NAO ACHEI
 35042  World Film Report  ->  NAO ACHEI
 38250  A'dam - E.V.A.  ->  NAO ACHEI
-18341  Sortilégio  ->  NAO ACHEI
+18341  Sortilégio  ->  90 episodios
 57633  Ancient Voices/Modern World  ->  NAO ACHEI
 49577  Benden Baba Olmaz  ->  NAO ACHEI
 15820  Draadstaal  ->  NAO ACHEI
@@ -25202,7 +25202,7 @@ LISTA DAS SERIES PROCURADAS
 25482  Personal Justice  ->  NAO ACHEI
 26217  Cool Tools  ->  NAO ACHEI
 18807  Obsessed  ->  NAO ACHEI
-18347  Community  ->  NAO ACHEI
+18347  Community  ->  110 episodios
 205602  Extrem schön! - Endlich ein neues Leben  ->  NAO ACHEI
 57421  Ihmebantu  ->  NAO ACHEI
 220530  Nepokojná láska  ->  NAO ACHEI
@@ -25236,7 +25236,7 @@ LISTA DAS SERIES PROCURADAS
 81525  Punklandia  ->  NAO ACHEI
 31169  Sex Rehab with Dr. Drew  ->  NAO ACHEI
 86084  Sicher ist sicher  ->  NAO ACHEI
-153282  Sisi  ->  NAO ACHEI
+153282  Sisi  ->  12 episodios
 34256  Teach: Tony Danza  ->  NAO ACHEI
 62577  90-60-90. Diario secreto de una adolescente  ->  NAO ACHEI
 22879  Beverly Hills Groomer  ->  NAO ACHEI
@@ -25345,7 +25345,7 @@ LISTA DAS SERIES PROCURADAS
 26255  Hollywood's Best Film Directors  ->  NAO ACHEI
 21784  Web Soup  ->  NAO ACHEI
 6538  Carte Blanche  ->  NAO ACHEI
-202662  Perfeito Coração  ->  NAO ACHEI
+202662  Perfeito Coração  ->  113 episodios
 98968  Salve-se Quem Puder  ->  NAO ACHEI
 13683  Sirkus Papukaija  ->  NAO ACHEI
 312370  The Wonderful Grand Band  ->  NAO ACHEI
@@ -25492,7 +25492,7 @@ LISTA DAS SERIES PROCURADAS
 323940  Nexos  ->  NAO ACHEI
 21597  Recruits  ->  NAO ACHEI
 11803  Fraidy, o Gato  ->  NAO ACHEI
-18352  O Show do Garfield  ->  NAO ACHEI
+18352  O Show do Garfield  ->  82 episodios
 271462  Wacky and Packy  ->  NAO ACHEI
 67439  Aftermath  ->  NAO ACHEI
 28103  Dol  ->  NAO ACHEI
@@ -25524,7 +25524,7 @@ LISTA DAS SERIES PROCURADAS
 39744  Live Nude Comedy  ->  NAO ACHEI
 21681  CTRL  ->  NAO ACHEI
 21659  My Antonio  ->  NAO ACHEI
-1426  Luther  ->  NAO ACHEI
+1426  Luther  ->  20 episodios
 32565  What Chilli Wants  ->  NAO ACHEI
 84456  Pension Schmidt  ->  NAO ACHEI
 33413  Big Lake  ->  NAO ACHEI
