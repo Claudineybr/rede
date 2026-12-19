@@ -7393,7 +7393,7 @@ LISTA DAS SERIES PROCURADAS
 158391  Salut les musclés  ->  NAO ACHEI
 158431  Seconde B  ->  NAO ACHEI
 33878  Sexton Blake  ->  NAO ACHEI
-72633  She's Gotta Have It  ->  NAO ACHEI
+72633  She's Gotta Have It  ->  19 episodios
 43561  Sofia e Constança  ->  NAO ACHEI
 3655  The George Michael Sports Machine  ->  NAO ACHEI
 35157  Sugar Hill  ->  NAO ACHEI
@@ -7448,7 +7448,7 @@ LISTA DAS SERIES PROCURADAS
 26006  Tropic  ->  NAO ACHEI
 13054  Way Out Games  ->  NAO ACHEI
 70299  The Zoo  ->  NAO ACHEI
-4784  Mulher-Aranha  ->  NAO ACHEI
+4784  Mulher-Aranha  ->  16 episodios
 10313  As Aventuras de Don Coyote e Sancho Panda  ->  NAO ACHEI
 10559  All Star Secrets  ->  NAO ACHEI
 10824  Anything for Money  ->  NAO ACHEI
@@ -7545,7 +7545,7 @@ LISTA DAS SERIES PROCURADAS
 337937  Park Ranger  ->  NAO ACHEI
 28653  Pass the Buck  ->  NAO ACHEI
 6764  Pay Cards!  ->  NAO ACHEI
-218521  Perfect Match  ->  NAO ACHEI
+218521  Perfect Match  ->  22 episodios
 8580  Personality  ->  NAO ACHEI
 13739  Phoenix Five  ->  NAO ACHEI
 319076  Pitfall  ->  NAO ACHEI
@@ -7638,7 +7638,7 @@ LISTA DAS SERIES PROCURADAS
 12856  Beggars and Choosers  ->  NAO ACHEI
 594  Higher Ground  ->  NAO ACHEI
 36020  Dubbelpion  ->  NAO ACHEI
-688  West Wing: Nos Bastidores do Poder  ->  NAO ACHEI
+688  West Wing: Nos Bastidores do Poder  ->  65 episodios
 329062  What If It's Raining  ->  NAO ACHEI
 235455  Animal Tales  ->  NAO ACHEI
 2042  Antiques Roadshow US  ->  NAO ACHEI
@@ -7743,7 +7743,7 @@ LISTA DAS SERIES PROCURADAS
 1965  The Mick Molloy Show  ->  NAO ACHEI
 11016  Hulk Hogan's Rock 'n' Wrestling  ->  NAO ACHEI
 330101  Sea Dragon  ->  NAO ACHEI
-1130  Surfista Prateado  ->  NAO ACHEI
+1130  Surfista Prateado  ->  13 episodios
 92879  Sky Dancers  ->  NAO ACHEI
 27750  Starlight Theatre  ->  NAO ACHEI
 41233  Die Trotzkis  ->  NAO ACHEI
@@ -7867,10 +7867,10 @@ LISTA DAS SERIES PROCURADAS
 229741  O Céu É de Todos  ->  NAO ACHEI
 10384  Shasta McNasty  ->  NAO ACHEI
 35215  Simon and the Witch  ->  NAO ACHEI
-3200  Mano a Mana  ->  NAO ACHEI
+3200  Mano a Mana  ->  65 episodios
 387  Bob Esponja  ->  581 episodios
 78147  Sally Hemings: Um Escândalo Americano  ->  NAO ACHEI
-10079  Homem-Aranha: Ação Sem Limites  ->  NAO ACHEI
+10079  Homem-Aranha: Ação Sem Limites  ->  13 episodios
 207462  Con toda el alma  ->  NAO ACHEI
 227244  O Feijão e o Sonho  ->  NAO ACHEI
 48077  Front Page Story  ->  NAO ACHEI
@@ -7910,7 +7910,7 @@ LISTA DAS SERIES PROCURADAS
 19032  Over Easy  ->  NAO ACHEI
 6960  A Perfect State  ->  NAO ACHEI
 248348  Queer Nation  ->  NAO ACHEI
-2855  Caçadora de Relíquias  ->  NAO ACHEI
+2855  Caçadora de Relíquias  ->  64 episodios
 23206  Showcase  ->  NAO ACHEI
 3506  Talk to Me  ->  NAO ACHEI
 12904  These Arms of Mine  ->  NAO ACHEI
@@ -7983,7 +7983,7 @@ LISTA DAS SERIES PROCURADAS
 46160  Barriga de Aluguel  ->  NAO ACHEI
 282649  Bel Ami  ->  NAO ACHEI
 48936  Wonderland  ->  NAO ACHEI
-45760  Bicho do Mato  ->  NAO ACHEI
+45760  Bicho do Mato  ->  211 episodios
 282839  O Bofe  ->  NAO ACHEI
 339398  O Bolha  ->  NAO ACHEI
 20074  Brasileiras e Brasileiros  ->  NAO ACHEI
@@ -8222,7 +8222,7 @@ LISTA DAS SERIES PROCURADAS
 12806  Laços de Amor  ->  NAO ACHEI
 249448  Louca Paixão  ->  NAO ACHEI
 28415  Love & Money  ->  NAO ACHEI
-115316  A Mentira  ->  NAO ACHEI
+115316  A Mentira  ->  100 episodios
 137906  Meu Pé de Laranja Lima  ->  NAO ACHEI
 227  The Mike O'Malley Show  ->  NAO ACHEI
 208648  El niño que vino del mar  ->  NAO ACHEI
