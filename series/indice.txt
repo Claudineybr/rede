@@ -9555,7 +9555,7 @@ LISTA DAS SERIES PROCURADAS
 31684  Voyage of the Unicorn  ->  NAO ACHEI
 285733  Alicia en el país de las mercancías  ->  NAO ACHEI
 275820  Mr. Wong  ->  NAO ACHEI
-128032  Sin límites  ->  NAO ACHEI
+128032  Sin límites  ->  6 episodios
 13679  Aaken ja Sakun kesäkeittiö  ->  NAO ACHEI
 33174  Atlantic Summer  ->  NAO ACHEI
 28663  Presenting Barry Morse  ->  NAO ACHEI
@@ -9707,7 +9707,7 @@ LISTA DAS SERIES PROCURADAS
 41086  Königlich Bayerisches Amtsgericht  ->  NAO ACHEI
 25480  De lachende scheerkwast  ->  NAO ACHEI
 38238  The Mail Story  ->  NAO ACHEI
-240667  One Day  ->  NAO ACHEI
+240667  One Day  ->  14 episodios
 95298  De paradijsvogels  ->  NAO ACHEI
 9538  Pig's Breakfast  ->  NAO ACHEI
 313373  Pobre juventud  ->  NAO ACHEI
@@ -9729,7 +9729,7 @@ LISTA DAS SERIES PROCURADAS
 106929  Dirty Movie  ->  NAO ACHEI
 339347  Dolce Vita  ->  NAO ACHEI
 313769  Fabian van Fallada  ->  NAO ACHEI
-34634  Gold Rush  ->  NAO ACHEI
+34634  Gold Rush  ->  276 episodios
 81653  Die Gäste des Felix Hechinger  ->  NAO ACHEI
 11999  Hampton Court  ->  NAO ACHEI
 63067  Kapitän Harmsen  ->  NAO ACHEI
@@ -9819,7 +9819,7 @@ LISTA DAS SERIES PROCURADAS
 34889  The Machine Gunners  ->  NAO ACHEI
 333659  La María  ->  NAO ACHEI
 7225  Merlin  ->  65 episodios
-75944  Mosaic  ->  NAO ACHEI
+75944  Mosaic  ->  6 episodios
 13996  The O-Zone  ->  NAO ACHEI
 337377  La potra zaina  ->  NAO ACHEI
 45849  The Teen Files  ->  NAO ACHEI
@@ -9895,7 +9895,7 @@ LISTA DAS SERIES PROCURADAS
 1477  Sheep na Cidade Grande  ->  NAO ACHEI
 11930  Time Gentlemen Please  ->  NAO ACHEI
 4928  The Tony Hancock Show  ->  NAO ACHEI
-4508  Projeto Zeta  ->  NAO ACHEI
+4508  Projeto Zeta  ->  26 episodios
 313529  La coscienza di Zeno  ->  NAO ACHEI
 87088  Le Grand Batre  ->  NAO ACHEI
 2227  The Adventures of Brigadier Wellington-Bull  ->  NAO ACHEI
@@ -10195,7 +10195,7 @@ LISTA DAS SERIES PROCURADAS
 221884  Histórias Insólitas  ->  NAO ACHEI
 101391  L'hiver d'un gentilhomme  ->  NAO ACHEI
 45378  I Can't Even Think Straight  ->  NAO ACHEI
-6396  Kassandra  ->  NAO ACHEI
+6396  Kassandra  ->  150 episodios
 82897  Liebesgeschichten  ->  NAO ACHEI
 29363  NBC Presents  ->  NAO ACHEI
 25289  On Common Ground  ->  NAO ACHEI
@@ -10211,7 +10211,7 @@ LISTA DAS SERIES PROCURADAS
 84461  Across the Board  ->  NAO ACHEI
 40429  Amantes de Luna Llena  ->  NAO ACHEI
 33851  American Journal  ->  NAO ACHEI
-12861  Amigas e Rivais  ->  NAO ACHEI
+12861  Amigas e Rivais  ->  185 episodios
 18707  Camera Three  ->  NAO ACHEI
 310794  The Collective  ->  NAO ACHEI
 37657  Go Fish  ->  NAO ACHEI
