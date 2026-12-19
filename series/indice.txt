@@ -17567,7 +17567,7 @@ LISTA DAS SERIES PROCURADAS
 62739  Das ist Stern schnuppe  ->  NAO ACHEI
 40995  Das kann ja heiter werden  ->  NAO ACHEI
 50726  Davetsiz Misafir  ->  NAO ACHEI
-73506  Dolunay  ->  NAO ACHEI
+73506  Dolunay  ->  81 episodios
 64001  Drei unter einer Decke  ->  NAO ACHEI
 57665  Drüben bei Lehmanns  ->  NAO ACHEI
 85358  Grappa  ->  NAO ACHEI
@@ -17584,7 +17584,7 @@ LISTA DAS SERIES PROCURADAS
 7934  Cash Cab  ->  NAO ACHEI
 7411  Celebrity Circus  ->  NAO ACHEI
 10244  The Chris Matthews Show  ->  NAO ACHEI
-4623  A Nova Escola do Imperador  ->  NAO ACHEI
+4623  A Nova Escola do Imperador  ->  88 episodios
 2311  The House of Venus Show  ->  NAO ACHEI
 17053  Kill Reality  ->  NAO ACHEI
 32182  MTV Jams  ->  NAO ACHEI
@@ -17604,7 +17604,7 @@ LISTA DAS SERIES PROCURADAS
 33767  ¡Mira quién baila!  ->  NAO ACHEI
 32206  Capri  ->  NAO ACHEI
 41073  Codice rosso  ->  NAO ACHEI
-3043  O Rato Esponja  ->  NAO ACHEI
+3043  O Rato Esponja  ->  7 episodios
 57218  Bombay Surprise  ->  NAO ACHEI
 128674  Caballo viejo  ->  NAO ACHEI
 41308  Cristina  ->  NAO ACHEI
@@ -17679,7 +17679,7 @@ LISTA DAS SERIES PROCURADAS
 25316  Crime Team  ->  NAO ACHEI
 12158  As Garotas da Mansão da Playboy  ->  NAO ACHEI
 27309  Going Hollywood  ->  NAO ACHEI
-83109  Medal of Honor  ->  NAO ACHEI
+83109  Medal of Honor  ->  8 episodios
 17054  Mind Your Own Business  ->  NAO ACHEI
 19998  Standby: Lights! Camera! Action!  ->  NAO ACHEI
 155329  Summer Season  ->  NAO ACHEI
@@ -17723,7 +17723,7 @@ LISTA DAS SERIES PROCURADAS
 135914  Arévalo y cia  ->  NAO ACHEI
 291320  Corazón de madre  ->  NAO ACHEI
 29852  The Festival  ->  NAO ACHEI
-16305  A Outra  ->  NAO ACHEI
+16305  A Outra  ->  89 episodios
 278496  L'ours Maturin et la famille Wallace  ->  NAO ACHEI
 114070  Presseclub  ->  NAO ACHEI
 208668  Submariners  ->  NAO ACHEI
@@ -17844,7 +17844,7 @@ LISTA DAS SERIES PROCURADAS
 106210  Lach mee met André  ->  NAO ACHEI
 3817  Em Busca do Vale Encantado  ->  NAO ACHEI
 34137  Megasztár  ->  NAO ACHEI
-111483  Meu Cunhado  ->  NAO ACHEI
+111483  Meu Cunhado  ->  38 episodios
 64130  Mitternachtsspitzen  ->  NAO ACHEI
 41142  Nicht von dieser Welt  ->  NAO ACHEI
 35707  Ninguém Como Tu  ->  NAO ACHEI
@@ -17998,7 +17998,7 @@ LISTA DAS SERIES PROCURADAS
 322996  Luda kuca  ->  NAO ACHEI
 41000  Märchen der Völker  ->  NAO ACHEI
 22777  Samen  ->  NAO ACHEI
-126787  Si nos dejan  ->  NAO ACHEI
+126787  Si nos dejan  ->  85 episodios
 59337  Histórias de Sempre  ->  NAO ACHEI
 11536  Une grenade avec ça?  ->  NAO ACHEI
 16108  Unreported World  ->  NAO ACHEI
@@ -18103,7 +18103,7 @@ LISTA DAS SERIES PROCURADAS
 57712  Zagrljaj  ->  NAO ACHEI
 10379  Fred o Coquinho e a Ilha das Frutas  ->  NAO ACHEI
 23197  The Reality Show  ->  NAO ACHEI
-218475  19/20  ->  NAO ACHEI
+218475  19/20  ->  13 episodios
 29763  7 sur 7  ->  NAO ACHEI
 20718  Barnei  ->  NAO ACHEI
 120926  Chanter la vie  ->  NAO ACHEI
@@ -18312,7 +18312,7 @@ LISTA DAS SERIES PROCURADAS
 12780  Ghost Trackers  ->  NAO ACHEI
 86900  På tur med Lars Monsen  ->  NAO ACHEI
 30149  Van Speijk  ->  NAO ACHEI
-47141  The Bridge  ->  NAO ACHEI
+47141  The Bridge  ->  26 episodios
 28867  Castle in the Country  ->  NAO ACHEI
 11613  Essex Wives  ->  NAO ACHEI
 14976  Independent Lens  ->  NAO ACHEI
@@ -18360,7 +18360,7 @@ LISTA DAS SERIES PROCURADAS
 219313  Bons Vizinhos  ->  NAO ACHEI
 219387  Camilo Em Sarilhos  ->  NAO ACHEI
 4298  Campus Ladies  ->  NAO ACHEI
-30958  Charlie e Lola  ->  NAO ACHEI
+30958  Charlie e Lola  ->  12 episodios
 25497  The Deadly Knowledge Show  ->  NAO ACHEI
 15762  Extreme Survival  ->  NAO ACHEI
 103699  A Ferreirinha  ->  NAO ACHEI
