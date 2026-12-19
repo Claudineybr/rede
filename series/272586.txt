@@ -1,0 +1,13 @@
+SERIE: Terra de Pecados
+NUMERO DA SERIE: 272586
+===================================================================
+Episodios encontrados: 4
+
+SERVIDOR: shd13
+  Temporada 1 (4 episodios): 1-4
+    http://shd13.oneplayer.site/SHD13/272586/1x1.mp4
+    http://shd13.oneplayer.site/SHD13/272586/1x2.mp4
+    http://shd13.oneplayer.site/SHD13/272586/1x3.mp4
+    http://shd13.oneplayer.site/SHD13/272586/1x4.mp4
+
+206/200 = o arquivo do episodio existe. 404 = nao existe.
