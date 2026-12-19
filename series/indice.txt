@@ -51732,7 +51732,7 @@ LISTA DAS SERIES PROCURADAS
 158660  Charity Shop Sue  ->  NAO ACHEI
 101853  The Bachelor Presents: Listen to Your Heart  ->  NAO ACHEI
 110525  Esperimento incredibile  ->  NAO ACHEI
-113985  Além da Margem  ->  NAO ACHEI
+113985  Além da Margem  ->  15 episodios
 245742  Wafa  ->  NAO ACHEI
 114652  Tailândia: Teste de Sobrevivência  ->  NAO ACHEI
 99637  Shobdo Jobdo  ->  NAO ACHEI
@@ -51810,7 +51810,7 @@ LISTA DAS SERIES PROCURADAS
 156942  Chivalry  ->  NAO ACHEI
 126003  Meerkat Manor: Rise of the Dynasty  ->  NAO ACHEI
 85820  Phil s'invite  ->  NAO ACHEI
-211698  Teto Para Dois  ->  NAO ACHEI
+211698  Teto Para Dois  ->  6 episodios
 110594  Delícias de Forno com Nadiya  ->  NAO ACHEI
 109330  Madagascar: Pequenos Selvagens  ->  26 episodios
 112063  Os poderosos  ->  NAO ACHEI
@@ -51866,7 +51866,7 @@ LISTA DAS SERIES PROCURADAS
 101183  Mix sonore  ->  NAO ACHEI
 99087  Scared Sims  ->  NAO ACHEI
 256318  House on Fire  ->  NAO ACHEI
-123084  Run the World  ->  NAO ACHEI
+123084  Run the World  ->  8 episodios
 133396  Na tvoey storone  ->  NAO ACHEI
 297484  Els meus pares  ->  NAO ACHEI
 127575  Mighty Little Bheem: Festival of Colors  ->  NAO ACHEI
@@ -51877,7 +51877,7 @@ LISTA DAS SERIES PROCURADAS
 43096  Assisted Living  ->  NAO ACHEI
 230935  The Wild Ones  ->  NAO ACHEI
 107651  Les Mecs  ->  NAO ACHEI
-120911  A Lista Terminal  ->  NAO ACHEI
+120911  A Lista Terminal  ->  16 episodios
 240499  Let's Glow - Die Make-Up Challenge  ->  NAO ACHEI
 119407  Bin ich schlauer als...?  ->  NAO ACHEI
 278283  Babies  ->  NAO ACHEI
@@ -51901,7 +51901,7 @@ LISTA DAS SERIES PROCURADAS
 48740  The Return  ->  NAO ACHEI
 225129  Kroppsspråk  ->  NAO ACHEI
 124394  Power Book III: Raising Kanan  ->  48 episodios
-119845  Power Book IV: Force  ->  NAO ACHEI
+119845  Power Book IV: Force  ->  30 episodios
 234099  Unsettled  ->  NAO ACHEI
 105175  Roadkill's Junkyard Gold  ->  NAO ACHEI
 288906  The Nature of Us  ->  NAO ACHEI
@@ -51979,7 +51979,7 @@ LISTA DAS SERIES PROCURADAS
 99305  HAIK  ->  NAO ACHEI
 225137  Verdens minste kommentatorboks  ->  NAO ACHEI
 137338  The Warring States Period  ->  NAO ACHEI
-127161  The Big Leap: O Grande Salto  ->  NAO ACHEI
+127161  The Big Leap: O Grande Salto  ->  11 episodios
 102051  Tirdy Works  ->  NAO ACHEI
 101252  Beef House  ->  NAO ACHEI
 196510  Gordon Ramsay's Future Food Stars  ->  NAO ACHEI
@@ -52063,7 +52063,7 @@ LISTA DAS SERIES PROCURADAS
 90990  Comedy Nights Bachao  ->  NAO ACHEI
 283084  Buck & Buddy  ->  NAO ACHEI
 116357  O Novo Retrô com Dan e Maureen  ->  NAO ACHEI
-146173  À Tona  ->  NAO ACHEI
+146173  À Tona  ->  8 episodios
 302434  Jens i villmarka  ->  NAO ACHEI
 73008  Joling & Gordon over de vloer  ->  NAO ACHEI
 110317  Mighty Express  ->  NAO ACHEI
@@ -52084,7 +52084,7 @@ LISTA DAS SERIES PROCURADAS
 99668  Haunting in the Heartland  ->  NAO ACHEI
 105324  Typical Spanish  ->  NAO ACHEI
 249750  Snakes & Ladders  ->  NAO ACHEI
-125438  A Família Radical: Maior e Melhor  ->  NAO ACHEI
+125438  A Família Radical: Maior e Melhor  ->  20 episodios
 301053  Zhe Zhe  ->  NAO ACHEI
 241114  Miss Austen  ->  NAO ACHEI
 224373  Irmãos Construtores e a Fábrica de Sonhos  ->  NAO ACHEI
@@ -52199,9 +52199,9 @@ LISTA DAS SERIES PROCURADAS
 102540  O Psiquiatra ao Lado  ->  8 episodios
 153528  Big Nate  ->  31 episodios
 102345  Rekruci  ->  NAO ACHEI
-118303  Minx: Uma Para Elas  ->  NAO ACHEI
+118303  Minx: Uma Para Elas  ->  8 episodios
 243384  Listing Jozi  ->  NAO ACHEI
-100349  Mulligan  ->  NAO ACHEI
+100349  Mulligan  ->  20 episodios
 63935  Les mystères de l'amour  ->  NAO ACHEI
 97282  YolanDa's Band Jam  ->  NAO ACHEI
 74640  Devil Lover  ->  NAO ACHEI
@@ -52256,14 +52256,14 @@ LISTA DAS SERIES PROCURADAS
 101461  Mellékhatás  ->  NAO ACHEI
 277654  Rikospaikka  ->  NAO ACHEI
 139473  Barulho Capital  ->  NAO ACHEI
-99747  Conversas entre Amigos  ->  NAO ACHEI
+99747  Conversas entre Amigos  ->  12 episodios
 100802  Por Dentro da Disney  ->  NAO ACHEI
 332770  Lampadino e Caramella nel Magiregno degli Zampa  ->  NAO ACHEI
 101540  I Promise  ->  NAO ACHEI
 273216  Political Deception  ->  NAO ACHEI
 102085  Brincando com Fogo  ->  59 episodios
 100904  Eurogames  ->  NAO ACHEI
-139686  Vocês Não Me Conhecem  ->  NAO ACHEI
+139686  Vocês Não Me Conhecem  ->  4 episodios
 120298  Leslie e Lyndsay: irmãs pra toda obra  ->  NAO ACHEI
 11763  Talk2  ->  NAO ACHEI
 96026  La Semaine des 4 Julie  ->  NAO ACHEI
@@ -52316,7 +52316,7 @@ LISTA DAS SERIES PROCURADAS
 129752  La tele o yo  ->  NAO ACHEI
 237390  Finny the Shark  ->  NAO ACHEI
 113172  Ab ins Kloster! - Rosenkranz statt Randale  ->  NAO ACHEI
-207878  Red Rose  ->  NAO ACHEI
+207878  Red Rose  ->  8 episodios
 119275  The Road to Dharma  ->  NAO ACHEI
 66052  Emigratis  ->  NAO ACHEI
 231904  Rubio alla ricerca del gusto perduto  ->  NAO ACHEI
@@ -52357,7 +52357,7 @@ LISTA DAS SERIES PROCURADAS
 231982  Kesisen Kültürler  ->  NAO ACHEI
 101948  Diários da Quarentena  ->  NAO ACHEI
 136793  Middle School Maddox  ->  NAO ACHEI
-126506  Smiling Friends  ->  NAO ACHEI
+126506  Smiling Friends  ->  25 episodios
 105634  Auto Posto  ->  NAO ACHEI
 105224  Defining Moments with OZY  ->  NAO ACHEI
 126564  Pretty Things  ->  NAO ACHEI
@@ -52488,9 +52488,9 @@ LISTA DAS SERIES PROCURADAS
 102246  Receita da Boa  ->  NAO ACHEI
 340648  Azhagu  ->  NAO ACHEI
 290092  Chinna Papa Periya Papa  ->  NAO ACHEI
-105849  Caminantes: A Trilha do Medo  ->  NAO ACHEI
+105849  Caminantes: A Trilha do Medo  ->  7 episodios
 58387  Wrestling from Marigold  ->  NAO ACHEI
-110935  A Bênção  ->  NAO ACHEI
+110935  A Bênção  ->  8 episodios
 127750  Virala genier  ->  NAO ACHEI
 317270  Minnale  ->  NAO ACHEI
 102768  Museums in Quarantine  ->  NAO ACHEI
@@ -52535,7 +52535,7 @@ LISTA DAS SERIES PROCURADAS
 332518  Voces on PBS  ->  NAO ACHEI
 157705  Nick Cope's Popcast  ->  NAO ACHEI
 205437  Viral Vignettes  ->  NAO ACHEI
-95782  Cidades Perdidas do Antigo Testamento com Albert Lin  ->  NAO ACHEI
+95782  Cidades Perdidas do Antigo Testamento com Albert Lin  ->  2 episodios
 78823  Awesome Animals  ->  NAO ACHEI
 91497  Hip Hop: The Songs That Shook America  ->  NAO ACHEI
 102435  Vivi e lascia vivere  ->  NAO ACHEI
