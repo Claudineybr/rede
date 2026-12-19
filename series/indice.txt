@@ -63958,7 +63958,7 @@ LISTA DAS SERIES PROCURADAS
 225138  ¿Es neta, Eva?  ->  NAO ACHEI
 279009  Chócalas Compayito  ->  NAO ACHEI
 229944  Lost Beasts Unearthed  ->  NAO ACHEI
-233051  Lutadores  ->  NAO ACHEI
+233051  Lutadores  ->  7 episodios
 236727  Dhartiputra Nandini  ->  NAO ACHEI
 238871  Browser Ballett  ->  NAO ACHEI
 233362  School Friends  ->  NAO ACHEI
@@ -64036,7 +64036,7 @@ LISTA DAS SERIES PROCURADAS
 234200  Pinches Momias  ->  NAO ACHEI
 260264  Pop Star Academy: KATSEYE  ->  NAO ACHEI
 235298  Secrets of Our Universe with Tim Peake  ->  NAO ACHEI
-215344  Predators  ->  NAO ACHEI
+215344  Predators  ->  5 episodios
 197946  Sweet Prison  ->  NAO ACHEI
 217363  Grandes Éxitos: Carretera, Gasolina y Verbena  ->  NAO ACHEI
 194984  Crime Patrol 2.0  ->  NAO ACHEI
@@ -64069,7 +64069,7 @@ LISTA DAS SERIES PROCURADAS
 234983  Taelgia  ->  NAO ACHEI
 218713  Tussen 4 buren  ->  NAO ACHEI
 231045  Paraiso blanco  ->  NAO ACHEI
-238755  Ah, o Natal...  ->  NAO ACHEI
+238755  Ah, o Natal...  ->  6 episodios
 243754  Love Island: All Stars  ->  NAO ACHEI
 232421  Gadeha  ->  NAO ACHEI
 210472  Storied Spaces  ->  NAO ACHEI
@@ -64361,13 +64361,13 @@ LISTA DAS SERIES PROCURADAS
 260732  Unhappy  ->  NAO ACHEI
 238693  Rainbow Rishta  ->  NAO ACHEI
 338957  Arte Info Plus  ->  NAO ACHEI
-236505  Mistérios da Fé  ->  NAO ACHEI
+236505  Mistérios da Fé  ->  4 episodios
 210402  Le Maître du Jeu  ->  NAO ACHEI
 236503  Crime Beat: Most Wanted  ->  NAO ACHEI
 236608  De La Calle  ->  NAO ACHEI
 238766  Temptation Island India  ->  NAO ACHEI
 249405  Fizzy and Suds  ->  NAO ACHEI
-236450  1670  ->  NAO ACHEI
+236450  1670  ->  24 episodios
 241146  For the Love of the Game: Towson Tigers  ->  NAO ACHEI
 235863  Le 20h de Ruquier  ->  NAO ACHEI
 245918  SSC  ->  NAO ACHEI
@@ -64432,7 +64432,7 @@ LISTA DAS SERIES PROCURADAS
 292478  Death of the Party  ->  NAO ACHEI
 302776  Kiez & Knete  ->  NAO ACHEI
 239897  Die Landtierärzte - 24/7 im Einsatz  ->  NAO ACHEI
-259453  Suits: L.A.  ->  NAO ACHEI
+259453  Suits: L.A.  ->  13 episodios
 237011  Dekhi Andekhi  ->  NAO ACHEI
 236019  Martin Matte en direct  ->  NAO ACHEI
 208439  Recht Naar De Gevangenis  ->  NAO ACHEI
@@ -64576,7 +64576,7 @@ LISTA DAS SERIES PROCURADAS
 271493  Kennedy, Sinatra and the Mafia  ->  NAO ACHEI
 282774  Homens de Honra  ->  NAO ACHEI
 239467  BhootMate  ->  NAO ACHEI
-91997  Pluto  ->  NAO ACHEI
+91997  Pluto  ->  8 episodios
 239144  Comedy Island Indonesia  ->  NAO ACHEI
 255199  Sports Wives  ->  NAO ACHEI
 341509  Paranormal Highway  ->  NAO ACHEI
@@ -64657,7 +64657,7 @@ LISTA DAS SERIES PROCURADAS
 256105  Exit Valley  ->  NAO ACHEI
 234373  James Martin's Spanish Adventure  ->  NAO ACHEI
 243784  Tweedy & Fluff  ->  NAO ACHEI
-240196  Ololade  ->  NAO ACHEI
+240196  Ololade  ->  6 episodios
 234731  Du å jag  ->  NAO ACHEI
 230397  Expedição Bahia: Extremos  ->  NAO ACHEI
 155178  Duelo de Mães  ->  NAO ACHEI
@@ -64780,7 +64780,7 @@ LISTA DAS SERIES PROCURADAS
 213079  Pet Caves  ->  NAO ACHEI
 241874  Mixmups  ->  NAO ACHEI
 115254  Splat & Harry  ->  NAO ACHEI
-239618  American Hostage  ->  NAO ACHEI
+239618  American Hostage  ->  8 episodios
 241441  Funky Town  ->  NAO ACHEI
 300349  Screaming Reels  ->  NAO ACHEI
 243292  The Funky Valley Show  ->  NAO ACHEI
@@ -64872,7 +64872,7 @@ LISTA DAS SERIES PROCURADAS
 210526  Keluang Man  ->  NAO ACHEI
 261213  Idiot  ->  NAO ACHEI
 238027  Bravo, tata!  ->  NAO ACHEI
-240558  King & Conqueror  ->  NAO ACHEI
+240558  King & Conqueror  ->  8 episodios
 239561  Kongen befaler julespesial  ->  NAO ACHEI
 306184  Divo o Muerto  ->  NAO ACHEI
 275303  Big Brother Knossi Edition  ->  NAO ACHEI
