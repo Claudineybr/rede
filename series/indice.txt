@@ -12348,7 +12348,7 @@ LISTA DAS SERIES PROCURADAS
 2580  Stargate Infinity  ->  NAO ACHEI
 402  Apesar de Tudo  ->  NAO ACHEI
 27019  The Strange Legacy of Cameron Cruz  ->  NAO ACHEI
-96608  The Stranger  ->  NAO ACHEI
+96608  The Stranger  ->  8 episodios
 91828  Sur la piste de Xapatan  ->  NAO ACHEI
 36748  Sípková Ruzenka  ->  NAO ACHEI
 28425  Laura the Prairie Girl  ->  NAO ACHEI
@@ -12425,14 +12425,14 @@ LISTA DAS SERIES PROCURADAS
 32864  Dinner Date  ->  NAO ACHEI
 316914  Divorciadas  ->  NAO ACHEI
 317830  El dolor de amar  ->  NAO ACHEI
-307423  Domenica Montero  ->  NAO ACHEI
+307423  Domenica Montero  ->  50 episodios
 326510  Don Bosco  ->  NAO ACHEI
 204270  Donde termina el camino  ->  NAO ACHEI
 14441  The Dotty Mack Show  ->  NAO ACHEI
 4323  DragonflyTV  ->  NAO ACHEI
 14562  The Drew Pearson Show  ->  NAO ACHEI
 32601  La duda  ->  NAO ACHEI
-12956  Duelo de pasiones  ->  NAO ACHEI
+12956  Duelo de pasiones  ->  125 episodios
 256422  La duquesa  ->  NAO ACHEI
 319157  Elena  ->  NAO ACHEI
 319168  Elisa  ->  NAO ACHEI
@@ -12652,7 +12652,7 @@ LISTA DAS SERIES PROCURADAS
 20590  Wudja? Cudja?  ->  NAO ACHEI
 34495  Atínale al precio  ->  NAO ACHEI
 127996  Bullerfnis  ->  NAO ACHEI
-35254  Castelo Rá-Tim-Bum  ->  NAO ACHEI
+35254  Castelo Rá-Tim-Bum  ->  91 episodios
 263354  A Closer Look  ->  NAO ACHEI
 47906  Come Back Lucy  ->  NAO ACHEI
 35688  Critter Gitters  ->  NAO ACHEI
@@ -12814,7 +12814,7 @@ LISTA DAS SERIES PROCURADAS
 63297  Der Andro-Jäger  ->  NAO ACHEI
 10470  Animal Jam  ->  NAO ACHEI
 65343  Die Anstalt - Zurück ins Leben  ->  NAO ACHEI
-670  Baby Looney Tunes  ->  NAO ACHEI
+670  Baby Looney Tunes  ->  103 episodios
 12053  Big Ideas  ->  NAO ACHEI
 90100  The Big Stage  ->  NAO ACHEI
 10082  The Caroline Rhea Show  ->  NAO ACHEI
@@ -12837,7 +12837,7 @@ LISTA DAS SERIES PROCURADAS
 38274  Najib en Julia  ->  NAO ACHEI
 41459  One-Hit Wonders  ->  NAO ACHEI
 6798  Academia  ->  NAO ACHEI
-90591  Pecado mortal  ->  NAO ACHEI
+90591  Pecado mortal  ->  176 episodios
 54273  Perforama  ->  NAO ACHEI
 3682  The Pitts  ->  NAO ACHEI
 12318  Point Blank  ->  NAO ACHEI
@@ -13095,7 +13095,7 @@ LISTA DAS SERIES PROCURADAS
 18709  NBC Television Opera Theatre  ->  NAO ACHEI
 335633  Rita Catita e o Ursinho Oops  ->  NAO ACHEI
 263139  1999  ->  NAO ACHEI
-201331  La noche más larga  ->  NAO ACHEI
+201331  La noche más larga  ->  6 episodios
 114391  O.J. - Alt for Norge  ->  NAO ACHEI
 43329  P.I.S. - Politiets indsatsstyrke  ->  NAO ACHEI
 244231  Paris dernière  ->  NAO ACHEI
@@ -13144,7 +13144,7 @@ LISTA DAS SERIES PROCURADAS
 9931  Celebrity Fit Club  ->  NAO ACHEI
 11150  Cram  ->  NAO ACHEI
 2566  Dead Like Me: A Morte Lhe Cai Bem  ->  29 episodios
-1406  Deadwood: Cidade sem Lei  ->  NAO ACHEI
+1406  Deadwood: Cidade sem Lei  ->  36 episodios
 301675  Debatten  ->  NAO ACHEI
 48683  Entertainment USA  ->  NAO ACHEI
 94137  Exit  ->  NAO ACHEI
@@ -13223,7 +13223,7 @@ LISTA DAS SERIES PROCURADAS
 10933  The Glo Friends  ->  NAO ACHEI
 11896  Hootenanny  ->  NAO ACHEI
 59187  Majoria absoluta  ->  NAO ACHEI
-217710  Make My Day  ->  NAO ACHEI
+217710  Make My Day  ->  8 episodios
 26452  Mataku  ->  NAO ACHEI
 302601  Merijntje Gijzens jeugd  ->  NAO ACHEI
 51170  Mind Games  ->  NAO ACHEI
@@ -13272,7 +13272,7 @@ LISTA DAS SERIES PROCURADAS
 27761  Uncomfortably Close with Michael McKean  ->  NAO ACHEI
 9956  Wanda at Large  ->  NAO ACHEI
 36175  Xuxa no Mundo da Imaginação  ->  NAO ACHEI
-288  Mucha Lucha  ->  NAO ACHEI
+288  Mucha Lucha  ->  39 episodios
 2915  Cowboys e Detectives  ->  NAO ACHEI
 909  15 Storeys High  ->  NAO ACHEI
 27081  Le 17  ->  NAO ACHEI
