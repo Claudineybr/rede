@@ -18544,7 +18544,7 @@ LISTA DAS SERIES PROCURADAS
 1774  Johnny and the Sprites  ->  NAO ACHEI
 9650  No Sweat  ->  NAO ACHEI
 60295  Odmori se, zasluzio si  ->  NAO ACHEI
-156085  The Teacher  ->  NAO ACHEI
+156085  The Teacher  ->  4 episodios
 225391  Seven Ages  ->  NAO ACHEI
 224956  Stockholm Live  ->  NAO ACHEI
 77113  Superstars  ->  NAO ACHEI
@@ -18574,7 +18574,7 @@ LISTA DAS SERIES PROCURADAS
 220827  Rua da Matriz  ->  NAO ACHEI
 26315  Craft Lab  ->  NAO ACHEI
 17743  FreeStyle  ->  NAO ACHEI
-4610  Hannah Montana  ->  NAO ACHEI
+4610  Hannah Montana  ->  99 episodios
 35225  Harry e o Balde de Dinossauros  ->  NAO ACHEI
 137063  Schöni Uussichte  ->  NAO ACHEI
 23935  Smoking Gun TV  ->  NAO ACHEI
@@ -18827,7 +18827,7 @@ LISTA DAS SERIES PROCURADAS
 23152  The Roomies  ->  NAO ACHEI
 29283  The VIP  ->  NAO ACHEI
 289825  Art That Shook the World  ->  NAO ACHEI
-43856  Mistresses  ->  NAO ACHEI
+43856  Mistresses  ->  39 episodios
 14067  Neveneffecten  ->  NAO ACHEI
 9425  Sexual Secrets  ->  NAO ACHEI
 12313  Shadow Hunter  ->  NAO ACHEI
@@ -18896,7 +18896,7 @@ LISTA DAS SERIES PROCURADAS
 23447  Try My Life  ->  NAO ACHEI
 11672  Why Can't I Be You?  ->  NAO ACHEI
 54519  Tivoli  ->  NAO ACHEI
-68295  Ben 10  ->  NAO ACHEI
+68295  Ben 10  ->  165 episodios
 3646  The Surreal Life: Fame Games  ->  NAO ACHEI
 1346  Wow! Wow! Wubbzy!  ->  NAO ACHEI
 61583  Cuarto milenio  ->  NAO ACHEI
@@ -18918,7 +18918,7 @@ LISTA DAS SERIES PROCURADAS
 299270  Adieu, Prinzessin  ->  NAO ACHEI
 104053  Aeschbacher  ->  NAO ACHEI
 41822  Top Chef  ->  NAO ACHEI
-115639  Bump!  ->  NAO ACHEI
+115639  Bump!  ->  10 episodios
 37276  Heilsubælið  ->  NAO ACHEI
 135587  Un homme mort  ->  NAO ACHEI
 30141  11er Haus  ->  NAO ACHEI
@@ -19017,7 +19017,7 @@ LISTA DAS SERIES PROCURADAS
 28224  Chantelle: Living the Dream  ->  NAO ACHEI
 9214  Home Again  ->  NAO ACHEI
 17069  The KNTV Show  ->  NAO ACHEI
-4028  Legião dos Super-Heróis  ->  NAO ACHEI
+4028  Legião dos Super-Heróis  ->  26 episodios
 10263  Lil Kim: Countdown to Lockdown  ->  NAO ACHEI
 904  Lincoln Heights  ->  NAO ACHEI
 20335  The Most Important Person  ->  NAO ACHEI
@@ -19264,11 +19264,11 @@ LISTA DAS SERIES PROCURADAS
 14254  The Search for the Next Elvira  ->  NAO ACHEI
 57185  The Gulf War  ->  NAO ACHEI
 136087  Holly Hobbie & Friends  ->  NAO ACHEI
-99629  Kiko e Sua Turma  ->  NAO ACHEI
+99629  Kiko e Sua Turma  ->  12 episodios
 45942  Akashiya takoku sekigun  ->  NAO ACHEI
 26102  Just for the Record  ->  NAO ACHEI
 63558  Levin und Gutman  ->  NAO ACHEI
-110492  Peacemaker  ->  NAO ACHEI
+110492  Peacemaker  ->  8 episodios
 96414  Timeshift  ->  NAO ACHEI
 27595  Child Star Confidential  ->  NAO ACHEI
 15732  Full Focus  ->  NAO ACHEI
@@ -19342,7 +19342,7 @@ LISTA DAS SERIES PROCURADAS
 292770  Oberon  ->  NAO ACHEI
 47691  Video Diaries  ->  NAO ACHEI
 36750  Génesis, en la mente del asesino  ->  NAO ACHEI
-4618  Day Break  ->  NAO ACHEI
+4618  Day Break  ->  10 episodios
 337  Os Nove  ->  NAO ACHEI
 1520  Seis Graus de Separação  ->  NAO ACHEI
 356  Regrinhas para Jovens Pais  ->  NAO ACHEI
@@ -19409,7 +19409,7 @@ LISTA DAS SERIES PROCURADAS
 5101  The Big Break  ->  NAO ACHEI
 8166  Breaking Up with Shannen Doherty  ->  NAO ACHEI
 112536  La chasse aux trésors  ->  NAO ACHEI
-119  Cory na Casa Branca  ->  NAO ACHEI
+119  Cory na Casa Branca  ->  34 episodios
 15283  Dinosapien  ->  NAO ACHEI
 6046  El Tigre: As Aventuras de Manny Rivera  ->  NAO ACHEI
 112478  L'heure de vérité  ->  NAO ACHEI
