@@ -78455,7 +78455,7 @@ LISTA DAS SERIES PROCURADAS
 237879  You Are Here  ->  NAO ACHEI
 24747  Rock It!  ->  NAO ACHEI
 20733  The Children's Hour  ->  NAO ACHEI
-137646  Animal  ->  NAO ACHEI
+137646  Animal  ->  8 episodios
 62228  Burning Bridges  ->  NAO ACHEI
 17431  The Great Escape  ->  NAO ACHEI
 343337  The Mighty Redcar  ->  NAO ACHEI
@@ -78476,7 +78476,7 @@ LISTA DAS SERIES PROCURADAS
 343380  Cadbury Dream Factory  ->  NAO ACHEI
 343358  The Best of Families  ->  NAO ACHEI
 48787  Hi,  ->  NAO ACHEI
-336108  Rauls  ->  NAO ACHEI
+336108  Rauls  ->  8 episodios
 118327  Cocktails and Tall Tales with Ina Garten and Melissa McCarthy  ->  NAO ACHEI
 52604  Sabah Sabah Seda Sayan  ->  NAO ACHEI
 52612  Seda Sultan  ->  NAO ACHEI
@@ -78752,7 +78752,7 @@ LISTA DAS SERIES PROCURADAS
 343791  Stay with Me Till Morning  ->  NAO ACHEI
 84999  Straight Up  ->  NAO ACHEI
 105112  Alla vi barn i Bullerbyn  ->  NAO ACHEI
-6579  Mundo de fieras  ->  NAO ACHEI
+6579  Mundo de fieras  ->  239 episodios
 63303  Liebesgeschichten  ->  NAO ACHEI
 17271  Trust Me  ->  NAO ACHEI
 328684  The Band  ->  NAO ACHEI
@@ -78844,7 +78844,7 @@ LISTA DAS SERIES PROCURADAS
 6443  Star Search  ->  NAO ACHEI
 343893  Over the Rainbow  ->  NAO ACHEI
 5751  Wild Animal Games  ->  NAO ACHEI
-58566  Chiquititas  ->  NAO ACHEI
+58566  Chiquititas  ->  599 episodios
 6742  The List  ->  NAO ACHEI
 12910  DAG  ->  NAO ACHEI
 42091  Wilhelmina  ->  NAO ACHEI
@@ -78936,7 +78936,7 @@ LISTA DAS SERIES PROCURADAS
 238165  Magic  ->  NAO ACHEI
 66796  Uncovered  ->  NAO ACHEI
 344079  Swapno Udan  ->  NAO ACHEI
-96716  Big Shot: Treinador de Elite  ->  NAO ACHEI
+96716  Big Shot: Treinador de Elite  ->  20 episodios
 321683  A Ex  ->  NAO ACHEI
 317254  Sinekli Bakkal  ->  NAO ACHEI
 67449  My Life  ->  NAO ACHEI
@@ -78987,7 +78987,7 @@ LISTA DAS SERIES PROCURADAS
 251895  Small Talk  ->  NAO ACHEI
 344141  Call Oxbridge 2000  ->  NAO ACHEI
 31988  The Three Musketeers  ->  NAO ACHEI
-210939  The Mole  ->  NAO ACHEI
+210939  The Mole  ->  20 episodios
 26010  Irish Coffee  ->  NAO ACHEI
 295203  Pertsa ja Kilu  ->  NAO ACHEI
 32421  The Return of the Condor Heroes  ->  NAO ACHEI
@@ -79031,9 +79031,9 @@ LISTA DAS SERIES PROCURADAS
 202165  Jesus Chatline  ->  NAO ACHEI
 9803  Break the Bank  ->  NAO ACHEI
 15010  Musical Chairs  ->  NAO ACHEI
-4035  Inspetor Bugiganga  ->  NAO ACHEI
+4035  Inspetor Bugiganga  ->  56 episodios
 95242  Vingadores do Espaço  ->  NAO ACHEI
-67487  The Tick  ->  NAO ACHEI
+67487  The Tick  ->  22 episodios
 43288  Beck  ->  NAO ACHEI
 5749  Wild Animal Games  ->  NAO ACHEI
 35483  Marsupilami  ->  NAO ACHEI
@@ -79055,7 +79055,7 @@ LISTA DAS SERIES PROCURADAS
 46433  Mudança de Vida  ->  NAO ACHEI
 58329  The Magic of Music  ->  NAO ACHEI
 100362  Vice Versa  ->  NAO ACHEI
-64505  Capital  ->  NAO ACHEI
+64505  Capital  ->  4 episodios
 14302  Who Gets the Dog?  ->  NAO ACHEI
 3960  Love to Love  ->  NAO ACHEI
 7976  The Monastery  ->  NAO ACHEI
