@@ -14425,7 +14425,7 @@ LISTA DAS SERIES PROCURADAS
 28560  I Like Music  ->  NAO ACHEI
 23981  I'm the Answer  ->  NAO ACHEI
 13350  Jacó Dois-Dois  ->  NAO ACHEI
-13605  Jakers! As Aventuras de Piggley Winks  ->  NAO ACHEI
+13605  Jakers! As Aventuras de Piggley Winks  ->  44 episodios
 81006  Jimmy  ->  NAO ACHEI
 2099  Kenny o Tubarão  ->  NAO ACHEI
 327960  The Latchkey Children  ->  NAO ACHEI
@@ -14470,7 +14470,7 @@ LISTA DAS SERIES PROCURADAS
 107054  Luna negra  ->  NAO ACHEI
 3268  The Outhouse  ->  NAO ACHEI
 284501  La parodia  ->  NAO ACHEI
-260471  Shifting Gears  ->  NAO ACHEI
+260471  Shifting Gears  ->  23 episodios
 30140  Simply Quilts  ->  NAO ACHEI
 27084  Smart Solutions  ->  NAO ACHEI
 61099  Sphinx - Geheimnisse der Geschichte  ->  NAO ACHEI
@@ -14518,7 +14518,7 @@ LISTA DAS SERIES PROCURADAS
 114002  Le triplé gagnant  ->  NAO ACHEI
 63611  Voetbal Inside  ->  NAO ACHEI
 19055  We Are History  ->  NAO ACHEI
-137  W.I.T.C.H.  ->  NAO ACHEI
+137  W.I.T.C.H.  ->  52 episodios
 25002  Anything Goes  ->  NAO ACHEI
 38584  L'auberge du chien noir  ->  NAO ACHEI
 11185  Boiling Points  ->  NAO ACHEI
@@ -14603,7 +14603,7 @@ LISTA DAS SERIES PROCURADAS
 9586  RTL Boulevard  ->  NAO ACHEI
 48869  Samo zycie  ->  NAO ACHEI
 103981  Screenplay  ->  NAO ACHEI
-68780  Star  ->  NAO ACHEI
+68780  Star  ->  48 episodios
 19226  Surprise Gardener  ->  NAO ACHEI
 2882  This Is Wonderland  ->  NAO ACHEI
 5508  XPM  ->  NAO ACHEI
@@ -14616,7 +14616,7 @@ LISTA DAS SERIES PROCURADAS
 114743  Black and White  ->  NAO ACHEI
 3134  The Bronx Bunny Show  ->  NAO ACHEI
 19551  Cada mañana  ->  NAO ACHEI
-20989  Canavial de Paixões  ->  NAO ACHEI
+20989  Canavial de Paixões  ->  116 episodios
 239383  La carabina de Ambrosio  ->  NAO ACHEI
 296569  Martin Yan's Chinatowns  ->  NAO ACHEI
 118628  La clave  ->  NAO ACHEI
@@ -14660,17 +14660,17 @@ LISTA DAS SERIES PROCURADAS
 106123  Los Pincheira  ->  NAO ACHEI
 5833  Quayside  ->  NAO ACHEI
 40777  Sabine!!  ->  NAO ACHEI
-4900  Segredos da Bruxinha Sabrina  ->  NAO ACHEI
+4900  Segredos da Bruxinha Sabrina  ->  65 episodios
 29207  Surviving Nugent  ->  NAO ACHEI
 1886  Tutenstein  ->  NAO ACHEI
 6478  VH1 Storytellers  ->  NAO ACHEI
 24185  Windows  ->  NAO ACHEI
-679  Duelo Xiaolin  ->  NAO ACHEI
+679  Duelo Xiaolin  ->  52 episodios
 28996  You Rock with...  ->  NAO ACHEI
 2738  You're a Star  ->  NAO ACHEI
-1940  Entourage: Fama & Amizade  ->  NAO ACHEI
+1940  Entourage: Fama & Amizade  ->  96 episodios
 22622  This Love Affair  ->  NAO ACHEI
-130  Rugrats Crescidos  ->  NAO ACHEI
+130  Rugrats Crescidos  ->  55 episodios
 39844  Alpha Alpha  ->  NAO ACHEI
 123056  El auténtico Rodrigo Leal  ->  NAO ACHEI
 19855  Blue Gender  ->  NAO ACHEI
@@ -14727,14 +14727,14 @@ LISTA DAS SERIES PROCURADAS
 10128  Movies for Guys Who Like Movies  ->  NAO ACHEI
 1643  Meu Pai é um Roqueiro  ->  NAO ACHEI
 14750  Na Wspólnej  ->  NAO ACHEI
-111110  One Piece  ->  NAO ACHEI
+111110  One Piece  ->  16 episodios
 10928  Ovide and the Gang  ->  NAO ACHEI
 30206  Pallas  ->  NAO ACHEI
 57060  Les Aventures de Petit Ours brun  ->  NAO ACHEI
 24796  Phil Kay Feels...  ->  NAO ACHEI
 9374  Porkpie  ->  NAO ACHEI
 4380  Saturday Disney  ->  NAO ACHEI
-122196  The Staircase  ->  NAO ACHEI
+122196  The Staircase  ->  8 episodios
 38844  The Power Strikers  ->  NAO ACHEI
 86711  W labiryncie  ->  NAO ACHEI
 25912  We Know Where You Live  ->  NAO ACHEI
@@ -14747,7 +14747,7 @@ LISTA DAS SERIES PROCURADAS
 208120  Jungle  ->  NAO ACHEI
 1481  Os 4400  ->  44 episodios
 24091  Achmea kennisquiz  ->  NAO ACHEI
-11823  Alegrifes e Rabujos  ->  NAO ACHEI
+11823  Alegrifes e Rabujos  ->  125 episodios
 27841  Ana e os Sete  ->  NAO ACHEI
 20965  Animated Tales of the World  ->  NAO ACHEI
 202092  Antakshari  ->  NAO ACHEI
@@ -14869,9 +14869,9 @@ LISTA DAS SERIES PROCURADAS
 62831  Kanal fatal  ->  NAO ACHEI
 328019  Levanta-te E Ri  ->  NAO ACHEI
 28302  Madison Heights  ->  NAO ACHEI
-16703  Manancial  ->  NAO ACHEI
+16703  Manancial  ->  77 episodios
 328304  Master Plan: O Grande Mestre  ->  NAO ACHEI
-308  Morangos com Açúcar  ->  NAO ACHEI
+308  Morangos com Açúcar  ->  809 episodios
 20419  More Than Human  ->  NAO ACHEI
 114283  Odisea burbujas  ->  NAO ACHEI
 225652  Parabéns  ->  NAO ACHEI
@@ -15090,7 +15090,7 @@ LISTA DAS SERIES PROCURADAS
 21578  Shattered  ->  NAO ACHEI
 47975  O Soldado e Eu  ->  NAO ACHEI
 284674  Striker  ->  NAO ACHEI
-301626  A Tale of Two Cities  ->  NAO ACHEI
+301626  A Tale of Two Cities  ->  4 episodios
 26393  Thursday's Child  ->  NAO ACHEI
 23158  Tool Box  ->  NAO ACHEI
 17058  WXW Rage TV  ->  NAO ACHEI
@@ -15103,11 +15103,11 @@ LISTA DAS SERIES PROCURADAS
 15176  3 Non-Blondes  ->  NAO ACHEI
 252171  48 timer  ->  NAO ACHEI
 4819  Back to Reality  ->  NAO ACHEI
-2022  O Batman  ->  NAO ACHEI
+2022  O Batman  ->  65 episodios
 27735  Big Urban Myth Show  ->  NAO ACHEI
 13357  Billy Bean and His Funny Machine  ->  NAO ACHEI
 295737  The Black Brigand  ->  NAO ACHEI
-233629  Bodies  ->  NAO ACHEI
+233629  Bodies  ->  8 episodios
 1752  Boohbah  ->  NAO ACHEI
 325335  Boy Meets Girl  ->  NAO ACHEI
 56752  The Boy Merlin  ->  NAO ACHEI
@@ -15137,7 +15137,7 @@ LISTA DAS SERIES PROCURADAS
 21238  The Paper Lads  ->  NAO ACHEI
 9674  Picture Book  ->  NAO ACHEI
 315761  Pobre Clara  ->  NAO ACHEI
-42531  Powers  ->  NAO ACHEI
+42531  Powers  ->  20 episodios
 775  Rag Tag and Bobtail  ->  NAO ACHEI
 287317  Retrace  ->  NAO ACHEI
 7594  Rock Camp  ->  NAO ACHEI
