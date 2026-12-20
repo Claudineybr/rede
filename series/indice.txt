@@ -66408,7 +66408,7 @@ LISTA DAS SERIES PROCURADAS
 114688  I kongens klær  ->  NAO ACHEI
 115028  Veterinærene  ->  NAO ACHEI
 303123  Explore with the Miracle Hunter  ->  NAO ACHEI
-253124  Scooby-Doo: Origins  ->  NAO ACHEI
+253124  Scooby-Doo: A Origem  ->  NAO ACHEI
 300216  Die Geheimnisse unserer Lieblingsgerichte  ->  NAO ACHEI
 252628  Wheeler Dealers World Tour  ->  NAO ACHEI
 335885  Tippi T-Rex  ->  NAO ACHEI
@@ -78592,7 +78592,7 @@ LISTA DAS SERIES PROCURADAS
 29637  The Inventors  ->  NAO ACHEI
 335788  Welsh & Shedar  ->  NAO ACHEI
 343636  Kuppilat kuntoon, Kape Aihinen!  ->  NAO ACHEI
-343625  Can You Hide...Shaq?  ->  NAO ACHEI
+343625  Can You Hide... Shaq?  ->  NAO ACHEI
 343623  Liga dos Campeões da UEFA  ->  NAO ACHEI
 343674  Summer Replay  ->  NAO ACHEI
 343707  Corporate Love Story  ->  NAO ACHEI
@@ -80023,7 +80023,7 @@ LISTA DAS SERIES PROCURADAS
 345821  Joakim/Kanutte  ->  NAO ACHEI
 314008  Gyuri  ->  NAO ACHEI
 7536  Veeranwali  ->  NAO ACHEI
-345917  OT-8 Mrityulok  ->  NAO ACHEI
+345917  Title Merge Submission  ->  NAO ACHEI
 335209  Pietentijd  ->  NAO ACHEI
 338072  Noskhe Azmayeshi  ->  NAO ACHEI
 254484  Tot het Einde  ->  NAO ACHEI
@@ -80189,6 +80189,45 @@ LISTA DAS SERIES PROCURADAS
 335762  En barndom fuld af druk  ->  NAO ACHEI
 309273  Fly  ->  NAO ACHEI
 346226  Animator vs. Animation  ->  NAO ACHEI
+37490  Q.E.D.  ->  NAO ACHEI
+6310  Filthy Rich  ->  NAO ACHEI
+87147  Baby Boom  ->  NAO ACHEI
+346276  Calendar Goes Pop  ->  NAO ACHEI
+96794  Agent  ->  NAO ACHEI
+107168  Encounter  ->  NAO ACHEI
+27634  Beyond Belief!!  ->  NAO ACHEI
+51025  Paradise Hotel  ->  NAO ACHEI
+253272  Damage Control  ->  NAO ACHEI
+36163  Runaway: Em Fuga  ->  NAO ACHEI
+309598  Runaway  ->  NAO ACHEI
+346277  20h30 le dimanche  ->  NAO ACHEI
+346270  Nenjathai Killadhe  ->  NAO ACHEI
+318745  Frankenstein  ->  NAO ACHEI
+75695  Rebecca  ->  NAO ACHEI
+345123  2004  ->  NAO ACHEI
+346283  American Built  ->  NAO ACHEI
+308034  Fenomén  ->  NAO ACHEI
+303262  No.13  ->  NAO ACHEI
+346294  Buzum  ->  NAO ACHEI
+346337  Shaitani Rasmein  ->  NAO ACHEI
+346300  Ziemlich starke Frauen  ->  NAO ACHEI
+346261  Od nule  ->  NAO ACHEI
+346291  What We Know with Max Foster  ->  NAO ACHEI
+346249  Surviving World War 2  ->  NAO ACHEI
+346292  Rear Ended  ->  NAO ACHEI
+346258  The Cat in the Hat (Analog Horror)  ->  NAO ACHEI
+224592  Persuasion  ->  NAO ACHEI
+346326  The Chairman  ->  NAO ACHEI
+346296  De Backeljaus Are Back  ->  NAO ACHEI
+346290  Roh Halu  ->  NAO ACHEI
+54777  Anggun  ->  NAO ACHEI
+237166  Sempurnakah Cinta Kita  ->  NAO ACHEI
+337406  Nak Dengar Cerita Hantu?  ->  NAO ACHEI
+241876  Super Wira  ->  NAO ACHEI
+341435  In Your Cleats  ->  NAO ACHEI
+43512  Les Misérables  ->  NAO ACHEI
+304761  Pictures  ->  NAO ACHEI
+346227  Animator vs. Animation  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
