@@ -1,6 +1,6 @@
 # RELATORIO GERAL ACUMULADO
 
-**764767 processados - 14873 achados - 749894 descartados**
+**764865 processados - 14873 achados - 749992 descartados**
 
 | Filme | ID | Servidor | Link |
 |---|---|---|---|
