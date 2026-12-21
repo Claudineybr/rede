@@ -3508,7 +3508,7 @@ LISTA DAS SERIES PROCURADAS
 10966  WIOU  ->  NAO ACHEI
 285  Waiting for God  ->  NAO ACHEI
 8273  What a Dummy  ->  NAO ACHEI
-2506  De Pernas Pro Ar  ->  NAO ACHEI
+2506  De Pernas pro Ar  ->  NAO ACHEI
 31950  Wish You Were Here  ->  NAO ACHEI
 5512  Uma Secretária de Futuro  ->  NAO ACHEI
 11620  Working It Out  ->  NAO ACHEI
@@ -4265,7 +4265,7 @@ LISTA DAS SERIES PROCURADAS
 126908  Camilo & Filho Lda.  ->  NAO ACHEI
 22686  Campus Cops  ->  NAO ACHEI
 15595  Can't Hurry Love  ->  NAO ACHEI
-1850  Tudo Por Um Gato  ->  NAO ACHEI
+1850  Tudo por um Gato  ->  NAO ACHEI
 2166  Cartoon Planet  ->  NAO ACHEI
 332225  Castles  ->  NAO ACHEI
 25789  Chandler & Co  ->  NAO ACHEI
@@ -23034,7 +23034,7 @@ LISTA DAS SERIES PROCURADAS
 18053  Enfermeira Jackie  ->  80 episodios
 37335  10th Muse  ->  NAO ACHEI
 7563  Click and Clack's As the Wrench Turns  ->  NAO ACHEI
-16033  Strawberry Shortcake  ->  NAO ACHEI
+16033  Docinho de Morango  ->  NAO ACHEI
 21572  American Greed  ->  NAO ACHEI
 90954  Arestat la domiciliu  ->  NAO ACHEI
 57782  Livin' the Low Life  ->  NAO ACHEI
@@ -69285,7 +69285,7 @@ LISTA DAS SERIES PROCURADAS
 287245  Baddies Africa Auditions  ->  NAO ACHEI
 305251  FIA World Endurance Championship  ->  NAO ACHEI
 309207  Kundi Mat Khadkao Raja  ->  NAO ACHEI
-288648  The Qpiz  ->  NAO ACHEI
+288648  Qpiz  ->  NAO ACHEI
 19859  Clementina  ->  NAO ACHEI
 296931  Normal  ->  NAO ACHEI
 251734  Los vecinos de la casa de al lado  ->  NAO ACHEI
@@ -70511,7 +70511,7 @@ LISTA DAS SERIES PROCURADAS
 297262  Confessions of a Steroid Gang  ->  NAO ACHEI
 296512  Volte Sempre  ->  NAO ACHEI
 131195  Femme, je te tue  ->  NAO ACHEI
-297240  Boksen Danmark  ->  NAO ACHEI
+297240  The Box  ->  NAO ACHEI
 303531  Nectarhouse  ->  NAO ACHEI
 281818  Septante Et Un Duo  ->  NAO ACHEI
 255019  Wilde Liefde  ->  NAO ACHEI
@@ -75889,7 +75889,7 @@ LISTA DAS SERIES PROCURADAS
 138283  Geomapping Love  ->  NAO ACHEI
 40417  Leyla e Mecnun  ->  NAO ACHEI
 195298  O Cangaceiro do Futuro  ->  7 episodios
-34891  Jake e Os Piratas da Terra do Nunca  ->  NAO ACHEI
+34891  Jake e os Piratas da Terra do Nunca  ->  NAO ACHEI
 102269  The Man Who Laughs  ->  NAO ACHEI
 203505  Escándalo, relato de una obsesión  ->  NAO ACHEI
 37694  My Big Fat Gypsy Wedding  ->  NAO ACHEI
@@ -77083,7 +77083,7 @@ LISTA DAS SERIES PROCURADAS
 96170  The Promised Life  ->  NAO ACHEI
 78028  Maral: My Most Beautiful Story  ->  NAO ACHEI
 54629  Flower Street  ->  NAO ACHEI
-334700  Dom de Iludir  ->  10 episodios
+334700  The Gift of Deceit  ->  10 episodios
 334541  The Hidden Beast  ->  NAO ACHEI
 63055  Esperança Minha  ->  NAO ACHEI
 63913  Doctor Foster  ->  NAO ACHEI
@@ -80228,6 +80228,51 @@ LISTA DAS SERIES PROCURADAS
 43512  Les Misérables  ->  NAO ACHEI
 304761  Pictures  ->  NAO ACHEI
 346227  Animator vs. Animation  ->  NAO ACHEI
+10527  Karen  ->  NAO ACHEI
+116761  Julia  ->  8 episodios
+112513  Os Homens de Branco  ->  NAO ACHEI
+24816  Vanity Fair  ->  NAO ACHEI
+327293  The Ambassador  ->  NAO ACHEI
+22344  The Fear  ->  NAO ACHEI
+328878  Holding On  ->  NAO ACHEI
+124643  Family Law  ->  39 episodios
+70814  Mandagsklubben  ->  NAO ACHEI
+125312  Crescendo  ->  NAO ACHEI
+54865  The Home Show  ->  NAO ACHEI
+68013  Wanderlust  ->  NAO ACHEI
+87144  Trauma  ->  NAO ACHEI
+38505  Coming Home  ->  NAO ACHEI
+345646  Pyramide  ->  NAO ACHEI
+35047  Today Tonight  ->  NAO ACHEI
+299349  Culture Shock  ->  NAO ACHEI
+100267  Mysterious Planet  ->  NAO ACHEI
+75962  Doktor Martin  ->  NAO ACHEI
+326979  Golden Boy  ->  NAO ACHEI
+346414  Small Doses  ->  NAO ACHEI
+322077  Puppy Patrol  ->  NAO ACHEI
+346368  Adventures on Inuit Land  ->  NAO ACHEI
+325489  Samuel  ->  NAO ACHEI
+346357  7TH GEN  ->  NAO ACHEI
+157628  Oh My Lord  ->  NAO ACHEI
+346402  Park Secrets  ->  NAO ACHEI
+346358  Defenders of the Wild  ->  NAO ACHEI
+346403  We Are Catholic  ->  NAO ACHEI
+50823  Molanders  ->  NAO ACHEI
+276120  Super  ->  NAO ACHEI
+230389  The Sky Is Still Blue  ->  NAO ACHEI
+300817  Aile Saadeti  ->  NAO ACHEI
+230781  Animals Aboard with Dr Harry  ->  NAO ACHEI
+308470  Wild India  ->  NAO ACHEI
+346367  A Good Game  ->  NAO ACHEI
+346363  Shreegowri  ->  NAO ACHEI
+346384  Amy's Mythic Mornings  ->  NAO ACHEI
+332440  The Hand That Robbed the Cradle  ->  NAO ACHEI
+84735  Begusarai  ->  NAO ACHEI
+333678  Bride to Be  ->  NAO ACHEI
+343332  SNL France  ->  NAO ACHEI
+320145  LA Story: Calabasas  ->  NAO ACHEI
+346385  Anaana's Tent  ->  NAO ACHEI
+213853  Injustice  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
