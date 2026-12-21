@@ -3505,7 +3505,7 @@ Vrienden voor het leven | 29974
 WIOU | 10966
 Waiting for God | 285
 What a Dummy | 8273
-De Pernas Pro Ar | 2506
+De Pernas pro Ar | 2506
 Wish You Were Here | 31950
 Uma Secretária de Futuro | 5512
 Working It Out | 11620
@@ -4262,7 +4262,7 @@ Novos Heróis | 7
 Camilo & Filho Lda. | 126908
 Campus Cops | 22686
 Can't Hurry Love | 15595
-Tudo Por Um Gato | 1850
+Tudo por um Gato | 1850
 Cartoon Planet | 2166
 Castles | 332225
 Chandler & Co | 25789
@@ -23031,7 +23031,7 @@ Meades Eats | 224001
 Enfermeira Jackie | 18053
 10th Muse | 37335
 Click and Clack's As the Wrench Turns | 7563
-Strawberry Shortcake | 16033
+Docinho de Morango | 16033
 American Greed | 21572
 Arestat la domiciliu | 90954
 Livin' the Low Life | 57782
@@ -69282,7 +69282,7 @@ Fúria | 287238
 Baddies Africa Auditions | 287245
 FIA World Endurance Championship | 305251
 Kundi Mat Khadkao Raja | 309207
-The Qpiz | 288648
+Qpiz | 288648
 Clementina | 19859
 Normal | 296931
 Los vecinos de la casa de al lado | 251734
@@ -70508,7 +70508,7 @@ Al-Mashrabiya | 54036
 Confessions of a Steroid Gang | 297262
 Volte Sempre | 296512
 Femme, je te tue | 131195
-Boksen Danmark | 297240
+The Box | 297240
 Nectarhouse | 303531
 Septante Et Un Duo | 281818
 Wilde Liefde | 255019
@@ -75886,7 +75886,7 @@ Sentença | 123378
 Geomapping Love | 138283
 Leyla e Mecnun | 40417
 O Cangaceiro do Futuro | 195298
-Jake e Os Piratas da Terra do Nunca | 34891
+Jake e os Piratas da Terra do Nunca | 34891
 The Man Who Laughs | 102269
 Escándalo, relato de una obsesión | 203505
 My Big Fat Gypsy Wedding | 37694
@@ -77080,7 +77080,7 @@ Em Coma | 332863
 The Promised Life | 96170
 Maral: My Most Beautiful Story | 78028
 Flower Street | 54629
-Dom de Iludir | 334700
+The Gift of Deceit | 334700
 The Hidden Beast | 334541
 Esperança Minha | 63055
 Doctor Foster | 63913
@@ -80195,71 +80195,116 @@ Encounter | 107168
 Beyond Belief!! | 27634
 Paradise Hotel | 51025
 Damage Control | 253272
-#1 Single | 26645
 Runaway: Em Fuga | 36163
-#VSéries | 88737
-#Freerayshawn | 98624
-#BlackAF | 101200
 Runaway | 309598
-#Fitgirls | 245190
-#millcore | 257217
-#Luimelia | 98842
-#Hashtag | 299830
 20h30 le dimanche | 346277
-#PartiuBrasil | 125785
-#Datenight | 315248
 Nenjathai Killadhe | 346270
-#Content | 133623
 Frankenstein | 318745
 Rebecca | 75695
-#CoupleChallenge - Das stärkste Team gewinnt | 115734
-#offline im Wald | 128177
-#STRANGELOVE | 272107
-#1 Chicken | 133791
 2004 | 345123
 American Built | 346283
 Fenomén | 308034
-#Follow | 220802
-#beisenherz | 278602
-#TextMeWhenYouGetHome | 204948
-#OMG | 82792
-#Bhagar | 209329
 No.13 | 303262
-#lovemilla | 317207
-#Cybersleuths: The Idaho Murders | 244442
-#LoveArmy - Où es-tu Jérôme ? | 249668
 Buzum | 346294
 Shaitani Rasmein | 346337
-#Dead2Me | 273157
 Ziemlich starke Frauen | 346300
-#Todas. Debanhi: una historia de redes | 285880
-#wallraffen | 290495
 Od nule | 346261
 What We Know with Max Foster | 346291
-#Bikerlive | 118267
-#WaddleOn | 299345
 Surviving World War 2 | 346249
-#Hatetag | 257660
-#StArt | 225877
 Rear Ended | 346292
-#News | 136497
-#qt1ma | 257776
 The Cat in the Hat (Analog Horror) | 346258
 Persuasion | 224592
-#TheAssignment | 82206
 The Chairman | 346326
-#Sti | 247804
-#15SecondScare | 273908
-#BlackLove | 64624
-#PartiuViajar | 343438
 De Backeljaus Are Back | 346296
-#Caso | 271776
 Roh Halu | 346290
 Anggun | 54777
 Sempurnakah Cinta Kita | 237166
 Nak Dengar Cerita Hantu? | 337406
 Super Wira | 241876
 In Your Cleats | 341435
+Les Misérables | 43512
+Pictures | 304761
+Animator vs. Animation | 346227
+Karen | 10527
+Julia | 116761
+Os Homens de Branco | 112513
+Vanity Fair | 24816
+The Ambassador | 327293
+The Fear | 22344
+Holding On | 328878
+Family Law | 124643
+Mandagsklubben | 70814
+Crescendo | 125312
+The Home Show | 54865
+Wanderlust | 68013
+Trauma | 87144
+Coming Home | 38505
+Pyramide | 345646
+#1 Single | 26645
+Today Tonight | 35047
+Culture Shock | 299349
+Mysterious Planet | 100267
+#VSéries | 88737
+#Freerayshawn | 98624
+#BlackAF | 101200
+Doktor Martin | 75962
+Golden Boy | 326979
+#Fitgirls | 245190
+#millcore | 257217
+#Luimelia | 98842
+#Hashtag | 299830
+Small Doses | 346414
+#PartiuBrasil | 125785
+#Datenight | 315248
+#Content | 133623
+Puppy Patrol | 322077
+#CoupleChallenge - Das stärkste Team gewinnt | 115734
+Adventures on Inuit Land | 346368
+#offline im Wald | 128177
+#STRANGELOVE | 272107
+#1 Chicken | 133791
+Samuel | 325489
+7TH GEN | 346357
+#Follow | 220802
+#beisenherz | 278602
+Oh My Lord | 157628
+#TextMeWhenYouGetHome | 204948
+#OMG | 82792
+Park Secrets | 346402
+#Bhagar | 209329
+Defenders of the Wild | 346358
+We Are Catholic | 346403
+Molanders | 50823
+Super | 276120
+#lovemilla | 317207
+#Cybersleuths: The Idaho Murders | 244442
+The Sky Is Still Blue | 230389
+#LoveArmy - Où es-tu Jérôme ? | 249668
+Aile Saadeti | 300817
+#Dead2Me | 273157
+Animals Aboard with Dr Harry | 230781
+Wild India | 308470
+#Todas. Debanhi: una historia de redes | 285880
+#wallraffen | 290495
+A Good Game | 346367
+#Bikerlive | 118267
+Shreegowri | 346363
+#WaddleOn | 299345
+#Hatetag | 257660
+#StArt | 225877
+Amy's Mythic Mornings | 346384
+The Hand That Robbed the Cradle | 332440
+#News | 136497
+#qt1ma | 257776
+#TheAssignment | 82206
+#Sti | 247804
+#15SecondScare | 273908
+#BlackLove | 64624
+#PartiuViajar | 343438
+Begusarai | 84735
+#Caso | 271776
+Bride to Be | 333678
+SNL France | 343332
 #killerpost | 80105
 #somos | 126386
 #EinMomentDerBleibt | 199379
@@ -80267,15 +80312,15 @@ In Your Cleats | 341435
 #Shelfie with Dan Hong | 70150
 #HoodDocumentary | 252647
 #ParangNormal Activity | 87966
-Les Misérables | 43512
 #ThatThingFromBefore | 293123
 #ThisIsACoup | 325396
 #hetisingewikkeld | 122958
 #WarGames | 78811
 #CasaDoCais | 75803
+LA Story: Calabasas | 320145
 #MeToo, Now What? | 76771
-Pictures | 304761
 #LikeMe | 96246
 #Washed | 278896
+Anaana's Tent | 346385
+Injustice | 213853
 #Metsähaaste | 276012
-Animator vs. Animation | 346227
