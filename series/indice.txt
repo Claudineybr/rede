@@ -46372,7 +46372,7 @@ LISTA DAS SERIES PROCURADAS
 79696  Manifest: O Mistério do Voo 828  ->  62 episodios
 79527  Tocando o Oculto  ->  NAO ACHEI
 95696  The Age of A.I.  ->  NAO ACHEI
-84830  Japani Toy  ->  NAO ACHEI
+84830  Calm Sutra  ->  NAO ACHEI
 87833  Eagles  ->  NAO ACHEI
 290011  My Little Pony Equestria Girls: Summertime Shorts  ->  NAO ACHEI
 289960  Bite Size Horror  ->  NAO ACHEI
@@ -46606,7 +46606,7 @@ LISTA DAS SERIES PROCURADAS
 93462  O gramada de caramele  ->  NAO ACHEI
 78491  Your Husband Is Cheating on Us  ->  NAO ACHEI
 77739  Bagani  ->  NAO ACHEI
-102621  CHAOS  ->  8 episodios
+102621  Chaos  ->  8 episodios
 252680  Confessions intimes  ->  NAO ACHEI
 13954  C'est du propre!  ->  NAO ACHEI
 302356  Bir Deli Sevda  ->  NAO ACHEI
@@ -77504,7 +77504,7 @@ LISTA DAS SERIES PROCURADAS
 74193  Cidade Proibida  ->  10 episodios
 89427  The Countryside  ->  NAO ACHEI
 91296  A Divisão  ->  5 episodios
-52645  O Fruto Proibido  ->  NAO ACHEI
+52645  Yasak Elma  ->  NAO ACHEI
 67909  Sorry About That  ->  NAO ACHEI
 82007  Immortals  ->  8 episodios
 89763  Mães A(r)madas  ->  13 episodios
@@ -80273,6 +80273,77 @@ LISTA DAS SERIES PROCURADAS
 320145  LA Story: Calabasas  ->  NAO ACHEI
 346385  Anaana's Tent  ->  NAO ACHEI
 213853  Injustice  ->  NAO ACHEI
+325160  Canterbury Tales  ->  NAO ACHEI
+130669  Baker's Dozen  ->  NAO ACHEI
+222012  Kurt Olssons television  ->  NAO ACHEI
+42117  The Outsiders  ->  NAO ACHEI
+10364  Snoops  ->  NAO ACHEI
+12975  Side Effects  ->  NAO ACHEI
+10942  Polícias e Ladrões  ->  NAO ACHEI
+21324  Ruby  ->  NAO ACHEI
+313357  Asylum  ->  NAO ACHEI
+119727  The Gift  ->  NAO ACHEI
+249553  Fully Booked  ->  NAO ACHEI
+296762  The Informer  ->  NAO ACHEI
+225771  Celeste  ->  NAO ACHEI
+58644  The Brief  ->  NAO ACHEI
+304161  First Years  ->  NAO ACHEI
+29553  Modelo  ->  NAO ACHEI
+24900  Communicate  ->  NAO ACHEI
+346493  Jul i Magasin  ->  NAO ACHEI
+226267  North Shore  ->  NAO ACHEI
+75158  Le négociateur  ->  NAO ACHEI
+19228  17  ->  NAO ACHEI
+39766  Making a Scene  ->  NAO ACHEI
+346498  Talk Talk Talk  ->  NAO ACHEI
+329449  Prata da Casa  ->  NAO ACHEI
+346436  Do Dil Ek Jaan  ->  NAO ACHEI
+24393  GameTrailers TV with Geoff Keighley  ->  NAO ACHEI
+346483  Woven  ->  NAO ACHEI
+346497  The B@it  ->  NAO ACHEI
+346440  Idiot Box  ->  NAO ACHEI
+346435  Koi Hai  ->  NAO ACHEI
+346444  The Daily Bugle  ->  NAO ACHEI
+138505  Marvel Zumbis  ->  4 episodios
+346460  Smosh Games  ->  NAO ACHEI
+339790  Hasna Mana Hai  ->  NAO ACHEI
+222280  Kurt Olssons sommartelevision  ->  NAO ACHEI
+346443  Window Dressing  ->  NAO ACHEI
+251643  Bestemming X  ->  NAO ACHEI
+322370  2027  ->  NAO ACHEI
+346457  Tance z pohádkového rance  ->  NAO ACHEI
+346463  Makin' Moves  ->  NAO ACHEI
+300173  Dig Deeper  ->  NAO ACHEI
+247614  O Recolher  ->  NAO ACHEI
+346456  El Camerino  ->  NAO ACHEI
+276218  Destination X  ->  NAO ACHEI
+332900  ? ASMR  ->  NAO ACHEI
+272297  Unser Leben  ->  NAO ACHEI
+309565  Mocros  ->  NAO ACHEI
+346503  Sulle tracce di Marco Polo  ->  NAO ACHEI
+331909  Todavía te amo  ->  NAO ACHEI
+339493  Te esperaba  ->  NAO ACHEI
+346521  Stacks of Cash  ->  NAO ACHEI
+345639  Luz de mis noches  ->  NAO ACHEI
+346490  Pyaar Ka Pressure Cooker  ->  NAO ACHEI
+346506  Carola!  ->  NAO ACHEI
+250974  3000  ->  NAO ACHEI
+346499  Jens i Patagonia  ->  NAO ACHEI
+333609  Crime Scene Raw  ->  NAO ACHEI
+346151  Drag Race Philippines All Stars  ->  NAO ACHEI
+343810  Dragehjerter - Dating i nye roller  ->  NAO ACHEI
+208654  Er der en arkitekt til stede  ->  NAO ACHEI
+305869  Survive Your Family  ->  NAO ACHEI
+121182  Onze boerderij in Europa  ->  NAO ACHEI
+113659  Onze boerderij  ->  NAO ACHEI
+346243  Breaking Alcatraz: New Evidence  ->  NAO ACHEI
+332682  Yvonnes rasteplads  ->  NAO ACHEI
+202842  Domino Challenge  ->  NAO ACHEI
+69383  Kiss Bang Love  ->  NAO ACHEI
+78389  Lourd  ->  NAO ACHEI
+346472  Sturm des Wissens  ->  NAO ACHEI
+346511  Cortá de Lozano  ->  NAO ACHEI
+346447  Baby Flurry Heart's Heartfelt Scrapbook  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI

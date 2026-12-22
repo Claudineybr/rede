@@ -1,4 +1,4 @@
-SERIE: CHAOS
+SERIE: Chaos
 NUMERO DA SERIE: 102621
 ===================================================================
 Episodios encontrados: 8
