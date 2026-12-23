@@ -71682,7 +71682,7 @@ LISTA DAS SERIES PROCURADAS
 342311  Den ofrivillige tomten  ->  NAO ACHEI
 115097  Late Night Concert  ->  NAO ACHEI
 279480  Kallprat  ->  NAO ACHEI
-310743  Les brumes  ->  NAO ACHEI
+310743  Into the Mist  ->  NAO ACHEI
 299291  Alone Suomi  ->  NAO ACHEI
 312393  Robbie and the Book of Tales  ->  NAO ACHEI
 275211  99 à battre  ->  NAO ACHEI
@@ -80344,6 +80344,115 @@ LISTA DAS SERIES PROCURADAS
 346472  Sturm des Wissens  ->  NAO ACHEI
 346511  Cortá de Lozano  ->  NAO ACHEI
 346447  Baby Flurry Heart's Heartfelt Scrapbook  ->  NAO ACHEI
+346617  O Show do Scooby-Doo  ->  NAO ACHEI
+87807  Home  ->  NAO ACHEI
+4058  Double Dare  ->  NAO ACHEI
+325716  Merrie Melodies: Starring Bugs Bunny and Friends  ->  NAO ACHEI
+6276  Raven  ->  NAO ACHEI
+24588  Simon  ->  NAO ACHEI
+27752  Aliens in the Family  ->  NAO ACHEI
+20359  Local Heroes  ->  NAO ACHEI
+219011  Just a Minute  ->  NAO ACHEI
+15043  The Newcomers  ->  NAO ACHEI
+283310  Os Sete Pecados Mortais  ->  NAO ACHEI
+343241  Débora  ->  NAO ACHEI
+49334  Polis  ->  NAO ACHEI
+131438  Changing Rooms  ->  NAO ACHEI
+316136  Con toda el alma  ->  NAO ACHEI
+115199  Wonderland  ->  NAO ACHEI
+290396  Amor de Perdição  ->  NAO ACHEI
+98183  Fuera de Control  ->  NAO ACHEI
+10897  Committed  ->  NAO ACHEI
+232430  Agnes  ->  NAO ACHEI
+315746  Report  ->  NAO ACHEI
+237555  Exposed  ->  NAO ACHEI
+261005  Mafalda  ->  NAO ACHEI
+333545  Too Good to Be True  ->  NAO ACHEI
+295620  The Academy  ->  NAO ACHEI
+346558  TV de Vanguarda  ->  NAO ACHEI
+64653  Distraction  ->  NAO ACHEI
+87795  Morte na Escadaria  ->  NAO ACHEI
+109378  The Crusaders  ->  NAO ACHEI
+330338  Laura  ->  NAO ACHEI
+1971  Sunrise  ->  NAO ACHEI
+63128  As Aventuras de Aquaman  ->  NAO ACHEI
+330758  Metropolis  ->  NAO ACHEI
+67714  Sensitive Skin  ->  NAO ACHEI
+107867  Etheria  ->  NAO ACHEI
+100087  Until Money Do Us Part  ->  NAO ACHEI
+3941  Cake  ->  NAO ACHEI
+346575  Zelda  ->  NAO ACHEI
+28482  Double Take  ->  NAO ACHEI
+346546  13 posterunek 2  ->  NAO ACHEI
+285332  Stokes Twins  ->  NAO ACHEI
+128644  Raja Rani  ->  NAO ACHEI
+258073  Running Man  ->  NAO ACHEI
+285145  Smilla's Sense of Snow  ->  NAO ACHEI
+340937  Blueprint  ->  NAO ACHEI
+317966  Lex  ->  NAO ACHEI
+68478  Great Planes  ->  NAO ACHEI
+100011  Love Island  ->  NAO ACHEI
+326904  Boss  ->  NAO ACHEI
+321222  Snatched  ->  NAO ACHEI
+346578  The Toni Tennille Show  ->  NAO ACHEI
+318296  Inazuma Eleven: Orion's Seal  ->  NAO ACHEI
+220867  Civilisations  ->  NAO ACHEI
+33186  The Force  ->  NAO ACHEI
+201118  Samanyolu  ->  NAO ACHEI
+14157  Teleganticmegavision  ->  NAO ACHEI
+236160  Zip!  ->  NAO ACHEI
+201414  31  ->  NAO ACHEI
+93591  Rozsudek  ->  NAO ACHEI
+346554  Pod gradobiciem pytan  ->  NAO ACHEI
+328407  Behind the Mask  ->  NAO ACHEI
+332474  Athena  ->  NAO ACHEI
+346594  The Oldest View  ->  NAO ACHEI
+346589  JiggiJump  ->  NAO ACHEI
+302587  Solens mat  ->  NAO ACHEI
+346582  Planet Europe  ->  NAO ACHEI
+346608  Girl Abroad  ->  NAO ACHEI
+204311  Again  ->  NAO ACHEI
+6805  The Power of Women  ->  NAO ACHEI
+346599  Here One Moment  ->  NAO ACHEI
+346596  Darling Girls  ->  NAO ACHEI
+78817  101  ->  NAO ACHEI
+307902  Shaolin Heroes  ->  NAO ACHEI
+346555  Shaytanat  ->  NAO ACHEI
+346571  Inanimate Insanity  ->  NAO ACHEI
+346586  Ubongo Kids  ->  NAO ACHEI
+346600  The Savage, Noble Death of Babs Dionne  ->  NAO ACHEI
+346601  Best Offer Wins  ->  NAO ACHEI
+55238  Hvem kan slå Aamodt og Kjus?  ->  NAO ACHEI
+322954  Spårlöst  ->  NAO ACHEI
+299425  Rise & Fall  ->  NAO ACHEI
+340304  New State of Mind  ->  NAO ACHEI
+346528  Donor  ->  NAO ACHEI
+346602  Finlay Donovan is Killing It  ->  NAO ACHEI
+346603  Beyond the Paddock  ->  NAO ACHEI
+346605  So Gay for You  ->  NAO ACHEI
+346604  Dogs, Boys and Other Things I've Cried About  ->  NAO ACHEI
+346607  The One That Got Away with Murder  ->  NAO ACHEI
+346609  The Poison Daughter  ->  NAO ACHEI
+346610  Drowning in Paper Flowers  ->  NAO ACHEI
+346611  Crimson Moth  ->  NAO ACHEI
+346622  Força Heróica  ->  NAO ACHEI
+346591  28 Summers  ->  NAO ACHEI
+346590  The Rumor  ->  NAO ACHEI
+346563  Cafe Firaaq  ->  NAO ACHEI
+289394  Donor  ->  NAO ACHEI
+346525  Tata Carolina  ->  NAO ACHEI
+346508  Dennys: King of New York  ->  NAO ACHEI
+325889  Trade Up  ->  NAO ACHEI
+345466  Dil Darwaish  ->  NAO ACHEI
+339072  Indian Idol Legends Return  ->  NAO ACHEI
+344497  Surviving a Scandal  ->  NAO ACHEI
+343954  Mission: Planète B  ->  NAO ACHEI
+346570  Solta o Lance  ->  NAO ACHEI
+65279  Real Men  ->  NAO ACHEI
+153809  6  ->  NAO ACHEI
+345516  NPC  ->  NAO ACHEI
+32984  Expedition!  ->  NAO ACHEI
+211881  Kukuli  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
