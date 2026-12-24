@@ -43831,7 +43831,7 @@ LISTA DAS SERIES PROCURADAS
 81778  Wartime Crime  ->  NAO ACHEI
 73597  Pura magia  ->  NAO ACHEI
 7351  Nightwatch with Steve Scott  ->  NAO ACHEI
-48566  Why Me  ->  NAO ACHEI
+48566  Why Me?!  ->  NAO ACHEI
 24466  Barely Legal  ->  NAO ACHEI
 228468  Siempre hay un Chileno  ->  NAO ACHEI
 67872  Nosotros los guapos  ->  NAO ACHEI
@@ -80453,6 +80453,75 @@ LISTA DAS SERIES PROCURADAS
 345516  NPC  ->  NAO ACHEI
 32984  Expedition!  ->  NAO ACHEI
 211881  Kukuli  ->  NAO ACHEI
+24060  Leave It to the Girls  ->  NAO ACHEI
+5173  To Tell the Truth  ->  NAO ACHEI
+13797  Cavalo de Ferro  ->  NAO ACHEI
+27563  Three's a Crowd  ->  NAO ACHEI
+16743  O Quinteto do Lado  ->  NAO ACHEI
+45621  Lost & Found  ->  NAO ACHEI
+129065  Histórias Fantásticas  ->  NAO ACHEI
+27029  Problemas de um Pai  ->  NAO ACHEI
+13315  Passe-Partout  ->  NAO ACHEI
+297870  Inheritance  ->  NAO ACHEI
+29944  Revolver  ->  NAO ACHEI
+304891  7  ->  NAO ACHEI
+346533  Wedding Day  ->  NAO ACHEI
+29118  Surprise! It's Edible Incredible!  ->  NAO ACHEI
+346638  Jo vull ser  ->  NAO ACHEI
+76382  Monalisa  ->  NAO ACHEI
+17250  Taste of America  ->  NAO ACHEI
+34810  Boom!  ->  NAO ACHEI
+3841  Love to Love  ->  NAO ACHEI
+345883  Crash Test Dummies  ->  NAO ACHEI
+346675  Dil Dosti Duniyadaari  ->  NAO ACHEI
+231685  Office  ->  NAO ACHEI
+262161  Joker  ->  NAO ACHEI
+13024  Jet Set  ->  NAO ACHEI
+281591  Start Music  ->  NAO ACHEI
+139500  45  ->  NAO ACHEI
+322081  Innocent  ->  NAO ACHEI
+204821  48  ->  NAO ACHEI
+158663  10  ->  NAO ACHEI
+346626  It's a Wonderful Life  ->  NAO ACHEI
+202163  Black Gold  ->  NAO ACHEI
+346711  Jan, Jans en de kinderen  ->  NAO ACHEI
+346642  The Songwriters  ->  NAO ACHEI
+28568  4  ->  NAO ACHEI
+219882  Æði  ->  NAO ACHEI
+135962  Batalha de Gerações  ->  NAO ACHEI
+202352  Meet Marry Murder  ->  NAO ACHEI
+278628  Bounty Hunters  ->  NAO ACHEI
+339661  Celebrity  ->  NAO ACHEI
+346731  Bugbo  ->  NAO ACHEI
+346724  Joseph Rosendo's Steppin' Out  ->  NAO ACHEI
+318214  Live  ->  NAO ACHEI
+346710  Ciciki  ->  NAO ACHEI
+346737  The Captive's War  ->  NAO ACHEI
+346732  The Weekend View  ->  NAO ACHEI
+346680  Der Sat.1-Fertiggerichte-Check!  ->  NAO ACHEI
+48479  Küçük Aga  ->  NAO ACHEI
+156438  De Bachelor  ->  NAO ACHEI
+346683  Mulagi Pasant Aahe  ->  NAO ACHEI
+346767  Vishakha  ->  NAO ACHEI
+346736  The Stormlight Archive  ->  NAO ACHEI
+346634  Empress of Flames  ->  NAO ACHEI
+329768  Sex Box  ->  NAO ACHEI
+34016  Hitched  ->  NAO ACHEI
+346753  Things That Go Bump in the Night  ->  NAO ACHEI
+332943  Part Timers  ->  NAO ACHEI
+265  Clangers  ->  NAO ACHEI
+336437  Maison Tabou  ->  NAO ACHEI
+346759  Afobaje  ->  NAO ACHEI
+346741  Ravenloft  ->  NAO ACHEI
+208134  Mila Raconte: Mille et une Histoires  ->  NAO ACHEI
+309864  The Winner Takes It All  ->  NAO ACHEI
+346735  Megastructures: Behind the Build  ->  NAO ACHEI
+205589  Bastan Basla  ->  NAO ACHEI
+242994  Petits plats en équilibre  ->  NAO ACHEI
+75854  The Killing Season  ->  NAO ACHEI
+346645  Seiren  ->  NAO ACHEI
+346679  Tonttu Toljanterin tuhmaikä  ->  NAO ACHEI
+346704  Halloween Wars: Hayride of Horror  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
