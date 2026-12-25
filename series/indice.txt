@@ -13683,7 +13683,7 @@ LISTA DAS SERIES PROCURADAS
 114793  Sallies historier  ->  NAO ACHEI
 119198  Sitges  ->  NAO ACHEI
 2587  Smile  ->  NAO ACHEI
-8927  The joulukalenteri  ->  NAO ACHEI
+8927  The Joulukalenteri  ->  NAO ACHEI
 711  Threat Matrix  ->  NAO ACHEI
 13399  Timothy Vai à Escola  ->  NAO ACHEI
 2381  The Tracy Morgan Show  ->  NAO ACHEI
@@ -36542,7 +36542,7 @@ LISTA DAS SERIES PROCURADAS
 66292  Big Little Lies  ->  13 episodios
 61450  Strange Empire  ->  NAO ACHEI
 65982  Blockbustaz  ->  NAO ACHEI
-62823  Pânico: A Série  ->  29 episodios
+62823  Pânico: A Série de TV  ->  29 episodios
 155735  Hear Me Out  ->  NAO ACHEI
 236331  Nothing Much to Do  ->  NAO ACHEI
 62620  No Offence!  ->  NAO ACHEI
@@ -69142,7 +69142,7 @@ LISTA DAS SERIES PROCURADAS
 220458  The Saturday Show with Jonathan Capehart  ->  NAO ACHEI
 12147  Blokesworld  ->  NAO ACHEI
 286137  Isak og Koia - en røverhistorie  ->  NAO ACHEI
-245091  Commandant Saint-Barth  ->  NAO ACHEI
+245091  Saint Barth  ->  NAO ACHEI
 338382  Buenas Noticias  ->  NAO ACHEI
 338960  Project Deadzone  ->  NAO ACHEI
 335272  Uthando Nes'thembu  ->  NAO ACHEI
@@ -70914,7 +70914,7 @@ LISTA DAS SERIES PROCURADAS
 302124  Prípady Jirího Markovice  ->  NAO ACHEI
 218128  Money Maker  ->  NAO ACHEI
 300748  Magnolia Table: At the Farm  ->  NAO ACHEI
-299258  Malin Fors  ->  NAO ACHEI
+299258  Tainted  ->  NAO ACHEI
 315416  Get a Little Out There with Alex Honnold  ->  NAO ACHEI
 304550  Os Assassinatos de Gilgo Beach  ->  NAO ACHEI
 254872  Yeh Na Thi Hamari Qismat  ->  NAO ACHEI
@@ -80023,7 +80023,7 @@ LISTA DAS SERIES PROCURADAS
 345821  Joakim/Kanutte  ->  NAO ACHEI
 314008  Gyuri  ->  NAO ACHEI
 7536  Veeranwali  ->  NAO ACHEI
-345917  Title Merge Submission  ->  NAO ACHEI
+345917  OT No.8  ->  NAO ACHEI
 335209  Pietentijd  ->  NAO ACHEI
 338072  Noskhe Azmayeshi  ->  NAO ACHEI
 254484  Tot het Einde  ->  NAO ACHEI
@@ -80399,7 +80399,7 @@ LISTA DAS SERIES PROCURADAS
 220867  Civilisations  ->  NAO ACHEI
 33186  The Force  ->  NAO ACHEI
 201118  Samanyolu  ->  NAO ACHEI
-14157  Teleganticmegavision  ->  NAO ACHEI
+14157  Telegantic Megavision  ->  NAO ACHEI
 236160  Zip!  ->  NAO ACHEI
 201414  31  ->  NAO ACHEI
 93591  Rozsudek  ->  NAO ACHEI
@@ -80522,6 +80522,88 @@ LISTA DAS SERIES PROCURADAS
 346645  Seiren  ->  NAO ACHEI
 346679  Tonttu Toljanterin tuhmaikä  ->  NAO ACHEI
 346704  Halloween Wars: Hayride of Horror  ->  NAO ACHEI
+26741  Take a Chance  ->  NAO ACHEI
+346858  Men in Crisis  ->  NAO ACHEI
+230687  Circus  ->  NAO ACHEI
+324218  Most Wanted  ->  NAO ACHEI
+7722  Sam  ->  NAO ACHEI
+10111  Billy  ->  NAO ACHEI
+8655  V: Os Extraterrestres no Planeta Terra  ->  NAO ACHEI
+33930  Snakes and Ladders  ->  NAO ACHEI
+68941  Chef!  ->  NAO ACHEI
+282390  Kate  ->  NAO ACHEI
+51075  Patika  ->  NAO ACHEI
+216662  Eva & Adam  ->  NAO ACHEI
+46162  Gabriela  ->  NAO ACHEI
+13100  Loft story  ->  NAO ACHEI
+45234  H  ->  NAO ACHEI
+101293  Brigade des mineurs  ->  NAO ACHEI
+27434  Fresh Gear  ->  NAO ACHEI
+298875  At the Faber  ->  NAO ACHEI
+123697  El precio justo  ->  NAO ACHEI
+1975  This Week  ->  NAO ACHEI
+46052  X  ->  NAO ACHEI
+155743  Liar  ->  NAO ACHEI
+9989  The Metropolitan Opera Presents  ->  NAO ACHEI
+63699  Utopia  ->  NAO ACHEI
+23321  Nuts Entertainment  ->  NAO ACHEI
+116822  Heritage  ->  NAO ACHEI
+31411  Campus  ->  NAO ACHEI
+208146  180°  ->  NAO ACHEI
+220347  Orion  ->  NAO ACHEI
+342996  Double Take  ->  NAO ACHEI
+15380  National Bingo Night  ->  NAO ACHEI
+205468  Voor hetzelfde geld  ->  NAO ACHEI
+346155  Game Changers  ->  NAO ACHEI
+316529  The Sound  ->  NAO ACHEI
+346888  VOS  ->  NAO ACHEI
+225447  Perfect  ->  NAO ACHEI
+346883  OverSimplified  ->  NAO ACHEI
+46442  +Show  ->  NAO ACHEI
+256184  Wir müssen reden!  ->  NAO ACHEI
+346895  Unplugged  ->  NAO ACHEI
+36001  F  ->  NAO ACHEI
+23439  Market Kitchen  ->  NAO ACHEI
+37532  99  ->  NAO ACHEI
+117893  The Traitors: Netherlands  ->  NAO ACHEI
+334792  Tough Love: Co-Ed  ->  NAO ACHEI
+31235  Surviving Disaster  ->  NAO ACHEI
+16279  Hannity  ->  NAO ACHEI
+153871  Gora  ->  NAO ACHEI
+139433  Gazebo  ->  NAO ACHEI
+219234  Follow Me  ->  NAO ACHEI
+41983  Coal  ->  NAO ACHEI
+203518  Zbornica  ->  NAO ACHEI
+346832  Parwana  ->  NAO ACHEI
+346879  La Fête de la musique  ->  NAO ACHEI
+346920  Ask Ekmek Hayaller  ->  NAO ACHEI
+346794  Fire on Fire  ->  NAO ACHEI
+235755  Dini's Wedding  ->  NAO ACHEI
+294148  After  ->  NAO ACHEI
+346852  The (Complete and Verified) History of Estonia  ->  NAO ACHEI
+202338  Bath Tubbies  ->  NAO ACHEI
+346911  Gabby  ->  NAO ACHEI
+346818  The Devil Between Us  ->  NAO ACHEI
+87535  Comando Elite  ->  NAO ACHEI
+219796  101  ->  NAO ACHEI
+294879  Survival Mode  ->  NAO ACHEI
+346869  Ude Ga Ambe  ->  NAO ACHEI
+346781  Lakshmi Mere Aangan Ki  ->  NAO ACHEI
+346934  Debi Boron  ->  NAO ACHEI
+83892  Petit Ours Brun  ->  NAO ACHEI
+96482  33  ->  NAO ACHEI
+322443  Open Heart  ->  NAO ACHEI
+346882  Joe Jackson: The Manager, the Mythology, the Legend  ->  NAO ACHEI
+346793  NFL Play Action  ->  NAO ACHEI
+346916  Hells Angels: At War  ->  NAO ACHEI
+346905  The Adventures of Toby & Jane  ->  NAO ACHEI
+332634  Obsessão  ->  NAO ACHEI
+338240  Kongehuse i krise  ->  NAO ACHEI
+342753  TATsache  ->  NAO ACHEI
+70234  The Fifties  ->  NAO ACHEI
+346919  Know  ->  NAO ACHEI
+346871  Classroom of the Elite  ->  NAO ACHEI
+346816  The Bounty  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
