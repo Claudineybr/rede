@@ -70511,7 +70511,7 @@ LISTA DAS SERIES PROCURADAS
 297262  Confessions of a Steroid Gang  ->  NAO ACHEI
 296512  Volte Sempre  ->  NAO ACHEI
 131195  Femme, je te tue  ->  NAO ACHEI
-297240  The Box  ->  NAO ACHEI
+297240  Boksen Danmark  ->  NAO ACHEI
 303531  Nectarhouse  ->  NAO ACHEI
 281818  Septante Et Un Duo  ->  NAO ACHEI
 255019  Wilde Liefde  ->  NAO ACHEI
@@ -80604,6 +80604,90 @@ LISTA DAS SERIES PROCURADAS
 346919  Know  ->  NAO ACHEI
 346871  Classroom of the Elite  ->  NAO ACHEI
 346816  The Bounty  ->  NAO ACHEI
+29651  The Jo Stafford Show  ->  NAO ACHEI
+21529  Stage 7  ->  NAO ACHEI
+30655  The Bob Crosby Show  ->  NAO ACHEI
+29021  Bowler  ->  NAO ACHEI
+283159  Ivor the Engine  ->  NAO ACHEI
+5625  City Lights  ->  NAO ACHEI
+157014  Our House  ->  NAO ACHEI
+270854  Delta  ->  NAO ACHEI
+272417  Phoenix  ->  NAO ACHEI
+343292  Side by Side  ->  NAO ACHEI
+56273  Luv  ->  NAO ACHEI
+12461  Polícias e Ladrões  ->  NAO ACHEI
+138569  Diva  ->  NAO ACHEI
+223365  Renascer  ->  NAO ACHEI
+237313  Queens  ->  NAO ACHEI
+136137  The Larkins  ->  NAO ACHEI
+1050  The Games  ->  NAO ACHEI
+16329  Marisol  ->  NAO ACHEI
+117531  The Demon Headmaster  ->  NAO ACHEI
+319296  O Homem Proibido  ->  NAO ACHEI
+102625  Ana  ->  22 episodios
+227841  Bicho do Mato  ->  NAO ACHEI
+46620  Destino  ->  NAO ACHEI
+731  Un gars, une fille  ->  NAO ACHEI
+333631  Cautiva  ->  NAO ACHEI
+5169  Playdate  ->  NAO ACHEI
+302621  Tijl Uilenspiegel  ->  NAO ACHEI
+82506  Belphégor  ->  NAO ACHEI
+62449  M  ->  NAO ACHEI
+315835  Alexander  ->  NAO ACHEI
+33641  Double Up  ->  NAO ACHEI
+312978  Filter  ->  NAO ACHEI
+211721  Clean Sweep  ->  NAO ACHEI
+310242  Crimes of Passion  ->  NAO ACHEI
+157210  Growing Up  ->  NAO ACHEI
+5592  Are You Smarter Than a 5th Grader?  ->  NAO ACHEI
+347029  That White People Shit  ->  NAO ACHEI
+67922  30+  ->  NAO ACHEI
+17364  Lincoln  ->  NAO ACHEI
+76556  Two Sides  ->  NAO ACHEI
+79831  Cupido  ->  NAO ACHEI
+136957  The Love Trap  ->  NAO ACHEI
+72093  Perfect  ->  NAO ACHEI
+217233  Night  ->  NAO ACHEI
+346995  Dusk  ->  NAO ACHEI
+139623  Game of Talents  ->  NAO ACHEI
+65203  40  ->  NAO ACHEI
+346922  Combate  ->  NAO ACHEI
+346997  Night World  ->  NAO ACHEI
+340096  The Intern  ->  NAO ACHEI
+128021  Misja  ->  NAO ACHEI
+285542  Os Mistérios de Dorothy  ->  NAO ACHEI
+347006  Nature Sounds: Make More Noise  ->  NAO ACHEI
+44885  Primera Dama  ->  NAO ACHEI
+101873  Black  ->  NAO ACHEI
+109703  GPS  ->  NAO ACHEI
+275900  Catch  ->  NAO ACHEI
+315476  Interface  ->  NAO ACHEI
+346984  Anschi, Karl-Heinz & Co.  ->  NAO ACHEI
+347004  Le cercle de minuit  ->  NAO ACHEI
+346994  Les vainqueurs de l'année  ->  NAO ACHEI
+346964  Premas Rang Yave  ->  NAO ACHEI
+234245  Mongo e Drongo  ->  NAO ACHEI
+346976  Julia Child - Cooking with Master Chefs  ->  NAO ACHEI
+303111  Andy & Melisa  ->  NAO ACHEI
+293182  KISS  ->  NAO ACHEI
+346999  Le GastroComiche  ->  NAO ACHEI
+347000  IRL Inn  ->  NAO ACHEI
+236735  Mind over Matter  ->  NAO ACHEI
+346998  Cocina Conmigo  ->  NAO ACHEI
+346975  Fool Night  ->  NAO ACHEI
+346980  Mükemmel Anneler  ->  NAO ACHEI
+250558  Shrink  ->  NAO ACHEI
+113821  Japan  ->  NAO ACHEI
+347023  How Do I Look? Asia  ->  NAO ACHEI
+255477  3000  ->  NAO ACHEI
+346947  Lo Que Sea X La Boda  ->  NAO ACHEI
+346959  Hinterm Etikett  ->  NAO ACHEI
+345825  Freshmen  ->  NAO ACHEI
+340060  Late Night Sverige  ->  NAO ACHEI
+73321  The King of Fighters: Destiny  ->  NAO ACHEI
+346937  Canta, Luan  ->  NAO ACHEI
+223252  Australian Crime Stories  ->  NAO ACHEI
+90203  29  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
