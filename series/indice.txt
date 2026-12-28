@@ -29949,7 +29949,7 @@ LISTA DAS SERIES PROCURADAS
 105464  Cvat lipe na Balkanu  ->  NAO ACHEI
 136290  Hacktion  ->  NAO ACHEI
 214560  Portugal Tal & Qual  ->  NAO ACHEI
-43087  Sullivan & Son  ->  NAO ACHEI
+43087  Sullivan & Filho  ->  NAO ACHEI
 42193  Loja Sombria  ->  NAO ACHEI
 43145  Frontier Guard  ->  NAO ACHEI
 4080  Star Trek: Odyssey  ->  NAO ACHEI
@@ -62370,7 +62370,7 @@ LISTA DAS SERIES PROCURADAS
 220819  Sortez-moi d'ici!  ->  NAO ACHEI
 23840  Crimewatch Live  ->  NAO ACHEI
 292771  MK-X  ->  NAO ACHEI
-247721  Teacup  ->  NAO ACHEI
+247721  Teacup - O Impostor  ->  NAO ACHEI
 127732  Pizza Wars  ->  NAO ACHEI
 225967  Sanzelize Dügün Salonu  ->  NAO ACHEI
 226087  Derin Mor  ->  NAO ACHEI
@@ -68897,7 +68897,7 @@ LISTA DAS SERIES PROCURADAS
 320576  Fantus og kjøkkenmaskinene  ->  NAO ACHEI
 285012  Muero por Marilú  ->  NAO ACHEI
 218078  Leo Talks  ->  NAO ACHEI
-284558  Kill Jackie  ->  NAO ACHEI
+284558  Kill Jackie: Acerto de Contas  ->  NAO ACHEI
 280897  Maloney  ->  NAO ACHEI
 119674  Insomnie  ->  NAO ACHEI
 273047  Bureau Maastricht  ->  NAO ACHEI
@@ -72029,7 +72029,7 @@ LISTA DAS SERIES PROCURADAS
 297965  Norges smarteste realitydeltaker  ->  NAO ACHEI
 319431  Street-Catz  ->  NAO ACHEI
 315008  Psycho Saiyaan  ->  NAO ACHEI
-320759  Sonra Gözler Görür  ->  NAO ACHEI
+320759  Além do que os olhos veem  ->  NAO ACHEI
 314371  My Two Cars  ->  NAO ACHEI
 314360  Yaga  ->  NAO ACHEI
 305354  Jagadhatri  ->  NAO ACHEI
@@ -80783,6 +80783,76 @@ LISTA DAS SERIES PROCURADAS
 291957  Campaign  ->  NAO ACHEI
 347111  Young & Gifted  ->  NAO ACHEI
 284735  1995  ->  NAO ACHEI
+238121  Candid Camera  ->  NAO ACHEI
+38165  Thundercats  ->  26 episodios
+29596  Linha Dura  ->  NAO ACHEI
+41538  Valentina  ->  NAO ACHEI
+256092  Gladiadores Americanos  ->  NAO ACHEI
+93520  O Fantasma Escritor  ->  26 episodios
+35445  The Rag Trade  ->  NAO ACHEI
+216551  Lost & Found  ->  NAO ACHEI
+282232  As Pupilas do Senhor Reitor  ->  NAO ACHEI
+122458  Wipeout  ->  NAO ACHEI
+158415  Pantanal  ->  NAO ACHEI
+347244  Benedek Elek meséi  ->  NAO ACHEI
+271865  The Big Time  ->  NAO ACHEI
+94481  Blockbusters  ->  NAO ACHEI
+107600  The Cruise  ->  NAO ACHEI
+66649  Nina  ->  NAO ACHEI
+133031  La traición  ->  NAO ACHEI
+118552  Into the Unknown  ->  NAO ACHEI
+305465  Hype  ->  NAO ACHEI
+99282  The Stranger  ->  8 episodios
+28776  Dirty Rotten Cheater  ->  NAO ACHEI
+62626  Richie Rich  ->  NAO ACHEI
+347230  Plight of the Independent Filmmaker  ->  NAO ACHEI
+260237  Random  ->  NAO ACHEI
+347201  Makový muzícek  ->  NAO ACHEI
+286212  Journey to the West  ->  NAO ACHEI
+137913  La cour des grands  ->  NAO ACHEI
+80719  100 días para enamorarse  ->  NAO ACHEI
+90878  Dertigers  ->  NAO ACHEI
+5069  Fun Factory  ->  NAO ACHEI
+76952  The Falcon and the Dove  ->  NAO ACHEI
+347186  Nasreddin Hodja: The Time Traveler  ->  NAO ACHEI
+347226  Hitbaby  ->  NAO ACHEI
+38463  Underwater Universe  ->  NAO ACHEI
+18665  Ngayon at kailanman  ->  NAO ACHEI
+31997  Where Is Elisa?  ->  NAO ACHEI
+34459  Young, Dumb and Living Off Mum  ->  NAO ACHEI
+40233  First Edition  ->  NAO ACHEI
+344249  This Time Next Year  ->  NAO ACHEI
+347197  Dada a Dodo  ->  NAO ACHEI
+70500  Long Lost Family  ->  NAO ACHEI
+68444  Meet the Parents  ->  NAO ACHEI
+53462  12  ->  NAO ACHEI
+46307  The Taste  ->  NAO ACHEI
+322070  Senhores das Armas  ->  NAO ACHEI
+207284  The Series  ->  NAO ACHEI
+346867  Majesty  ->  NAO ACHEI
+194652  Firefighters  ->  NAO ACHEI
+347133  Kaksosenergiaa  ->  NAO ACHEI
+221508  Back in Time for the Corner Shop  ->  NAO ACHEI
+28954  THE  ->  NAO ACHEI
+347212  Fred Strangebone's World of Murder, Mystery and Murder  ->  NAO ACHEI
+255150  Pituca sin lucas  ->  NAO ACHEI
+347185  Walter Cronkite with the News  ->  NAO ACHEI
+293120  Halln  ->  NAO ACHEI
+323297  Ishk Dum Aur Idli Rasam  ->  NAO ACHEI
+312019  Far and Wide  ->  NAO ACHEI
+347174  Inside Unit 731: Japan's Secret Human Experiments  ->  NAO ACHEI
+347155  Gate  ->  NAO ACHEI
+347207  Ruffly  ->  NAO ACHEI
+344608  Holey Moley - Minigolf Extreme  ->  NAO ACHEI
+18344  My Camp Rock  ->  NAO ACHEI
+347132  Being Uli Hoeneß  ->  NAO ACHEI
+336543  1 Euro House  ->  NAO ACHEI
+275588  Listing Melbourne  ->  NAO ACHEI
+208141  En have i gave  ->  NAO ACHEI
+343829  Sócrates Brasileiro  ->  NAO ACHEI
+318221  Dutchie Shore  ->  NAO ACHEI
+230609  3 Familias  ->  NAO ACHEI
+347152  Strada Stretta  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
@@ -80833,6 +80903,7 @@ LISTA DAS SERIES PROCURADAS
 80105  ->  NAO ACHEI
 82206  ->  NAO ACHEI
 82792  ->  NAO ACHEI
+82884  ->  NAO ACHEI
 87966  ->  NAO ACHEI
 88737  ->  NAO ACHEI
 96246  ->  NAO ACHEI
