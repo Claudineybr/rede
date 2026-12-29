@@ -68389,7 +68389,7 @@ LISTA DAS SERIES PROCURADAS
 286083  Bidaah  ->  NAO ACHEI
 261094  Ifrit  ->  NAO ACHEI
 278413  0.5D  ->  NAO ACHEI
-279815  Polis Evo: Matyam  ->  NAO ACHEI
+279815  Mat Yam: Polis Evo  ->  NAO ACHEI
 240281  Evolver  ->  NAO ACHEI
 287351  Atmaram Insights  ->  NAO ACHEI
 279884  Rafa  ->  NAO ACHEI
@@ -80853,6 +80853,55 @@ LISTA DAS SERIES PROCURADAS
 318221  Dutchie Shore  ->  NAO ACHEI
 230609  3 Familias  ->  NAO ACHEI
 347152  Strada Stretta  ->  NAO ACHEI
+14508  Break the Bank  ->  NAO ACHEI
+24957  House Party  ->  NAO ACHEI
+1151  The Doctors  ->  NAO ACHEI
+750  Where the Heart Is  ->  NAO ACHEI
+288176  Hometown  ->  NAO ACHEI
+34942  As Aventuras de Bill & Ted  ->  NAO ACHEI
+323874  Your Number's Up  ->  NAO ACHEI
+75913  The Comedians  ->  NAO ACHEI
+12731  Volver a empezar  ->  NAO ACHEI
+72621  Harem  ->  NAO ACHEI
+126227  Little Miss  ->  NAO ACHEI
+347256  A Nice Day at the Office  ->  NAO ACHEI
+13227  If...  ->  NAO ACHEI
+44846  The Works  ->  NAO ACHEI
+345274  Sputnik  ->  NAO ACHEI
+292233  La hija del mariachi  ->  NAO ACHEI
+337817  La dársena de poniente  ->  NAO ACHEI
+225098  The Line  ->  NAO ACHEI
+15567  The Wall  ->  NAO ACHEI
+223748  Nunca es tarde  ->  NAO ACHEI
+347262  SuperMarioLogan  ->  NAO ACHEI
+197649  Einfach Mensch  ->  NAO ACHEI
+131521  Sabor à Prova  ->  NAO ACHEI
+25404  Monica: Still Standing  ->  NAO ACHEI
+136522  Art Attack: Modo desafío  ->  NAO ACHEI
+12716  Ođđasat  ->  NAO ACHEI
+339291  Million Dollar Island  ->  NAO ACHEI
+58926  Dama y obrero  ->  NAO ACHEI
+13422  Kris  ->  NAO ACHEI
+274630  The Reunion  ->  NAO ACHEI
+216655  Driver  ->  NAO ACHEI
+6039  Traffic Cops  ->  NAO ACHEI
+347296  Rimakauhua ja rakkautta  ->  NAO ACHEI
+347328  Whitepine  ->  NAO ACHEI
+83014  Camelia La Texana  ->  NAO ACHEI
+347329  Vila Albuquerque  ->  NAO ACHEI
+347248  Bunch of Friends  ->  NAO ACHEI
+347271  Gangista  ->  NAO ACHEI
+64842  The Woodsmen  ->  NAO ACHEI
+347291  Genghis: Birth of an Empire  ->  NAO ACHEI
+347345  Tame Me If You Can  ->  NAO ACHEI
+77971  Quo Vadis  ->  NAO ACHEI
+345496  Baddies: The Originals  ->  NAO ACHEI
+347159  The Sandbox: OIIA OIIA Spinning Cat  ->  NAO ACHEI
+289351  Bo bedre billigt  ->  NAO ACHEI
+344418  Kolhapur Killing  ->  NAO ACHEI
+346795  Kaalchakra - Paap Ka Bandhan  ->  NAO ACHEI
+30577  O Mundo de Elmo  ->  NAO ACHEI
+243126  As Grandes Aventuras de Ênio e Beto  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
