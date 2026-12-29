@@ -1,7 +1,7 @@
 ===================================================================
   CLAUFLIX - FILMES NO CNVODS (descobertos pelo nome do arquivo)
-  Filmes testados: 33902   |   Arquivos achados: 24932
-  Filmes sem resultado: 8970
+  Filmes testados: 33907   |   Arquivos achados: 24932
+  Filmes sem resultado: 8975
 ===================================================================
 
   Como funciona: o servidor guarda os filmes como
