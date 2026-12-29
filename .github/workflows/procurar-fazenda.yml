@@ -1,0 +1,217 @@
+name: Procurar Filmes Fazenda
+
+on:
+  schedule:
+    - cron: '0 15 * * *'   # todo dia as 15:00 UTC
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: "Quantos candidatos por run"
+        default: "300"
+      paralelo:
+        description: "Requisicoes simultaneas"
+        default: "12"
+      auto_run:
+        description: "Auto-chain ativo?"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  sondar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sondar fazenda
+        env:
+          LOTE: ${{ inputs.lote }}
+          PAR: ${{ inputs.paralelo }}
+        run: |
+          python3 - <<'PY'
+          import os, re, urllib.request, concurrent.futures, time
+
+          TOKEN = "s21expires11365uslink1578l2"
+          FOLDERS = ["flm21", "flm25", "locfilmes"]
+          LOTE = int(os.environ.get("LOTE") or "300")
+          PAR = int(os.environ.get("PAR") or "12")
+
+          def camel(s):
+              return ''.join(w[:1].upper()+w[1:] for w in re.split(r'[^A-Za-z0-9]+', s) if w)
+
+          def variants(title, year):
+              low = re.sub(r'[^a-z0-9]', '', title.lower())
+              c = camel(title)
+              out = set()
+              for base in (low, c):
+                  for suf in ("", "dub"):
+                      out.add(f"{base}{year}{suf}")
+              # hifenado (locfilmes)
+              out.add(re.sub(r'[^A-Za-z0-9]+', '-', title).strip('-') + f"-{year}" if False else None)
+              out.discard(None)
+              # variante hifenada simples
+              out.add(f"{title.replace(' ','-')}-{year}")
+              return out
+
+          # ler candidatos
+          cand = []
+          with open("fazenda_candidatos.txt", encoding="utf-8") as f:
+              for line in f:
+                  line=line.rstrip("\n")
+                  if not line.strip():
+                      continue
+                  parts=line.split("\t")
+                  if len(parts)>=2:
+                      cand.append((parts[0].strip(), parts[1].strip()))
+                  else:
+                      m=re.match(r'^(.*)\s*\((\d{4})\)\s*$', line.strip())
+                      if m:
+                          cand.append((m.group(1).strip(), m.group(2).strip()))
+
+          lote = cand[:LOTE]
+          resto = cand[LOTE:]
+
+          hits = []
+          def probe(pair):
+              title, year = pair
+              vs = variants(title, year)
+              for folder in FOLDERS:
+                  for v in vs:
+                      url = f"https://afazenda.playhdlugo.online/tokem.mp4?e=/token:{TOKEN}/{folder}/{v}.mp4"
+                      try:
+                          req = urllib.request.Request(url, headers={"Range":"bytes=0-1"})
+                          with urllib.request.urlopen(req, timeout=12) as r:
+                              if r.status in (200, 206):
+                                  return (title, year, url)
+                      except Exception:
+                          pass
+              return None
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=PAR) as ex:
+              for res in concurrent.futures.as_completed({ex.submit(probe, p): p for p in lote}):
+                  r = res.result()
+                  if r:
+                      hits.append(r)
+                      print("HIT:", r[0], r[1], "->", r[2])
+
+          # salvar hits
+          with open("/tmp/hits.tsv", "w", encoding="utf-8") as out:
+              for title, year, url in hits:
+                  out.write(f"{title}\t{year}\t{url}\n")
+
+          # salvar resto
+          with open("/tmp/candidatos_resto.txt", "w", encoding="utf-8") as out:
+              for title, year in resto:
+                  out.write(f"{title}\t{year}\n")
+
+          # contar faltantes
+          with open("/tmp/faltam.txt", "w") as out:
+              out.write(str(len(resto)))
+
+          print(f"Processados: {len(lote)} | Hits: {len(hits)} | Restantes: {len(resto)}")
+          PY
+
+      - name: Commit do progresso
+        run: |
+          set -uo pipefail
+          BRANCH="${GITHUB_REF_NAME}"
+          # salvar locais
+          cp -f fazenda_candidatos.txt /tmp/cand_local.txt 2>/dev/null || true
+          cp -f fazenda_achados.tsv /tmp/achados_local.tsv 2>/dev/null || true
+          # aplicar resto como candidatos
+          if [ -f /tmp/candidatos_resto.txt ]; then
+            cp -f /tmp/candidatos_resto.txt fazenda_candidatos.txt
+          else
+            : > fazenda_candidatos.txt
+          fi
+          # anexar hits
+          if [ -s /tmp/hits.tsv ]; then
+            cat /tmp/hits.tsv >> fazenda_achados.tsv
+            # dedup
+            if [ -f fazenda_achados.tsv ]; then
+              awk '!seen[$0]++' fazenda_achados.tsv > /tmp/achados_dedup.tsv && mv /tmp/achados_dedup.tsv fazenda_achados.tsv
+            fi
+          fi
+          # garantir arquivo existe
+          touch fazenda_achados.tsv
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          for i in 1 2 3 4 5; do
+            git add fazenda_candidatos.txt fazenda_achados.tsv
+            if git diff --cached --quiet; then
+              echo "Nada novo para commitar."
+              break
+            fi
+            git commit -m "Procurar fazenda: lote processado" || true
+            git fetch origin "$BRANCH" || true
+            git rebase "origin/$BRANCH" 2>/dev/null || {
+              # juntar em vez de abortar
+              git rebase --abort 2>/dev/null || true
+              git reset --hard "origin/$BRANCH"
+              # restaurar candidatos (juntar local+remoto)
+              if [ -f /tmp/cand_local.txt ]; then
+                cat /tmp/cand_local.txt fazenda_candidatos.txt 2>/dev/null | awk '!seen[$0]++' > /tmp/cand_merged.txt
+                mv /tmp/cand_merged.txt fazenda_candidatos.txt
+              fi
+              # restaurar achados (juntar)
+              if [ -f /tmp/achados_local.tsv ]; then
+                cat /tmp/achados_local.tsv fazenda_achados.tsv 2>/dev/null | awk '!seen[$0]++' > /tmp/achados_merged.tsv
+                mv /tmp/achados_merged.tsv fazenda_achados.tsv
+              fi
+              git add fazenda_candidatos.txt fazenda_achados.tsv
+              git commit -m "Procurar fazenda: lote (juntado)" || true
+            }
+            if git push origin "HEAD:$BRANCH"; then
+              echo "Push OK"
+              break
+            fi
+            sleep 10
+          done
+
+      - name: Disparar próxima run (se fila não vazia)
+        if: |
+          success() &&
+          (
+            github.event_name == 'schedule' ||
+            github.event_name == 'push' ||
+            inputs.auto_run == true ||
+            inputs.auto_run == 'true'
+          )
+        env:
+          GH_TOKEN: ${{ secrets.PAT_CHAIN }}
+          REPO: ${{ github.repository }}
+          LOTE_IN: ${{ inputs.lote || '300' }}
+          PAR_IN: ${{ inputs.paralelo || '12' }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "PAT_CHAIN nao configurado: sem auto-chain."
+            exit 0
+          fi
+          FALTAM=$(cat /tmp/faltam.txt 2>/dev/null || echo 0)
+          echo "Faltam: $FALTAM"
+          if [ "${FALTAM:-0}" -le 0 ]; then
+            echo "Fila vazia, encerrando."
+            exit 0
+          fi
+          LIMITE_ISO=$(date -u -d '60 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          RECENTES=$(gh run list --workflow="procurar-fazenda.yml" \
+            --event workflow_dispatch --limit 100 \
+            --json createdAt \
+            --jq "[.[] | select(.createdAt > \"$LIMITE_ISO\")] | length" \
+            --repo "$REPO" 2>/dev/null || echo 0)
+          echo "Encadeamentos na ultima hora: $RECENTES"
+          if [ "${RECENTES:-0}" -ge 60 ]; then
+            echo "Limite por hora atingido."
+            exit 0
+          fi
+          sleep 30
+          gh workflow run "procurar-fazenda.yml" --repo "$REPO" --ref "${{ github.ref_name }}" \
+            -f auto_run=true -f lote="$LOTE_IN" -f paralelo="$PAR_IN"
