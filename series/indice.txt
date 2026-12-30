@@ -46728,7 +46728,7 @@ LISTA DAS SERIES PROCURADAS
 89866  Christina Reforma  ->  NAO ACHEI
 10256  The Clay Cole Show  ->  NAO ACHEI
 97724  Spides  ->  NAO ACHEI
-79413  The Weekly: A História por trás da Notícia  ->  NAO ACHEI
+79413  The Weekly  ->  NAO ACHEI
 335813  Gnomes  ->  NAO ACHEI
 124877  The Secret Life of Pets  ->  NAO ACHEI
 68619  Haas Das se Nuuskas  ->  NAO ACHEI
@@ -80902,6 +80902,76 @@ LISTA DAS SERIES PROCURADAS
 346795  Kaalchakra - Paap Ka Bandhan  ->  NAO ACHEI
 30577  O Mundo de Elmo  ->  NAO ACHEI
 243126  As Grandes Aventuras de Ênio e Beto  ->  NAO ACHEI
+75758  Perdidos no Espaço  ->  28 episodios
+10323  A Cidade dos Anjos  ->  NAO ACHEI
+31244  Sara  ->  NAO ACHEI
+22696  Time of My Life  ->  NAO ACHEI
+207924  Solo  ->  NAO ACHEI
+42849  After Hours  ->  NAO ACHEI
+63039  A Última Fronteira  ->  13 episodios
+292215  Julie  ->  NAO ACHEI
+309544  Split Second  ->  NAO ACHEI
+105733  Éramos Seis  ->  NAO ACHEI
+347365  The Ravelled Thread  ->  NAO ACHEI
+347366  Object Z Returns  ->  NAO ACHEI
+30285  Safe Harbor  ->  NAO ACHEI
+344972  Popstars  ->  NAO ACHEI
+254662  Xeque-Mate  ->  NAO ACHEI
+68394  Em Busca de Watership Down  ->  NAO ACHEI
+230371  Infamia  ->  8 episodios
+101463  Al rojo vivo  ->  NAO ACHEI
+243891  Finders Keepers  ->  NAO ACHEI
+13880  Oliver Twist  ->  NAO ACHEI
+14971  Alphabet Soup  ->  NAO ACHEI
+347437  Musikbutikken  ->  NAO ACHEI
+86894  Boomerang  ->  NAO ACHEI
+347414  Elämän suola  ->  NAO ACHEI
+290918  Pura sangre  ->  NAO ACHEI
+347424  Anton - min hemmelige ven  ->  NAO ACHEI
+347440  Forureningens historie  ->  NAO ACHEI
+304256  If...  ->  NAO ACHEI
+127856  Supernova  ->  NAO ACHEI
+45261  Back in the Day  ->  NAO ACHEI
+338383  El ciudadano Gómez  ->  NAO ACHEI
+71989  The F Word  ->  NAO ACHEI
+67118  Conviction  ->  NAO ACHEI
+338896  42  ->  NAO ACHEI
+347501  Special Edition  ->  NAO ACHEI
+106707  Trickster - O Agente do Caos  ->  NAO ACHEI
+347373  Leylan  ->  NAO ACHEI
+21599  The Great American Road Trip  ->  NAO ACHEI
+5521  Your Place or Mine?  ->  NAO ACHEI
+87702  Border  ->  NAO ACHEI
+347445  La tabla de los sueños  ->  NAO ACHEI
+347377  Duel de Veus  ->  NAO ACHEI
+20840  The Project  ->  NAO ACHEI
+347382  Loving Comunitat Valenciana  ->  NAO ACHEI
+196444  Echt  ->  NAO ACHEI
+347372  Derya & Deniz  ->  NAO ACHEI
+347446  Get Used to It  ->  NAO ACHEI
+306839  Heston's Fantastical Food  ->  NAO ACHEI
+242964  Just Friends  ->  NAO ACHEI
+238928  Super  ->  NAO ACHEI
+291911  Friend  ->  NAO ACHEI
+277655  Gupi  ->  NAO ACHEI
+347441  Ghost Girls  ->  NAO ACHEI
+347432  Scooter Boys  ->  NAO ACHEI
+306935  Love's Echoes  ->  NAO ACHEI
+347391  Bureau buitenland  ->  NAO ACHEI
+329197  La ciència de l'art  ->  NAO ACHEI
+132698  In  ->  NAO ACHEI
+347417  My Mediterranean with Adrian Chiles  ->  NAO ACHEI
+347410  Playkids: I Love to Learn  ->  NAO ACHEI
+347435  Na Visão do Drê  ->  NAO ACHEI
+104970  Sa Re Ga Ma Pa Kannada  ->  NAO ACHEI
+271369  Exploradores de Mistérios  ->  NAO ACHEI
+51686  Morgonstjärnan  ->  NAO ACHEI
+76635  Sex Mundi, la aventura del sexo  ->  NAO ACHEI
+323175  The Big Music Quiz  ->  NAO ACHEI
+332166  Unser Land in den 70ern  ->  NAO ACHEI
+347397  Zahradnictví  ->  NAO ACHEI
+347409  Ben Azelart  ->  NAO ACHEI
+83211  Sestricky  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
