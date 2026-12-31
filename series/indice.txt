@@ -34286,7 +34286,7 @@ LISTA DAS SERIES PROCURADAS
 57274  Capture  ->  NAO ACHEI
 12724  In Pit Lane  ->  NAO ACHEI
 46333  Dancing with the Stars Thailand  ->  NAO ACHEI
-244911  Zora dubrovacka  ->  NAO ACHEI
+244911  Golden Hearts  ->  NAO ACHEI
 57599  Why Don't You Speak English?  ->  NAO ACHEI
 85158  Querschnitt  ->  NAO ACHEI
 59138  The Amazing Race Canada  ->  NAO ACHEI
@@ -50273,7 +50273,7 @@ LISTA DAS SERIES PROCURADAS
 205067  Generation Gap  ->  NAO ACHEI
 118739  British Police Murdered on Duty  ->  NAO ACHEI
 107306  O infiltrado  ->  NAO ACHEI
-117956  Drugo ime ljubavi  ->  NAO ACHEI
+117956  Another Name of Love  ->  NAO ACHEI
 99167  Hey Lady!  ->  NAO ACHEI
 247189  The Original Ladies of Wrestling  ->  NAO ACHEI
 120403  Paragon: The Shadow Wars  ->  NAO ACHEI
@@ -53923,7 +53923,7 @@ LISTA DAS SERIES PROCURADAS
 82615  Torsdagsfilmen  ->  NAO ACHEI
 215854  Gottes Apotheke  ->  NAO ACHEI
 110287  Chaos in Court  ->  NAO ACHEI
-111485  Dar Mar  ->  NAO ACHEI
+111485  Cops  ->  NAO ACHEI
 111314  Phantom Signals  ->  NAO ACHEI
 110558  Crimes que Viralizaram  ->  20 episodios
 202076  Symone  ->  NAO ACHEI
@@ -66919,7 +66919,7 @@ LISTA DAS SERIES PROCURADAS
 294065  Kent Rollins: Cowboy Cooking  ->  NAO ACHEI
 257647  Outrageous Love with Nene Leakes  ->  NAO ACHEI
 293033  Parents Gone Wild  ->  NAO ACHEI
-278302  U dobru i zlu  ->  NAO ACHEI
+278302  For Better or For Worse  ->  NAO ACHEI
 258130  The Proof Is Out There: Alien Edition  ->  NAO ACHEI
 258928  Dungeon Flippers  ->  NAO ACHEI
 254552  Murder at the Motel  ->  NAO ACHEI
@@ -73333,7 +73333,7 @@ LISTA DAS SERIES PROCURADAS
 330541  Echt Ayhan! Mein Leben zwischen Salon & Sofa  ->  NAO ACHEI
 330412  The Trial of Louise Woodward  ->  NAO ACHEI
 331283  Vem Kan Styra Mauri?  ->  NAO ACHEI
-330545  Slucajna obitelj  ->  NAO ACHEI
+330545  Unexpected Family  ->  NAO ACHEI
 329766  The Hidden Keys  ->  NAO ACHEI
 331793  Declassified: Operation Sindoor  ->  NAO ACHEI
 330118  Adam's Family: 25 Jaar Later  ->  NAO ACHEI
@@ -75790,7 +75790,7 @@ LISTA DAS SERIES PROCURADAS
 157285  Guardiões da Justiça  ->  7 episodios
 64879  Bethenny Ever After  ->  NAO ACHEI
 38312  Crematorium  ->  NAO ACHEI
-157271  Godfathers  ->  NAO ACHEI
+157271  Best Men  ->  NAO ACHEI
 37378  The Secrets of Barslet  ->  NAO ACHEI
 113737  Tidbits for Toddlers  ->  NAO ACHEI
 41448  Rebel Land  ->  NAO ACHEI
@@ -80972,6 +80972,63 @@ LISTA DAS SERIES PROCURADAS
 347397  Zahradnictví  ->  NAO ACHEI
 347409  Ben Azelart  ->  NAO ACHEI
 83211  Sestricky  ->  NAO ACHEI
+36057  Jamie  ->  NAO ACHEI
+47916  Huntingtower  ->  NAO ACHEI
+249583  High Hopes  ->  NAO ACHEI
+28828  After Hours  ->  NAO ACHEI
+347610  Inside America  ->  NAO ACHEI
+51295  Gilgamesh Night  ->  NAO ACHEI
+305225  Bullseye  ->  NAO ACHEI
+24884  Jonah  ->  NAO ACHEI
+80626  Samantha  ->  NAO ACHEI
+65447  Rainbow  ->  NAO ACHEI
+19233  Discovery '64  ->  NAO ACHEI
+4471  Brat Camp  ->  NAO ACHEI
+34338  The Ride  ->  NAO ACHEI
+340386  Power of 10  ->  NAO ACHEI
+33190  Almanac  ->  NAO ACHEI
+347575  Tales of the Unaccepted  ->  NAO ACHEI
+65866  The Voice Kids  ->  NAO ACHEI
+347513  The Pussydiaries  ->  NAO ACHEI
+347600  Tooned Out  ->  NAO ACHEI
+113545  Lucky Us  ->  NAO ACHEI
+6021  Vaidehi  ->  NAO ACHEI
+39511  Pequeños gigantes  ->  NAO ACHEI
+347520  Herää sukka!  ->  NAO ACHEI
+347561  Luisteluleikit  ->  NAO ACHEI
+339920  Unseen  ->  NAO ACHEI
+347614  Monuments to Freedom  ->  NAO ACHEI
+346862  The Story Of...  ->  NAO ACHEI
+347512  New Money  ->  NAO ACHEI
+118892  Lab  ->  NAO ACHEI
+56751  A todo o nada  ->  NAO ACHEI
+4525  Turn Back Time  ->  NAO ACHEI
+28100  Crash Course  ->  NAO ACHEI
+71153  Zenith  ->  NAO ACHEI
+279205  First Lady  ->  NAO ACHEI
+347579  Smosh Pit  ->  NAO ACHEI
+233586  Location Location Location Australia  ->  NAO ACHEI
+107552  Tore  ->  NAO ACHEI
+221805  Tender Hearts  ->  NAO ACHEI
+334712  Things We Never Got Over  ->  NAO ACHEI
+201119  Fatih Harbiye  ->  NAO ACHEI
+48455  101  ->  NAO ACHEI
+335435  Good Bones  ->  NAO ACHEI
+347608  Lapandav  ->  NAO ACHEI
+346713  Tutte per una  ->  NAO ACHEI
+83515  Who'd Be a Billionaire?  ->  NAO ACHEI
+347506  Demons  ->  NAO ACHEI
+65251  Crashing  ->  NAO ACHEI
+347595  Chalet Girl  ->  NAO ACHEI
+294680  Tripulacão  ->  NAO ACHEI
+347143  Zarrafeh  ->  NAO ACHEI
+347081  India: Engineered  ->  NAO ACHEI
+320762  Usta  ->  NAO ACHEI
+233776  Halli Hyda Pyateg Banda  ->  NAO ACHEI
+336126  Vier Linkerhanden  ->  NAO ACHEI
+347529  Släng dig i brunnen  ->  NAO ACHEI
+107417  Dangerous  ->  NAO ACHEI
+347584  Animator vs. Animation  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
