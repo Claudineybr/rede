@@ -64872,7 +64872,7 @@ LISTA DAS SERIES PROCURADAS
 210526  Keluang Man  ->  NAO ACHEI
 261213  Idiot  ->  NAO ACHEI
 238027  Bravo, tata!  ->  NAO ACHEI
-240558  King & Conqueror  ->  8 episodios
+240558  Rei e Conquistador  ->  8 episodios
 239561  Kongen befaler julespesial  ->  NAO ACHEI
 306184  Divo o Muerto  ->  NAO ACHEI
 275303  Big Brother Knossi Edition  ->  NAO ACHEI
@@ -81029,6 +81029,54 @@ LISTA DAS SERIES PROCURADAS
 347529  Släng dig i brunnen  ->  NAO ACHEI
 107417  Dangerous  ->  NAO ACHEI
 347584  Animator vs. Animation  ->  NAO ACHEI
+231261  The House That Jack Built  ->  NAO ACHEI
+27910  Home Fires  ->  NAO ACHEI
+347685  Power Rangers Turbo  ->  NAO ACHEI
+347623  The Dave Allen Show in Australia  ->  NAO ACHEI
+44924  African Patrol  ->  NAO ACHEI
+59569  Starting Out  ->  NAO ACHEI
+3352  Winning Lines  ->  NAO ACHEI
+29354  Heidi  ->  NAO ACHEI
+228723  Wuthering Heights  ->  NAO ACHEI
+347622  This Sitcom Is... Not to Be Repeated  ->  NAO ACHEI
+203811  Bidadari  ->  NAO ACHEI
+25402  Pasapalabra  ->  NAO ACHEI
+3812  Significant Others  ->  NAO ACHEI
+6248  Road Wars  ->  NAO ACHEI
+236469  The Prince and the Pauper  ->  NAO ACHEI
+227679  Cocoricó  ->  NAO ACHEI
+194638  Donnez au suivant  ->  NAO ACHEI
+121908  2020  ->  NAO ACHEI
+124319  Princess Charming  ->  NAO ACHEI
+69780  Divided  ->  NAO ACHEI
+7494  Dance Machine  ->  NAO ACHEI
+128745  Hiraeth  ->  NAO ACHEI
+69719  Travels to the edge with Art Wolfe  ->  NAO ACHEI
+116261  Pooch Perfect  ->  NAO ACHEI
+118384  First Dates Hotel  ->  NAO ACHEI
+347618  Smart Cookies  ->  NAO ACHEI
+347679  Deportados  ->  NAO ACHEI
+64807  Mystery Files  ->  NAO ACHEI
+254860  37  ->  NAO ACHEI
+65462  The New Year's Lampoon  ->  NAO ACHEI
+347697  City Tour  ->  NAO ACHEI
+347664  Amor y amistad  ->  NAO ACHEI
+127899  Opening Act  ->  NAO ACHEI
+223107  Netflorex  ->  NAO ACHEI
+46993  Camp  ->  NAO ACHEI
+347151  Tom e Jerry  ->  NAO ACHEI
+318319  Ranger Hamza's Eco Quest  ->  NAO ACHEI
+46937  Spring Love  ->  NAO ACHEI
+262633  O Detetive  ->  NAO ACHEI
+347195  SML  ->  NAO ACHEI
+347687  Roads Unknown: India  ->  NAO ACHEI
+347698  Smosh Presents: We're All Gonna Die  ->  NAO ACHEI
+313257  97 Modda  ->  NAO ACHEI
+347669  3000 Depois de Cristo  ->  NAO ACHEI
+17676  The Powerpuff Girls Show 2026  ->  NAO ACHEI
+332527  Signe Moldes Roadshow  ->  NAO ACHEI
+345784  Die delegation med Heino Hansen  ->  NAO ACHEI
+293432  19+  ->  NAO ACHEI
 98842  #Luimelia  ->  26 episodios
 101200  ->  NAO ACHEI
 115734  ->  NAO ACHEI
